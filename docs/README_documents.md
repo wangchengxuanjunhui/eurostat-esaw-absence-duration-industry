@@ -1,6 +1,6 @@
 # Repository documents and manuscript cross-references
 
-This index maps the supporting documents in `docs/` and `supplementary/` to their files in this repository and to the sections of `manuscript/Manuscript_draft_v0.4.md` and the Chinese submission manuscript `manuscript/Manuscript_zh_v2.md` that they support. The primary long-term absence measure is share21, the sum of the four long bands divided by the seven-band sum; sector contrasts use the rest-of-industry contrast as the primary comparison and the conventional national-share contrast alongside.
+This index maps the supporting documents in `docs/` and `supplementary/` to their files in this repository and to the sections of `manuscript/Manuscript_draft_v0.4.md`, the Chinese submission manuscript `manuscript/Manuscript_zh_v2.md` (earlier target journal) and the Chinese submission manuscript v4 `manuscript/Manuscript_zh_v4_安全与环境学报.md` that they support. The primary long-term absence measure is share21, the sum of the four long bands divided by the seven-band sum; sector contrasts use the rest-of-industry contrast as the primary comparison and the conventional national-share contrast alongside.
 
 | Document | File in this repository | Content | Manuscript section(s) |
 |---|---|---|---|
@@ -13,21 +13,31 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 | Supplementary Tables S2 to S8 | `supplementary/Supplementary_tables_v0.2.md` | Permutation and sign tests, national and sector change sensitivity, extreme-country values and additional summaries | Sections 3.5, 3.6 and 4 |
 | STROBE checklist | `docs/STROBE_checklist_v0.3.md` | STROBE checklist for the v0.3 manuscript (34 sub-items with manuscript line anchors; v0.2 checklist also stored) | Reporting guideline statement |
 | STROBE checklist zh v2 | `docs/STROBE_checklist_zh_v2.md` | STROBE checklist for the Chinese submission manuscript v2 (34 sub-items with manuscript line anchors) | Reporting guideline statement |
+| STROBE checklist zh v4 | `docs/STROBE_checklist_zh_v4.md` | STROBE checklist for the Chinese submission manuscript v4 (34 sub-items with manuscript line anchors, 184 independent assertions) | Reporting guideline statement |
 | Gate verification record | `docs/gate_checks_v0.3.md` | Gate verification record for v0.3 (writing checks, number assertions, quality gate; v0.1 and v0.2 records also stored) | Methods and reporting checks |
 | Gate A page-inspection record zh v2 | `docs/gate_checks_zh_v2_gateA.md` | Page-by-page visual inspection of the 8-page typeset Chinese submission PDF | Submission readiness |
 | Gate C mechanical-check record zh v2 | `docs/gate_checks_zh_v2_gateC.md` | Mechanical text and number reconciliation for the Chinese submission manuscript v2, typeset DOCX and STROBE checklist | Submission readiness |
+| Gate A page-inspection record zh v4 | `docs/gate_checks_zh_v4_gateA.md` | Page-by-page visual inspection of the 9-page single-column Chinese v4 submission PDF | Submission readiness |
+| Gate C mechanical-check record zh v4 | `docs/gate_checks_zh_v4_gateC.md` | Mechanical text and number reconciliation for the Chinese submission manuscript v4, typeset DOCX and STROBE checklist | Submission readiness |
+| Layout verification record zh v4 | `docs/layout_check_zh_v4.md` | Layout assertions for the single-column Word/PDF submission package (111 checks, PASS) | Submission readiness |
 | Numbers traceability | `docs/Numbers_traceability.md` | Mapping of manuscript numbers to results files | All results tables |
 | References verified | `docs/References_verified.md` | Verification record for the 21 references | References |
 | Journal self-citation verification | `docs/self_citation_verification.md` | Verification of the 3 journal self-citations | References |
+| Journal self-citation verification (《安全与环境学报》) | `docs/self_citation_verification_aqhj.md` | Search and verification of the 3 self-citations of 《安全与环境学报》 | References |
 | Target journal recommendation | `docs/target_journal.md` | Journal selection and scope assessment | Submission planning |
+| Target journal recommendation (《安全与环境学报》) | `docs/target_journal_aqhj.md` | Scope comparison and author-guideline gap analysis for 《安全与环境学报》 | Submission planning |
+| Journal-switch record (《中国安全科学学报》) | `docs/journal_switch_cssj.md` | Record of the author-eligibility restriction and the switch to the backup journal | Submission planning |
 | Innovation assessment | `docs/innovation_assessment.md` | Research gap, one-sentence contribution, three nearest studies and simplest-benchmark comparison | Introduction |
 | Adversarial review v0.1 | `docs/adversarial_review_v01.md` | Gate B adversarial review of v0.1 (three vendors) | Revision history |
 | Revision notes v0.2 | `docs/revision_notes_v0.2.md` | Point-by-point response to adversarial review v0.1 | Revision history |
 | Gate checks v0.1 | `docs/gate_checks_v0.1.md` | Earlier gate verification record | Revision history |
 | Quality gate report | `docs/quality_gate_report.md` | Paper quality gate output (100/100, PASS) | Submission readiness |
-| Chinese submission manuscript v2 | `manuscript/Manuscript_zh_v2.md` | Chinese submission manuscript v2 for the target journal | All sections |
+| Chinese submission manuscript v2 | `manuscript/Manuscript_zh_v2.md` | Chinese submission manuscript v2 for the earlier target journal | All sections |
+| Chinese submission manuscript v4 (《安全与环境学报》) | `manuscript/Manuscript_zh_v4_安全与环境学报.md` | Condensed single-column Chinese submission manuscript v4 for 《安全与环境学报》 | All sections |
 | Adversarial review zh v1 | `docs/adversarial_review_zh_v1.md` | Gate B adversarial review of Chinese v1 (three vendors) | Revision history |
 | Revision notes zh v2 | `docs/revision_notes_zh_v2.md` | Point-by-point response and verification record for Chinese v2 | Revision history |
+| Adversarial review zh v3 | `docs/adversarial_review_zh_v3.md` | Gate B adversarial review of Chinese v3 (three vendors, P0 cleared) | Revision history |
+| Revision notes zh v4 | `docs/revision_notes_zh_v4.md` | Point-by-point response and verification record for Chinese v4 | Revision history |
 
 ## Related documents
 
@@ -43,4 +53,14 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 - `docs/gate_checks_zh_v2_gateA.md` - gate A page-inspection record for the Chinese submission manuscript v2.
 - `docs/gate_checks_zh_v2_gateC.md` - gate C mechanical-check record for the Chinese submission manuscript v2.
 - `manuscript/Manuscript_zh_v2.md` - Chinese submission manuscript v2.
+- `docs/STROBE_checklist_zh_v4.md` - STROBE checklist for the Chinese submission manuscript v4.
+- `docs/gate_checks_zh_v4_gateA.md` - gate A page-inspection record for the Chinese submission manuscript v4.
+- `docs/gate_checks_zh_v4_gateC.md` - gate C mechanical-check record for the Chinese submission manuscript v4.
+- `docs/layout_check_zh_v4.md` - layout verification record for the Chinese v4 submission package.
+- `docs/adversarial_review_zh_v3.md` - Gate B adversarial review of Chinese v3.
+- `docs/revision_notes_zh_v4.md` - point-by-point response and verification record for Chinese v4.
+- `docs/target_journal_aqhj.md` - target journal recommendation for 《安全与环境学报》.
+- `docs/self_citation_verification_aqhj.md` - self-citation verification for 《安全与环境学报》.
+- `docs/journal_switch_cssj.md` - journal-switch record for 《中国安全科学学报》.
+- `manuscript/Manuscript_zh_v4_安全与环境学报.md` - Chinese submission manuscript v4 for 《安全与环境学报》.
 - `docs/Numbers_traceability.md` - mapping of manuscript numbers to results files.
