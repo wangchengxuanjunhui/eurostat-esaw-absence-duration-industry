@@ -1,0 +1,66 @@
+{
+ "stage": "阶段3-Eurostat缺勤时长行业",
+ "manuscript": "Manuscript_draft_v0.2.md",
+ "created": "2026-12-25",
+ "updated": "2026-12-26",
+ "script": "figures/make_figures_v02.py",
+ "verify_script": "figures/verify_figures_v02.py",
+ "data_sources": [
+  "阶段2-Eurostat缺勤时长行业/results_stage2.json",
+  "阶段2-Eurostat缺勤时长行业/results_v02_addendum.json",
+  "阶段2-Eurostat缺勤时长行业/absence_industry_panel.csv"
+ ],
+ "figure_format": {
+  "png_dpi": 300,
+  "tif_dpi": 600,
+  "tif_compression": "default"
+ },
+ "v02_changes": "Figure 4 PNG/TIF unchanged (re-saved); Figure4_source.csv rebuilt with v0.2 Table 4 rest-of-industry and conventional contrast columns. Figure 5 PNG/TIF regenerated for the rest-of-industry contrast (primary) per v0.2 legend; Figure5_source.csv rebuilt from results_v02_addendum.json rest_contrast plus conventional contrast and section counts. Figures 1-3 unchanged from v0.1. v0.1 files backed up under _src/round013_absence_industry/figures_v01_backup/.",
+ "figures": [
+  {
+   "id": "Figure1",
+   "file_png": "Figure1_sample_and_completeness.png",
+   "file_tif": "Figure1_sample_and_completeness.tif",
+   "source_csv": "Figure1_source.csv",
+   "panels": "A main sample vs below 0.90; B unspecified duration share by country-year",
+   "values_from": "results_stage2.json national[*].n_eligible/low_lt_090 and absence_industry_panel.csv TOTAL rows (unspecified_share, elig_090)",
+   "changed_in_v02": false
+  },
+  {
+   "id": "Figure2",
+   "file_png": "Figure2_national_share21.png",
+   "file_tif": "Figure2_national_share21.tif",
+   "source_csv": "Figure2_source.csv",
+   "panels": "A country distribution with median and IQR; B paired change for 15 common countries",
+   "values_from": "absence_industry_panel.csv TOTAL rows share21; results_stage2.json national[*].share21 and national_change.common",
+   "changed_in_v02": false
+  },
+  {
+   "id": "Figure3",
+   "file_png": "Figure3_national_change.png",
+   "file_tif": "Figure3_national_change.tif",
+   "source_csv": "Figure3_source.csv",
+   "panels": "Within-country change 2014-2024 (pp) for 15 common countries",
+   "values_from": "absence_industry_panel.csv TOTAL rows share21 (2024 minus 2014); results_stage2.json national_change.unflagged_excluded",
+   "changed_in_v02": false
+  },
+  {
+   "id": "Figure4",
+   "file_png": "Figure4_sector_share21_2024.png",
+   "file_tif": "Figure4_sector_share21_2024.tif",
+   "source_csv": "Figure4_source.csv",
+   "panels": "A sector share21 median and IQR 2024; B eligible countries by section",
+   "values_from": "results_stage2.json sections[*].2024.share21 and n_eligible; rest-of-industry contrast from results_v02_addendum.json rest_contrast.2024[*].rest; conventional contrast from results_stage2.json sections[*].2024.contrast",
+   "changed_in_v02": "source CSV rebuilt with v0.2 Table 4 columns"
+  },
+  {
+   "id": "Figure5",
+   "file_png": "Figure5_sector_contrast.png",
+   "file_tif": "Figure5_sector_contrast.tif",
+   "source_csv": "Figure5_source.csv",
+   "panels": "A 2024 rest-of-industry contrast median with bootstrap 95% CI (21 sections, filled where CI excludes zero); B 2014 vs 2024 rest-of-industry contrast medians (20 common reportable sections)",
+   "values_from": "results_v02_addendum.json rest_contrast.2014 and rest_contrast.2024; conventional contrast from results_stage2.json sections[*].2014/2024.contrast",
+   "changed_in_v02": "regenerated for rest-of-industry contrast; Spearman 2014 vs 2024 = 0.8361"
+  }
+ ]
+}
