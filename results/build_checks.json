@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "dataset": "hsw_n2_04",
+  "doi": "10.2908/HSW_N2_04",
+  "updated": "2026-09-25",
+  "years": [
+   2014,
+   2024
+  ],
+  "bands": [
+   "D4-6",
+   "D7-13",
+   "D14-20",
+   "D21-M1",
+   "M1-3",
+   "M3-6",
+   "D_GE183_PI"
+  ],
+  "long": [
+   "D21-M1",
+   "M1-3",
+   "M3-6",
+   "D_GE183_PI"
+  ],
+  "thresholds": [
+   0.8,
+   0.85,
+   0.9,
+   0.95
+  ],
+  "unit": "NR",
+  "n_rows": 1342,
+  "n_sections": 21
+ },
+ "checks_total": 150,
+ "checks_failed": 0,
+ "fails": [],
+ "summary": {
+  "2014": {
+   "n_values": 43148,
+   "n_countries": 31,
+   "good": [
+    "BE",
+    "BG",
+    "CH",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "HU",
+    "IE",
+    "IT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "UK"
+   ],
+   "low": [
+    "AT",
+    "CY",
+    "CZ",
+    "DE",
+    "EL",
+    "HR",
+    "IS",
+    "LT",
+    "NO",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "share21_median": 0.4036,
+   "share21_iqr": [
+    0.3311,
+    0.4685
+   ],
+   "resid_max": 2.0,
+   "flag_b_country": [
+    "BE",
+    "EL",
+    "FR",
+    "NL",
+    "NO"
+   ]
+  },
+  "2024": {
+   "n_values": 38192,
+   "n_countries": 30,
+   "good": [
+    "BE",
+    "BG",
+    "CH",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "HR",
+    "IE",
+    "IT",
+    "LU",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO"
+   ],
+   "low": [
+    "AT",
+    "CY",
+    "CZ",
+    "EL",
+    "HU",
+    "IS",
+    "LT",
+    "LV",
+    "NO",
+    "SE",
+    "SI",
+    "SK"
+   ],
+   "share21_median": 0.4761,
+   "share21_iqr": [
+    0.3695,
+    0.5311
+   ],
+   "resid_max": 1.0,
+   "flag_b_country": []
+  }
+ }
+}
