@@ -1,0 +1,662 @@
+{
+  "hashes": {
+    "md": "610a2bafa1ad21e39daecf6b04f3c6c125dde31a4c4cd23abbbee77892188802",
+    "docx": "fcea5e5daf5658edbae1b74934f5f87d0766eeb238798d0ae940cf7e4d59fc04",
+    "pdf": "d867eeaa17ab6272a52e2713aa1f6d1668294139256902e90eb89364e4b40059",
+    "strobe": "27f6a66183a77da23b5cdb926fcd43a84fd99f22256a70eee52b3f05709f96ec"
+  },
+  "hash_ok": {
+    "md": true,
+    "docx": true,
+    "pdf": true
+  },
+  "gate_text": {
+    "md": {
+      "rc": 0,
+      "log": "gate_text_gateC_zh_v4_md.txt",
+      "verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "fails": [],
+      "warns": []
+    },
+    "docx": {
+      "rc": 0,
+      "log": "gate_text_gateC_zh_v4_docx.txt",
+      "verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "fails": [],
+      "warns": []
+    },
+    "strobe": {
+      "rc": 0,
+      "log": "gate_text_gateC_zh_v4_strobe.txt",
+      "verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "fails": [],
+      "warns": []
+    }
+  },
+  "pdf": {
+    "pages": 9,
+    "chars": 20263,
+    "per_page": [
+      3507,
+      2024,
+      2023,
+      2207,
+      1859,
+      4374,
+      3262,
+      388,
+      611
+    ],
+    "per_page_min": 388,
+    "per_page_max": 4374,
+    "short_pages": [],
+    "blank_pages": [],
+    "page_starts": [
+      "1 欧洲21 个行业职业事故长",
+      "2 Herrera-Pérez",
+      "3 TOTAL 覆盖率与行业覆",
+      "4 点，2014 年3.03",
+      "5 别与实际损失工时相关[14",
+      "6 参考文献 [1] TAK",
+      "7 [18] 中华人民共和国人",
+      "8 图1 2014 年与2",
+      "9 图3 行业层面同国同年"
+    ],
+    "page_numbers_1_to_9": true,
+    "residues": {},
+    "residue_ok": true,
+    "author_fields": {
+      "王呈瑄": 4,
+      "中国矿业大学": 2,
+      "安全工程学院": 2,
+      "16263597@cumt.edu.cn": 2,
+      "15905213607": 1,
+      "ORCID": 1,
+      "0009-0002-9609-2968": 1
+    },
+    "refs_present": true,
+    "ref_missing_markers": [],
+    "self_cites": {
+      "李显": 2,
+      "王云刚": 3,
+      "李鑫": 3
+    },
+    "self_cites_flat": {
+      "李显": 3,
+      "王云刚": 3,
+      "李鑫": 3
+    },
+    "journal_name_cn": 3,
+    "journal_name_en": 3,
+    "table_titles": {
+      "表1": 2,
+      "表2": 4
+    },
+    "figure_captions": {
+      "图1": 2,
+      "图2": 2,
+      "图3": 1
+    }
+  },
+  "docx": {
+    "tables": 3,
+    "table_rows": [
+      8,
+      7,
+      22
+    ],
+    "paragraphs_nonempty": 101,
+    "chars_paras": 17241,
+    "chars_all": 19145,
+    "images": 3,
+    "image_sizes_emu": [
+      [
+        5400000,
+        2530755
+      ],
+      [
+        5400000,
+        5177706
+      ],
+      [
+        5400000,
+        3313766
+      ]
+    ],
+    "sections": 1,
+    "section_cols": [
+      "1"
+    ]
+  },
+  "number_reconciliation": {
+    "md_tokens": 449,
+    "pdf_tokens": 450,
+    "docx_tokens": 450,
+    "missing_in_pdf": [],
+    "extra_in_pdf": [
+      "-2014"
+    ],
+    "missing_in_docx": [],
+    "extra_in_docx": [
+      "-2014"
+    ],
+    "missing_pdf_empty": true,
+    "extra_pdf_allowed": true,
+    "missing_docx_empty": true,
+    "extra_docx_allowed": true,
+    "extra_pdf_not_allowed": [],
+    "extra_docx_not_allowed": []
+  },
+  "anchors": [
+    {
+      "label": "2014 国家中位 share21",
+      "probe": "40.36%",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 国家 IQR 下",
+      "probe": "33.11%",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 国家 IQR 上",
+      "probe": "46.85%",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 国家 CI 下",
+      "probe": "33.32%",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 国家 CI 上",
+      "probe": "46.80%",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 剔除旗标国家中位",
+      "probe": "39.97%",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 TOTAL 分母中位",
+      "probe": "40.05%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 国家中位 share21",
+      "probe": "47.61%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 国家 IQR 下",
+      "probe": "36.95%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 国家 IQR 上",
+      "probe": "53.11%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 国家 CI 下",
+      "probe": "37.89%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 国家 CI 上",
+      "probe": "51.98%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 TOTAL 分母中位",
+      "probe": "47.42%",
+      "in_pdf": true
+    },
+    {
+      "label": "共同国家配对变化中位",
+      "probe": "+1.34",
+      "in_pdf": true
+    },
+    {
+      "label": "共同国家配对变化 CI 下",
+      "probe": "-2.43",
+      "in_pdf": true
+    },
+    {
+      "label": "共同国家配对变化 CI 上",
+      "probe": "3.33",
+      "in_pdf": true
+    },
+    {
+      "label": "共同国家配对 Wilcoxon p",
+      "probe": "0.6496",
+      "in_pdf": true
+    },
+    {
+      "label": "剔除旗标后配对变化中位",
+      "probe": "+0.50",
+      "in_pdf": true
+    },
+    {
+      "label": "剔除旗标后配对变化 CI 下",
+      "probe": "-2.80",
+      "in_pdf": true
+    },
+    {
+      "label": "剔除旗标后配对变化 CI 上",
+      "probe": "1.58",
+      "in_pdf": true
+    },
+    {
+      "label": "剔除旗标后配对 Wilcoxon p",
+      "probe": "0.4802",
+      "in_pdf": true
+    },
+    {
+      "label": "TOTAL 分母配对变化中位",
+      "probe": "+1.35",
+      "in_pdf": true
+    },
+    {
+      "label": "TOTAL 分母配对变化 CI 下",
+      "probe": "-1.67",
+      "in_pdf": true
+    },
+    {
+      "label": "TOTAL 分母配对变化 CI 上",
+      "probe": "3.47",
+      "in_pdf": true
+    },
+    {
+      "label": "TOTAL 分母配对 Wilcoxon p",
+      "probe": "0.5701",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 B 中位",
+      "probe": "59.30%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 A 中位",
+      "probe": "54.73%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 L 中位",
+      "probe": "54.16%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 I 中位",
+      "probe": "38.53%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 Q 中位",
+      "probe": "42.43%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 U 中位",
+      "probe": "42.50%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 R 中位（表2 无 % 单元格）",
+      "probe": "52.91",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 F 中位（表2 无 % 单元格）",
+      "probe": "50.51",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 G 中位（表2 无 % 单元格）",
+      "probe": "43.66",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 C 中位（表2 无 % 单元格）",
+      "probe": "44.65",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 B 中位",
+      "probe": "51.80%",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 A 中位",
+      "probe": "51.73%",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 U 中位",
+      "probe": "48.81%",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 I 中位",
+      "probe": "33.86%",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 D 中位",
+      "probe": "35.53%",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 G 中位",
+      "probe": "37.35%",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 B",
+      "probe": "+11.18",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 T",
+      "probe": "+7.32",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 A",
+      "probe": "+6.85",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 L",
+      "probe": "+6.21",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 F",
+      "probe": "+6.13",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 I",
+      "probe": "-7.14",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 G",
+      "probe": "-4.40",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 Q",
+      "probe": "-2.93",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 B CI 下",
+      "probe": "5.93",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 B CI 上",
+      "probe": "27.15",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 A CI 下",
+      "probe": "3.03",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 A CI 上",
+      "probe": "10.92",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 L CI 下",
+      "probe": "3.12",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 L CI 上",
+      "probe": "8.07",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 F CI 下",
+      "probe": "3.96",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 F CI 上",
+      "probe": "8.20",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 I CI 下",
+      "probe": "-11.01",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 I CI 上",
+      "probe": "-4.30",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 G CI 下",
+      "probe": "-5.34",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 G CI 上",
+      "probe": "-1.81",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 Q CI 下",
+      "probe": "-6.47",
+      "in_pdf": true
+    },
+    {
+      "label": "2024 行业外对照 Q CI 上",
+      "probe": "-1.06",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 行业外对照 A",
+      "probe": "+8.21",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 行业外对照 B",
+      "probe": "+7.96",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 行业外对照 F",
+      "probe": "+5.52",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 行业外对照 I",
+      "probe": "-7.06",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 行业外对照 C",
+      "probe": "-3.91",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 行业外对照 G",
+      "probe": "-3.75",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 行业外对照 H",
+      "probe": "+3.70",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 行业外对照 H CI 下",
+      "probe": "0.12",
+      "in_pdf": true
+    },
+    {
+      "label": "2014 行业外对照 H CI 上",
+      "probe": "5.56",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 K 中位变化",
+      "probe": "+4.77",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 N 中位变化",
+      "probe": "+2.89",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 D 中位变化",
+      "probe": "+3.08",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 S 中位变化",
+      "probe": "+2.00",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 J 中位变化",
+      "probe": "-2.87",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 L 中位变化",
+      "probe": "-0.85",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 E 中位变化",
+      "probe": "-0.53",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 P 中位变化",
+      "probe": "-0.48",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 B 中位变化",
+      "probe": "+2.35",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 K CI 下",
+      "probe": "0.54",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 K CI 上",
+      "probe": "11.56",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 N CI 下",
+      "probe": "0.42",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 N CI 上",
+      "probe": "6.37",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 N Wilcoxon p",
+      "probe": "0.0303",
+      "in_pdf": true
+    },
+    {
+      "label": "统一规则 N BH q",
+      "probe": "0.5762",
+      "in_pdf": true
+    },
+    {
+      "label": "行业外对照 vs 常规对照 Spearman 2024",
+      "probe": "0.9961",
+      "in_pdf": true
+    },
+    {
+      "label": "行业外对照 vs 常规对照 Spearman 2014",
+      "probe": "0.9850",
+      "in_pdf": true
+    },
+    {
+      "label": "行业外对照 2014 vs 2024 Spearman（复算 0.836090）",
+      "probe": "0.8361",
+      "in_pdf": true
+    },
+    {
+      "label": "share21 中位 2014 vs 2024 Spearman",
+      "probe": "0.6180",
+      "in_pdf": true
+    },
+    {
+      "label": "阈值 0.90 2014 国家中位（下限）",
+      "probe": "40.36%",
+      "in_pdf": true
+    },
+    {
+      "label": "阈值 0.80 2014 国家中位（上限）",
+      "probe": "44.33%",
+      "in_pdf": true
+    },
+    {
+      "label": "阈值 0.90 2024 国家中位（下限）",
+      "probe": "47.61%",
+      "in_pdf": true
+    },
+    {
+      "label": "阈值 0.95 2024 国家中位（上限）",
+      "probe": "48.25%",
+      "in_pdf": true
+    },
+    {
+      "label": "U 小计数 D_GE4 中位",
+      "probe": "4.0",
+      "in_pdf": true
+    }
+  ],
+  "anchor_fail": [],
+  "strobe_verify": {
+    "total": 184,
+    "failed": 0
+  },
+  "checks": {
+    "sha_md_unchanged": true,
+    "sha_docx_unchanged": true,
+    "sha_pdf_unchanged": true,
+    "gate_text_all_ok": true,
+    "pdf_pages_9": true,
+    "pdf_no_blank_or_short": true,
+    "pdf_no_residues": true,
+    "pdf_refs_1_to_19": true,
+    "pdf_self_cites_ge_2_each": true,
+    "pdf_journal_name_cn_ge_3": true,
+    "pdf_journal_name_en_ge_3": true,
+    "pdf_page_numbers": true,
+    "docx_tables_3": true,
+    "docx_table_rows": true,
+    "docx_images_3": true,
+    "docx_sections_1_col_1": true,
+    "num_pdf_missing_none": true,
+    "num_pdf_extra_allowed": true,
+    "num_docx_missing_none": true,
+    "num_docx_extra_allowed": true,
+    "anchors_all_in_pdf": true,
+    "strobe_verify_pass": true
+  },
+  "verdict": "PASS"
+}
