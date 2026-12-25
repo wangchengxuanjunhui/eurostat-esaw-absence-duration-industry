@@ -1,0 +1,5135 @@
+{
+ "n_checks": 1282,
+ "failures": 0,
+ "checks": [
+  {
+   "ok": true,
+   "msg": "Figure4_sector_share21_2024.png exists and >100KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4_sector_share21_2024.png size (2494, 2326) >= (2000,1800)"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4_sector_share21_2024.png dpi 299.9994 ~ 300"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4_sector_share21_2024.png mode RGBA"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4_sector_share21_2024.tif exists and >100KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4_sector_share21_2024.tif size (4988, 4652) >= (2000,1800)"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4_sector_share21_2024.tif dpi 600.0 ~ 600"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4_sector_share21_2024.tif mode RGBA"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5_sector_contrast.png exists and >100KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5_sector_contrast.png size (2924, 1336) >= (2500,1200)"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5_sector_contrast.png dpi 299.9994 ~ 300"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5_sector_contrast.png mode RGBA"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5_sector_contrast.tif exists and >100KB"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5_sector_contrast.tif size (5864, 2672) >= (2500,1200)"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5_sector_contrast.tif dpi 600.0 ~ 600"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5_sector_contrast.tif mode RGBA"
+  },
+  {
+   "ok": true,
+   "msg": "Figure4 CSV has 21 sections in order"
+  },
+  {
+   "ok": true,
+   "msg": "### Table 4. parsed 21 rows == 21"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n A csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg A"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n B csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg B"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n C csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg C"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n D csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg D"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n E csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg E"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n F csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg F"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n G csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg G"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n H csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg H"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n I csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg I"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n J csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg J"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n K csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg K"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n L csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg L"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n M csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg M"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n N csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg N"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n O csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg O"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n P csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg P"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n Q csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n R csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg R"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n S csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg S"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n T csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg T"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 n U csv/json/Table4 match"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share median U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q1 U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 share q3 U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest median U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci low U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 rest ci high U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv median U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci low U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 conv ci high U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 pos/neg U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig4 BH q U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share parsed U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 n U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share median U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q1 U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 share q3 U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest contrast parsed U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest median U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci low U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 rest ci high U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv contrast parsed U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv median U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci low U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 conv ci high U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 pos/neg U"
+  },
+  {
+   "ok": true,
+   "msg": "Table4 BH q U"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 CSV has 21 sections in order"
+  },
+  {
+   "ok": true,
+   "msg": "### Table 5. parsed 20 rows == 20"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable A"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable B"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable C"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable D"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable E"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable F"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable G"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable H"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable I"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable J"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable K"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable L"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable M"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable N"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable O"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable P"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable Q"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable R"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable S"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable T"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_median_pp U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_low U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_ci_high U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_median_pp U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_low U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2014_ci_high U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 rest_2024_bh_q_wilcoxon U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_median_pp U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_low U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2024_ci_high U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_median_pp U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_low U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 conv_2014_ci_high U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2024 pos/neg U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 2014 pos/neg U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 reportable_2014 U"
+  },
+  {
+   "ok": true,
+   "msg": "Fig5 common_reportable U"
+  },
+  {
+   "ok": true,
+   "msg": "Figure5 20 common reportable sections"
+  },
+  {
+   "ok": true,
+   "msg": "Spearman computed 0.836090 == 0.8361 (Table text)"
+  },
+  {
+   "ok": true,
+   "msg": "manuscript reports 0.8361"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q A"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q B"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q C"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q D"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q E"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q F"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q G"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q H"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q I"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q J"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q K"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q L"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q M"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q N"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q O"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q P"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q Q"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q R"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q S"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 section reportable U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 n U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share parsed U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share median U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q1 U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 share q3 U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest parsed U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest median U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci low U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 rest ci high U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv parsed U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv median U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci low U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 conv ci high U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 pos/neg U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 BH q U"
+  },
+  {
+   "ok": true,
+   "msg": "Table5 T footnote rest contrast present"
+  },
+  {
+   "ok": true,
+   "msg": "T 2014 rest median 15.87"
+  },
+  {
+   "ok": true,
+   "msg": "caption file contains v0.2 Figure 1 legend verbatim"
+  },
+  {
+   "ok": true,
+   "msg": "caption file contains v0.2 Figure 2 legend verbatim"
+  },
+  {
+   "ok": true,
+   "msg": "caption file contains v0.2 Figure 3 legend verbatim"
+  },
+  {
+   "ok": true,
+   "msg": "caption file contains v0.2 Figure 4 legend verbatim"
+  },
+  {
+   "ok": true,
+   "msg": "caption file contains v0.2 Figure 5 legend verbatim"
+  },
+  {
+   "ok": true,
+   "msg": "caption header references v0.2"
+  },
+  {
+   "ok": true,
+   "msg": "figure_sources manuscript v0.2"
+  },
+  {
+   "ok": true,
+   "msg": "figure_sources script"
+  },
+  {
+   "ok": true,
+   "msg": "figure_sources verify script"
+  },
+  {
+   "ok": true,
+   "msg": "figure_sources five figures"
+  },
+  {
+   "ok": true,
+   "msg": "figure_sources Figure5 records 0.8361"
+  },
+  {
+   "ok": true,
+   "msg": "figure_sources Figure5 rest_contrast source"
+  },
+  {
+   "ok": true,
+   "msg": "figure_sources lists addendum"
+  }
+ ],
+ "spearman_rest_2014_vs_2024": 0.83609
+}
