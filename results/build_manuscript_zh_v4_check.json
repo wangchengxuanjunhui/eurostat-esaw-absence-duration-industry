@@ -1,0 +1,165 @@
+{
+  "lines": 237,
+  "chars": 19839,
+  "nonws": 18102,
+  "cjk": 5617,
+  "alnum_runs": 2367,
+  "word_like": 7984,
+  "zh_abstract_word_like": 266,
+  "zh_abstract_nonws": 398,
+  "en_abstract_words": 313,
+  "semicolons": 0,
+  "dashes": 0,
+  "cn_quotes": 0,
+  "ellipsis": 0,
+  "ref_nums": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "sha256": "610a2bafa1ad21e39daecf6b04f3c6c125dde31a4c4cd23abbbee77892188802",
+  "src_sha256": "fb2cccbff218975e78809edba97a77ed11dd28f15d94b103f648491aa718c6ef",
+  "replacements": [
+    {
+      "tag": "header",
+      "old_len": 21,
+      "new_len": 21
+    },
+    {
+      "tag": "P1-1 intro increment",
+      "old_len": 44,
+      "new_len": 133
+    },
+    {
+      "tag": "P1-2 China official sources",
+      "old_len": 61,
+      "new_len": 93
+    },
+    {
+      "tag": "P2-2 six-month qualifier",
+      "old_len": 23,
+      "new_len": 46
+    },
+    {
+      "tag": "P2-1 median footnote",
+      "old_len": 35,
+      "new_len": 82
+    },
+    {
+      "tag": "P2-3 2014 CI values and P2-4 locator",
+      "old_len": 242,
+      "new_len": 290
+    },
+    {
+      "tag": "P2-4 S5 locator",
+      "old_len": 23,
+      "new_len": 34
+    },
+    {
+      "tag": "condense 3.3 prose",
+      "old_len": 491,
+      "new_len": 330
+    },
+    {
+      "tag": "trim discussion 李鑫 sentence",
+      "old_len": 56,
+      "new_len": 42
+    },
+    {
+      "tag": "trim discussion short-absence clause",
+      "old_len": 35,
+      "new_len": 25
+    },
+    {
+      "tag": "EN purpose trim",
+      "old_len": 99,
+      "new_len": 85
+    },
+    {
+      "tag": "EN methods trim",
+      "old_len": 161,
+      "new_len": 122
+    },
+    {
+      "tag": "EN contrast trim",
+      "old_len": 77,
+      "new_len": 65
+    },
+    {
+      "tag": "EN results trim",
+      "old_len": 351,
+      "new_len": 237
+    },
+    {
+      "tag": "EN conclusion align",
+      "old_len": 99,
+      "new_len": 100
+    },
+    {
+      "tag": "trim ref5 sentence",
+      "old_len": 49,
+      "new_len": 40
+    },
+    {
+      "tag": "trim sector literature sentence",
+      "old_len": 32,
+      "new_len": 29
+    },
+    {
+      "tag": "trim cross-section eligibility",
+      "old_len": 59,
+      "new_len": 52
+    },
+    {
+      "tag": "trim break flag phrase",
+      "old_len": 30,
+      "new_len": 28
+    },
+    {
+      "tag": "trim analysis plan sentence",
+      "old_len": 104,
+      "new_len": 97
+    },
+    {
+      "tag": "trim 3.1 restatement",
+      "old_len": 82,
+      "new_len": 55
+    },
+    {
+      "tag": "trim old-rule parenthetical",
+      "old_len": 79,
+      "new_len": 42
+    },
+    {
+      "tag": "trim sensitivity details",
+      "old_len": 306,
+      "new_len": 235
+    },
+    {
+      "tag": "trim conclusion phrase",
+      "old_len": 68,
+      "new_len": 52
+    },
+    {
+      "tag": "add refs 18-19",
+      "old_len": 262,
+      "new_len": 551
+    }
+  ]
+}
