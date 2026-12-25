@@ -1,0 +1,568 @@
+{
+  "checks": 111,
+  "failed": 0,
+  "pass": true,
+  "pdf_pages": 9,
+  "docx_bytes": 1356975,
+  "pdf_bytes": 781959,
+  "md_sha256": "610a2bafa1ad21e39daecf6b04f3c6c125dde31a4c4cd23abbbee77892188802",
+  "docx_sha256": "fcea5e5daf5658edbae1b74934f5f87d0766eeb238798d0ae940cf7e4d59fc04",
+  "pdf_sha256": "d867eeaa17ab6272a52e2713aa1f6d1668294139256902e90eb89364e4b40059",
+  "checks_detail": [
+    {
+      "name": "md_sha_unchanged",
+      "ok": true,
+      "detail": "610a2bafa1ad21e39daecf6b04f3c6c125dde31a4c4cd23abbbee77892188802"
+    },
+    {
+      "name": "md_lines_237",
+      "ok": true,
+      "detail": "237"
+    },
+    {
+      "name": "pdf_pages_8_to_14",
+      "ok": true,
+      "detail": "9"
+    },
+    {
+      "name": "sections_1",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "section_single_column",
+      "ok": true,
+      "detail": "[['1']]"
+    },
+    {
+      "name": "a4_page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "margins_2.5cm",
+      "ok": true,
+      "detail": "[2.5, 2.5, 2.5, 2.5]"
+    },
+    {
+      "name": "title_18_cjk",
+      "ok": true,
+      "detail": "18"
+    },
+    {
+      "name": "title_le_25_chars",
+      "ok": true,
+      "detail": "20"
+    },
+    {
+      "name": "title_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "english_title_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "english_title_in_pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "author_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "affiliation_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "corresponding_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cn_classification",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_abstract_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_abstract_4labels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_abstract_wordlike_le_300",
+      "ok": true,
+      "detail": "266"
+    },
+    {
+      "name": "zh_keywords_6",
+      "ok": true,
+      "detail": "安全工程，职业事故，缺勤时长，长期缺勤，行业构成，欧洲工作事故统计"
+    },
+    {
+      "name": "zh_keywords_first_safety_engineering",
+      "ok": true,
+      "detail": "安全工程"
+    },
+    {
+      "name": "zh_keywords_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "en_abstract_4labels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "en_abstract_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "en_abstract_ge_300_words",
+      "ok": true,
+      "detail": "313"
+    },
+    {
+      "name": "en_keywords_6",
+      "ok": true,
+      "detail": "Safety engineering; Occupational accidents; Days lost; Long-term absence; Industry composition; Eurostat ESAW"
+    },
+    {
+      "name": "en_keywords_first_safety_engineering",
+      "ok": true,
+      "detail": "Safety engineering"
+    },
+    {
+      "name": "en_keywords_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all_body_paragraphs_present",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "heading:1 引言",
+      "ok": true,
+      "detail": "1 引言"
+    },
+    {
+      "name": "heading:2 数据与方法",
+      "ok": true,
+      "detail": "2 数据与方法"
+    },
+    {
+      "name": "heading:3 结果",
+      "ok": true,
+      "detail": "3 结果"
+    },
+    {
+      "name": "heading:4 讨论",
+      "ok": true,
+      "detail": "4 讨论"
+    },
+    {
+      "name": "heading:5 结论",
+      "ok": true,
+      "detail": "5 结论"
+    },
+    {
+      "name": "heading:声明",
+      "ok": true,
+      "detail": "声明"
+    },
+    {
+      "name": "heading:2.1 数据来源与指标",
+      "ok": true,
+      "detail": "2.1 数据来源与指标"
+    },
+    {
+      "name": "heading:2.2 样本构建与定义",
+      "ok": true,
+      "detail": "2.2 样本构建与定义"
+    },
+    {
+      "name": "heading:2.3 统计分析与报告",
+      "ok": true,
+      "detail": "2.3 统计分析与报告"
+    },
+    {
+      "name": "heading:2.4 偏倚与缺失",
+      "ok": true,
+      "detail": "2.4 偏倚与缺失"
+    },
+    {
+      "name": "heading:3.1 样本与报告完整性",
+      "ok": true,
+      "detail": "3.1 样本与报告完整性"
+    },
+    {
+      "name": "heading:3.2 国家层面份额与配对变化",
+      "ok": true,
+      "detail": "3.2 国家层面份额与配对变化"
+    },
+    {
+      "name": "heading:3.3 行业构成与行业外对照",
+      "ok": true,
+      "detail": "3.3 行业构成与行业外对照"
+    },
+    {
+      "name": "heading:3.4 2014年格局与两年比较",
+      "ok": true,
+      "detail": "3.4 2014年格局与两年比较"
+    },
+    {
+      "name": "heading:3.5 行业层变化与敏感性",
+      "ok": true,
+      "detail": "3.5 行业层变化与敏感性"
+    },
+    {
+      "name": "headings_count_15",
+      "ok": true,
+      "detail": "15"
+    },
+    {
+      "name": "omml_formula_present",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "omml_contains_share",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_linear_latex_residue",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "formula_label_eq1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "superscript_citation_runs",
+      "ok": true,
+      "detail": "31"
+    },
+    {
+      "name": "refs_19",
+      "ok": true,
+      "detail": "19"
+    },
+    {
+      "name": "all_refs_in_docx",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "refs_numbering_1_to_19",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_refs_english_lines_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "zh_refs_english_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_refs_selfcite_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "cn_refs_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tables_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "table_rows_pattern",
+      "ok": true,
+      "detail": "[8, 7, 22]"
+    },
+    {
+      "name": "tables_have_content",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "t1a_rows_values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "t1a_threshold_row",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "t1b_change_row",
+      "ok": true,
+      "detail": "全部共同国家变化/百分点|15|+1.34|−2.57至2.81|−2.43至3.33|9/6|0.6496"
+    },
+    {
+      "name": "t2_rowB_values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "t2_rowI_values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "t2_rowU_values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tables_three_line_all",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "table_cell_font_8pt",
+      "ok": true,
+      "detail": "[8.0]"
+    },
+    {
+      "name": "table_header_repeat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "table_rows_cant_split",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "table_total_width_le_16cm",
+      "ok": true,
+      "detail": "[16.0, 15.79, 15.99]"
+    },
+    {
+      "name": "images_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "images_width_15.0cm",
+      "ok": true,
+      "detail": "[15.0, 15.0, 15.0]"
+    },
+    {
+      "name": "image_heights_ratio",
+      "ok": true,
+      "detail": "[7.03, 14.38, 9.2]"
+    },
+    {
+      "name": "media_3_files",
+      "ok": true,
+      "detail": "['word/media/image1.png', 'word/media/image2.png', 'word/media/image3.png']"
+    },
+    {
+      "name": "media_match_source_png",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "fig_caption_zh_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_en_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_pair_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_zh_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_en_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_pair_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_zh_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_en_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_pair_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_sources_mentioned",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:伦理声明：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:数据与代码可用性：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:利益冲突声明与基金项目：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:作者贡献：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:AI使用声明：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:报告规范：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "repo_url_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "supp_items_5",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "supp_items_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "author_info:收稿日期：2026-12-26",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "author_info:基金项目：无",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "author_info:作者简介：王呈瑄",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "author_info:通信作者：王呈瑄",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "author_info:通信地址：江苏省徐州市大学路1号中国矿业大学安全工程学院（221116）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "author_info:电话：15905213607",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_md_artifacts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_todo_placeholders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_title_page1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_tables_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_figures_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_author_info_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_no_todo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_all_pages_have_content",
+      "ok": true,
+      "detail": "[3057, 1878, 1841, 1988, 1723, 3778, 2673, 332, 542]"
+    },
+    {
+      "name": "all_body_paragraphs_in_pdf",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "pdf_total_images_3",
+      "ok": true,
+      "detail": "3"
+    }
+  ]
+}
