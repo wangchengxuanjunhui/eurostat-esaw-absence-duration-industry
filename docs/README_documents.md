@@ -1,6 +1,6 @@
 # Repository documents and manuscript cross-references
 
-This index maps the supporting documents in `docs/` and `supplementary/` to their files in this repository and to the sections of `manuscript/Manuscript_draft_v0.4.md`, the Chinese submission manuscript `manuscript/Manuscript_zh_v2.md` (earlier target journal) and the Chinese submission manuscript v4 `manuscript/Manuscript_zh_v4_安全与环境学报.md` that they support. The primary long-term absence measure is share21, the sum of the four long bands divided by the seven-band sum; sector contrasts use the rest-of-industry contrast as the primary comparison and the conventional national-share contrast alongside.
+This index maps the supporting documents in `docs/` and `supplementary/` to their files in this repository and to the sections of `manuscript/Manuscript_draft_v0.4.md`, the Chinese submission manuscript `manuscript/Manuscript_zh_v2.md` (earlier target journal) the Chinese submission manuscript v4 `manuscript/Manuscript_zh_v4_安全与环境学报.md` and the final Chinese submission manuscript v5 `manuscript/Manuscript_zh_v5_安全与环境学报.md` that they support. The primary long-term absence measure is share21, the sum of the four long bands divided by the seven-band sum; sector contrasts use the rest-of-industry contrast as the primary comparison and the conventional national-share contrast alongside.
 
 | Document | File in this repository | Content | Manuscript section(s) |
 |---|---|---|---|
@@ -34,6 +34,8 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 | Quality gate report | `docs/quality_gate_report.md` | Paper quality gate output (100/100, PASS) | Submission readiness |
 | Chinese submission manuscript v2 | `manuscript/Manuscript_zh_v2.md` | Chinese submission manuscript v2 for the earlier target journal | All sections |
 | Chinese submission manuscript v4 (《安全与环境学报》) | `manuscript/Manuscript_zh_v4_安全与环境学报.md` | Condensed single-column Chinese submission manuscript v4 for 《安全与环境学报》 | All sections |
+| Chinese submission manuscript v5 (《安全与环境学报》) | `manuscript/Manuscript_zh_v5_安全与环境学报.md` | Final Chinese submission manuscript v5 submitted to 《安全与环境学报》 (author block, co-author contribution and wording compressions; numbers unchanged from v4) | All sections |
+| Pre-submission check record (AH262152) | `docs/submission_check_record_AH262152.md` | Pre-submission gate summary, authorship verification and submission receipt for v5 | Submission readiness |
 | Adversarial review zh v1 | `docs/adversarial_review_zh_v1.md` | Gate B adversarial review of Chinese v1 (three vendors) | Revision history |
 | Revision notes zh v2 | `docs/revision_notes_zh_v2.md` | Point-by-point response and verification record for Chinese v2 | Revision history |
 | Adversarial review zh v3 | `docs/adversarial_review_zh_v3.md` | Gate B adversarial review of Chinese v3 (three vendors, P0 cleared) | Revision history |
@@ -63,4 +65,6 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 - `docs/self_citation_verification_aqhj.md` - self-citation verification for 《安全与环境学报》.
 - `docs/journal_switch_cssj.md` - journal-switch record for 《中国安全科学学报》.
 - `manuscript/Manuscript_zh_v4_安全与环境学报.md` - Chinese submission manuscript v4 for 《安全与环境学报》.
+- `manuscript/Manuscript_zh_v5_安全与环境学报.md` - final Chinese submission manuscript v5 for 《安全与环境学报》.
+- `docs/submission_check_record_AH262152.md` - pre-submission check record and submission receipt for v5.
 - `docs/Numbers_traceability.md` - mapping of manuscript numbers to results files.
