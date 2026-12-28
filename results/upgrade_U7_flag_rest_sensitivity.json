@@ -1,0 +1,1818 @@
+{
+ "meta": {
+  "purpose": "Gate B v2 P1-A sensitivity: 2014 rest-of-industry contrast excluding 2014 break-flagged countries BE, FR, NL",
+  "year": 2014,
+  "excluded_countries": [
+   "BE",
+   "FR",
+   "NL"
+  ],
+  "seed": 20261225,
+  "bootstrap_B": 2000,
+  "eligibility": "elig_090 == 1 (country TOTAL coverage >= 0.90 and section coverage >= 0.90); reportable n >= 10",
+  "rest_contrast_definition": "100 * (section share21 - pooled share21 of the remaining 20 one-digit sections in the same country-year)",
+  "bh_family": "reportable sections with n >= 10 after exclusion (20 sections, A-S and U; T excluded with n = 6)"
+ },
+ "assertions": {
+  "total": 59,
+  "failed": 0,
+  "fails": []
+ },
+ "summary": {
+  "n_sections_total": 21,
+  "n_reportable_primary": 20,
+  "n_reportable_sensitivity": 20,
+  "reportable_membership_unchanged": true,
+  "median_of_section_medians_primary": 0.9398,
+  "median_of_section_medians_sensitivity": 0.8467,
+  "spearman_section_medians": 0.982,
+  "ci_above_zero_sensitivity": [
+   "A",
+   "B",
+   "F",
+   "H",
+   "R"
+  ],
+  "ci_below_zero_sensitivity": [
+   "C",
+   "G",
+   "I",
+   "N"
+  ],
+  "bh_lt_05_primary": [
+   "A",
+   "B",
+   "F",
+   "G",
+   "H",
+   "I",
+   "N"
+  ],
+  "bh_lt_05_sensitivity": [
+   "A",
+   "B",
+   "F",
+   "G",
+   "I",
+   "N",
+   "R"
+  ],
+  "q_status_changes": {
+   "H": {
+    "primary_q": 0.03294,
+    "sensitivity_q": 0.05486,
+    "primary_lt_05": true,
+    "sensitivity_lt_05": false
+   },
+   "R": {
+    "primary_q": 0.054205,
+    "sensitivity_q": 0.030603,
+    "primary_lt_05": false,
+    "sensitivity_lt_05": true
+   }
+  },
+  "sign_flip_sections": [
+   "J",
+   "P"
+  ],
+  "top5_sensitivity": [
+   [
+    "U",
+    9.97,
+    10
+   ],
+   [
+    "A",
+    8.28,
+    14
+   ],
+   [
+    "B",
+    7.96,
+    13
+   ],
+   [
+    "F",
+    5.12,
+    13
+   ],
+   [
+    "R",
+    4.95,
+    14
+   ]
+  ],
+  "bottom5_sensitivity": [
+   [
+    "I",
+    -7.88,
+    15
+   ],
+   [
+    "C",
+    -4.07,
+    14
+   ],
+   [
+    "G",
+    -3.85,
+    15
+   ],
+   [
+    "D",
+    -3.1,
+    15
+   ],
+   [
+    "Q",
+    -3.1,
+    15
+   ]
+  ],
+  "max_abs_median_delta_pp": {
+   "section": "U",
+   "delta": 2.96
+  }
+ },
+ "per_section": {
+  "A": {
+   "primary": {
+    "n": 17,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 8.21,
+    "median_raw": 8.211251702631007,
+    "q1": 5.15,
+    "q3": 14.76,
+    "ci95": [
+     5.15,
+     14.76,
+     8.21
+    ],
+    "wilcoxon": {
+     "n_nonzero": 17,
+     "W_plus": 144.0,
+     "z": 3.195,
+     "p_two_sided": 0.001397
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.00735
+   },
+   "excluded_2014_flag": {
+    "n": 14,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 8.28,
+    "median_raw": 8.275203202232323,
+    "q1": 5.73,
+    "q3": 14.83,
+    "ci95": [
+     6.24,
+     14.75,
+     8.28
+    ],
+    "wilcoxon": {
+     "n_nonzero": 14,
+     "W_plus": 104.0,
+     "z": 3.233,
+     "p_two_sided": 0.001225
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.009827
+   },
+   "delta_median_pp": 0.07,
+   "sign_change": false,
+   "q_lt_05_primary": true,
+   "q_lt_05_sensitivity": true
+  },
+  "B": {
+   "primary": {
+    "n": 15,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 7.96,
+    "median_raw": 7.960175455205276,
+    "q1": 4.6,
+    "q3": 15.16,
+    "ci95": [
+     4.21,
+     15.49,
+     7.96
+    ],
+    "wilcoxon": {
+     "n_nonzero": 15,
+     "W_plus": 116.0,
+     "z": 3.181,
+     "p_two_sided": 0.00147
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.00735
+   },
+   "excluded_2014_flag": {
+    "n": 13,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 7.96,
+    "median_raw": 7.960175455205276,
+    "q1": 5.0,
+    "q3": 15.49,
+    "ci95": [
+     5.0,
+     15.49,
+     7.96
+    ],
+    "wilcoxon": {
+     "n_nonzero": 13,
+     "W_plus": 88.0,
+     "z": 2.97,
+     "p_two_sided": 0.002977
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.014885
+   },
+   "delta_median_pp": 0.0,
+   "sign_change": false,
+   "q_lt_05_primary": true,
+   "q_lt_05_sensitivity": true
+  },
+  "C": {
+   "primary": {
+    "n": 17,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -3.91,
+    "median_raw": -3.9115160187129403,
+    "q1": -4.9,
+    "q3": -1.52,
+    "ci95": [
+     -4.9,
+     -1.52,
+     -3.91
+    ],
+    "wilcoxon": {
+     "n_nonzero": 17,
+     "W_plus": 34.0,
+     "z": -2.012,
+     "p_two_sided": 0.044234
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.088468
+   },
+   "excluded_2014_flag": {
+    "n": 14,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -4.07,
+    "median_raw": -4.068468661037697,
+    "q1": -4.86,
+    "q3": -1.63,
+    "ci95": [
+     -4.86,
+     -1.52,
+     -4.07
+    ],
+    "wilcoxon": {
+     "n_nonzero": 14,
+     "W_plus": 24.0,
+     "z": -1.789,
+     "p_two_sided": 0.073594
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.133807
+   },
+   "delta_median_pp": -0.16,
+   "sign_change": false,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  },
+  "D": {
+   "primary": {
+    "n": 17,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -3.1,
+    "median_raw": -3.1000525210084007,
+    "q1": -6.84,
+    "q3": 5.63,
+    "ci95": [
+     -6.84,
+     5.63,
+     -3.1
+    ],
+    "wilcoxon": {
+     "n_nonzero": 17,
+     "W_plus": 57.0,
+     "z": -0.923,
+     "p_two_sided": 0.355959
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.444949
+   },
+   "excluded_2014_flag": {
+    "n": 15,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -3.1,
+    "median_raw": -3.1000525210084007,
+    "q1": -5.58,
+    "q3": 5.82,
+    "ci95": [
+     -4.33,
+     5.63,
+     -3.1
+    ],
+    "wilcoxon": {
+     "n_nonzero": 15,
+     "W_plus": 50.0,
+     "z": -0.568,
+     "p_two_sided": 0.570061
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.600064
+   },
+   "delta_median_pp": 0.0,
+   "sign_change": false,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  },
+  "E": {
+   "primary": {
+    "n": 18,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 1.62,
+    "median_raw": 1.6204074863646944,
+    "q1": -3.62,
+    "q3": 2.93,
+    "ci95": [
+     -2.64,
+     2.62,
+     1.62
+    ],
+    "wilcoxon": {
+     "n_nonzero": 18,
+     "W_plus": 91.0,
+     "z": 0.24,
+     "p_two_sided": 0.810697
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.853365
+   },
+   "excluded_2014_flag": {
+    "n": 15,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 1.83,
+    "median_raw": 1.8260298320563362,
+    "q1": -0.87,
+    "q3": 2.83,
+    "ci95": [
+     -0.78,
+     2.62,
+     1.83
+    ],
+    "wilcoxon": {
+     "n_nonzero": 15,
+     "W_plus": 77.0,
+     "z": 0.966,
+     "p_two_sided": 0.334277
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.445703
+   },
+   "delta_median_pp": 0.21,
+   "sign_change": false,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  },
+  "F": {
+   "primary": {
+    "n": 16,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 5.52,
+    "median_raw": 5.5158864861485934,
+    "q1": 3.62,
+    "q3": 7.11,
+    "ci95": [
+     3.64,
+     7.4,
+     5.52
+    ],
+    "wilcoxon": {
+     "n_nonzero": 16,
+     "W_plus": 136.0,
+     "z": 3.516,
+     "p_two_sided": 0.000438
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.00438
+   },
+   "excluded_2014_flag": {
+    "n": 13,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 5.12,
+    "median_raw": 5.1218708827404535,
+    "q1": 3.64,
+    "q3": 6.76,
+    "ci95": [
+     3.64,
+     6.76,
+     5.12
+    ],
+    "wilcoxon": {
+     "n_nonzero": 13,
+     "W_plus": 91.0,
+     "z": 3.18,
+     "p_two_sided": 0.001474
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.009827
+   },
+   "delta_median_pp": -0.4,
+   "sign_change": false,
+   "q_lt_05_primary": true,
+   "q_lt_05_sensitivity": true
+  },
+  "G": {
+   "primary": {
+    "n": 18,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -3.75,
+    "median_raw": -3.754776306718041,
+    "q1": -6.66,
+    "q3": -1.12,
+    "ci95": [
+     -6.13,
+     -1.36,
+     -3.75
+    ],
+    "wilcoxon": {
+     "n_nonzero": 18,
+     "W_plus": 26.0,
+     "z": -2.591,
+     "p_two_sided": 0.009563
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.03294
+   },
+   "excluded_2014_flag": {
+    "n": 15,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -3.85,
+    "median_raw": -3.8510008094782555,
+    "q1": -6.54,
+    "q3": -1.47,
+    "ci95": [
+     -7.64,
+     -2.05,
+     -3.85
+    ],
+    "wilcoxon": {
+     "n_nonzero": 15,
+     "W_plus": 16.0,
+     "z": -2.499,
+     "p_two_sided": 0.012453
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.03558
+   },
+   "delta_median_pp": -0.1,
+   "sign_change": false,
+   "q_lt_05_primary": true,
+   "q_lt_05_sensitivity": true
+  },
+  "H": {
+   "primary": {
+    "n": 17,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 3.7,
+    "median_raw": 3.698163145785638,
+    "q1": 0.12,
+    "q3": 5.56,
+    "ci95": [
+     0.12,
+     5.56,
+     3.7
+    ],
+    "wilcoxon": {
+     "n_nonzero": 17,
+     "W_plus": 131.0,
+     "z": 2.58,
+     "p_two_sided": 0.009882
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.03294
+   },
+   "excluded_2014_flag": {
+    "n": 14,
+    "countries": [
+     "BG",
+     "CH",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 3.44,
+    "median_raw": 3.436552444887858,
+    "q1": 0.27,
+    "q3": 5.7,
+    "ci95": [
+     0.12,
+     5.75,
+     3.44
+    ],
+    "wilcoxon": {
+     "n_nonzero": 14,
+     "W_plus": 89.0,
+     "z": 2.291,
+     "p_two_sided": 0.021944
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.05486
+   },
+   "delta_median_pp": -0.26,
+   "sign_change": false,
+   "q_lt_05_primary": true,
+   "q_lt_05_sensitivity": false
+  },
+  "I": {
+   "primary": {
+    "n": 18,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -7.06,
+    "median_raw": -7.0628402988857175,
+    "q1": -8.85,
+    "q3": -1.55,
+    "ci95": [
+     -8.61,
+     -2.65,
+     -7.06
+    ],
+    "wilcoxon": {
+     "n_nonzero": 18,
+     "W_plus": 4.0,
+     "z": -3.549,
+     "p_two_sided": 0.000386
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.00438
+   },
+   "excluded_2014_flag": {
+    "n": 15,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -7.88,
+    "median_raw": -7.876514087889874,
+    "q1": -10.12,
+    "q3": -5.32,
+    "ci95": [
+     -11.14,
+     -6.12,
+     -7.88
+    ],
+    "wilcoxon": {
+     "n_nonzero": 15,
+     "W_plus": 2.0,
+     "z": -3.294,
+     "p_two_sided": 0.000987
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.009827
+   },
+   "delta_median_pp": -0.82,
+   "sign_change": false,
+   "q_lt_05_primary": true,
+   "q_lt_05_sensitivity": true
+  },
+  "J": {
+   "primary": {
+    "n": 18,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 0.35,
+    "median_raw": 0.3483212480503317,
+    "q1": -2.24,
+    "q3": 6.56,
+    "ci95": [
+     -1.78,
+     5.56,
+     0.35
+    ],
+    "wilcoxon": {
+     "n_nonzero": 18,
+     "W_plus": 105.0,
+     "z": 0.849,
+     "p_two_sided": 0.395752
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.465591
+   },
+   "excluded_2014_flag": {
+    "n": 15,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -0.06,
+    "median_raw": -0.055434843166751735,
+    "q1": -2.82,
+    "q3": 5.56,
+    "ci95": [
+     -2.94,
+     3.55,
+     -0.06
+    ],
+    "wilcoxon": {
+     "n_nonzero": 15,
+     "W_plus": 70.0,
+     "z": 0.568,
+     "p_two_sided": 0.570061
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.600064
+   },
+   "delta_median_pp": -0.41,
+   "sign_change": true,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  },
+  "K": {
+   "primary": {
+    "n": 18,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 1.49,
+    "median_raw": 1.493174078237991,
+    "q1": -2.45,
+    "q3": 6.63,
+    "ci95": [
+     -2.39,
+     6.37,
+     1.49
+    ],
+    "wilcoxon": {
+     "n_nonzero": 18,
+     "W_plus": 114.0,
+     "z": 1.241,
+     "p_two_sided": 0.214537
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.306481
+   },
+   "excluded_2014_flag": {
+    "n": 15,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 0.04,
+    "median_raw": 0.03841894923526379,
+    "q1": -3.39,
+    "q3": 6.11,
+    "ci95": [
+     -2.52,
+     5.51,
+     0.04
+    ],
+    "wilcoxon": {
+     "n_nonzero": 15,
+     "W_plus": 72.0,
+     "z": 0.682,
+     "p_two_sided": 0.495521
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.582966
+   },
+   "delta_median_pp": -1.45,
+   "sign_change": false,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  },
+  "L": {
+   "primary": {
+    "n": 17,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 2.71,
+    "median_raw": 2.7080934031703086,
+    "q1": -0.68,
+    "q3": 9.6,
+    "ci95": [
+     -0.68,
+     9.6,
+     2.71
+    ],
+    "wilcoxon": {
+     "n_nonzero": 17,
+     "W_plus": 117.0,
+     "z": 1.917,
+     "p_two_sided": 0.055213
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.100387
+   },
+   "excluded_2014_flag": {
+    "n": 14,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 3.04,
+    "median_raw": 3.044082361301742,
+    "q1": -0.33,
+    "q3": 9.74,
+    "ci95": [
+     -0.68,
+     9.39,
+     3.04
+    ],
+    "wilcoxon": {
+     "n_nonzero": 14,
+     "W_plus": 87.0,
+     "z": 2.166,
+     "p_two_sided": 0.030327
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.067393
+   },
+   "delta_median_pp": 0.33,
+   "sign_change": false,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  },
+  "M": {
+   "primary": {
+    "n": 18,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 0.39,
+    "median_raw": 0.3864922967853457,
+    "q1": -2.81,
+    "q3": 2.23,
+    "ci95": [
+     -2.55,
+     1.98,
+     0.39
+    ],
+    "wilcoxon": {
+     "n_nonzero": 18,
+     "W_plus": 80.0,
+     "z": -0.24,
+     "p_two_sided": 0.810697
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.853365
+   },
+   "excluded_2014_flag": {
+    "n": 15,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 0.36,
+    "median_raw": 0.36175373707607594,
+    "q1": -2.72,
+    "q3": 1.93,
+    "ci95": [
+     -2.55,
+     0.66,
+     0.36
+    ],
+    "wilcoxon": {
+     "n_nonzero": 15,
+     "W_plus": 56.0,
+     "z": -0.227,
+     "p_two_sided": 0.82028
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.82028
+   },
+   "delta_median_pp": -0.03,
+   "sign_change": false,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  },
+  "N": {
+   "primary": {
+    "n": 17,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -1.8,
+    "median_raw": -1.8001142578877527,
+    "q1": -8.01,
+    "q3": -0.26,
+    "ci95": [
+     -8.01,
+     -0.26,
+     -1.8
+    ],
+    "wilcoxon": {
+     "n_nonzero": 17,
+     "W_plus": 26.0,
+     "z": -2.391,
+     "p_two_sided": 0.016822
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.048063
+   },
+   "excluded_2014_flag": {
+    "n": 14,
+    "countries": [
+     "BG",
+     "CH",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -2.49,
+    "median_raw": -2.494962491661787,
+    "q1": -8.28,
+    "q3": -0.9,
+    "ci95": [
+     -8.22,
+     -0.8,
+     -2.49
+    ],
+    "wilcoxon": {
+     "n_nonzero": 14,
+     "W_plus": 8.0,
+     "z": -2.794,
+     "p_two_sided": 0.005213
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.020852
+   },
+   "delta_median_pp": -0.69,
+   "sign_change": false,
+   "q_lt_05_primary": true,
+   "q_lt_05_sensitivity": true
+  },
+  "O": {
+   "primary": {
+    "n": 14,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "EE",
+     "FI",
+     "FR",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -2.95,
+    "median_raw": -2.9519968325666057,
+    "q1": -6.23,
+    "q3": 2.38,
+    "ci95": [
+     -6.56,
+     2.98,
+     -2.95
+    ],
+    "wilcoxon": {
+     "n_nonzero": 14,
+     "W_plus": 37.0,
+     "z": -0.973,
+     "p_two_sided": 0.330536
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.440715
+   },
+   "excluded_2014_flag": {
+    "n": 11,
+    "countries": [
+     "BG",
+     "CH",
+     "EE",
+     "FI",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -3.09,
+    "median_raw": -3.0942924664545624,
+    "q1": -5.9,
+    "q3": 1.63,
+    "ci95": [
+     -6.56,
+     3.12,
+     -3.09
+    ],
+    "wilcoxon": {
+     "n_nonzero": 11,
+     "W_plus": 22.0,
+     "z": -0.978,
+     "p_two_sided": 0.328065
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.445703
+   },
+   "delta_median_pp": -0.14,
+   "sign_change": false,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  },
+  "P": {
+   "primary": {
+    "n": 17,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -0.11,
+    "median_raw": -0.11264050732950892,
+    "q1": -1.95,
+    "q3": 2.92,
+    "ci95": [
+     -1.95,
+     2.92,
+     -0.11
+    ],
+    "wilcoxon": {
+     "n_nonzero": 17,
+     "W_plus": 76.0,
+     "z": -0.024,
+     "p_two_sided": 0.981117
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.981117
+   },
+   "excluded_2014_flag": {
+    "n": 14,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 1.33,
+    "median_raw": 1.3316567757076707,
+    "q1": -1.44,
+    "q3": 2.99,
+    "ci95": [
+     -1.09,
+     3.01,
+     1.33
+    ],
+    "wilcoxon": {
+     "n_nonzero": 14,
+     "W_plus": 67.0,
+     "z": 0.91,
+     "p_two_sided": 0.362686
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.453358
+   },
+   "delta_median_pp": 1.44,
+   "sign_change": true,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  },
+  "Q": {
+   "primary": {
+    "n": 18,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -1.92,
+    "median_raw": -1.9243243774274137,
+    "q1": -5.97,
+    "q3": 1.55,
+    "ci95": [
+     -5.88,
+     1.18,
+     -1.92
+    ],
+    "wilcoxon": {
+     "n_nonzero": 18,
+     "W_plus": 53.0,
+     "z": -1.415,
+     "p_two_sided": 0.156955
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.261592
+   },
+   "excluded_2014_flag": {
+    "n": 15,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "HU",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": -3.1,
+    "median_raw": -3.0966394264018815,
+    "q1": -6.07,
+    "q3": 1.43,
+    "ci95": [
+     -6.06,
+     1.68,
+     -3.1
+    ],
+    "wilcoxon": {
+     "n_nonzero": 15,
+     "W_plus": 27.0,
+     "z": -1.874,
+     "p_two_sided": 0.060893
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.121786
+   },
+   "delta_median_pp": -1.18,
+   "sign_change": false,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  },
+  "R": {
+   "primary": {
+    "n": 17,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 4.73,
+    "median_raw": 4.732190727463986,
+    "q1": -0.51,
+    "q3": 8.45,
+    "ci95": [
+     -0.51,
+     8.45,
+     4.73
+    ],
+    "wilcoxon": {
+     "n_nonzero": 17,
+     "W_plus": 125.0,
+     "z": 2.296,
+     "p_two_sided": 0.021682
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.054205
+   },
+   "excluded_2014_flag": {
+    "n": 14,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 4.95,
+    "median_raw": 4.948609529996704,
+    "q1": 0.26,
+    "q3": 8.11,
+    "ci95": [
+     1.04,
+     8.45,
+     4.95
+    ],
+    "wilcoxon": {
+     "n_nonzero": 14,
+     "W_plus": 94.0,
+     "z": 2.605,
+     "p_two_sided": 0.009181
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.030603
+   },
+   "delta_median_pp": 0.22,
+   "sign_change": false,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": true
+  },
+  "S": {
+   "primary": {
+    "n": 17,
+    "countries": [
+     "BE",
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "FR",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "NL",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 1.73,
+    "median_raw": 1.7276623085240028,
+    "q1": -0.85,
+    "q3": 5.06,
+    "ci95": [
+     -0.85,
+     5.06,
+     1.73
+    ],
+    "wilcoxon": {
+     "n_nonzero": 17,
+     "W_plus": 120.0,
+     "z": 2.059,
+     "p_two_sided": 0.039474
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.08772
+   },
+   "excluded_2014_flag": {
+    "n": 14,
+    "countries": [
+     "BG",
+     "CH",
+     "DK",
+     "EE",
+     "ES",
+     "FI",
+     "IE",
+     "IT",
+     "LU",
+     "LV",
+     "MT",
+     "PL",
+     "PT",
+     "UK"
+    ],
+    "median": 1.51,
+    "median_raw": 1.5118481779536426,
+    "q1": -1.08,
+    "q3": 4.67,
+    "ci95": [
+     -1.08,
+     4.65,
+     1.51
+    ],
+    "wilcoxon": {
+     "n_nonzero": 14,
+     "W_plus": 79.0,
+     "z": 1.664,
+     "p_two_sided": 0.096197
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.160328
+   },
+   "delta_median_pp": -0.22,
+   "sign_change": false,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  },
+  "T": {
+   "primary": {
+    "n": 8,
+    "countries": [
+     "BE",
+     "CH",
+     "ES",
+     "FI",
+     "FR",
+     "IT",
+     "LU",
+     "PT"
+    ],
+    "median": 15.87,
+    "median_raw": 15.873404932390786,
+    "q1": 6.42,
+    "q3": 21.75,
+    "ci95": [
+     4.56,
+     22.29,
+     15.87
+    ],
+    "wilcoxon": {
+     "n_nonzero": 8,
+     "W_plus": 35.0,
+     "z": 2.38,
+     "p_two_sided": 0.01729
+    },
+    "reportable": false,
+    "q_wilcoxon_bh": null
+   },
+   "excluded_2014_flag": {
+    "n": 6,
+    "countries": [
+     "CH",
+     "ES",
+     "FI",
+     "IT",
+     "LU",
+     "PT"
+    ],
+    "median": 15.87,
+    "median_raw": 15.873404932390786,
+    "q1": 7.12,
+    "q3": 20.42,
+    "ci95": [
+     0.08,
+     21.57,
+     15.87
+    ],
+    "wilcoxon": {
+     "n_nonzero": 6,
+     "W_plus": 20.0,
+     "z": 1.992,
+     "p_two_sided": 0.046399
+    },
+    "reportable": false,
+    "q_wilcoxon_bh": null
+   },
+   "delta_median_pp": 0.0,
+   "sign_change": false,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  },
+  "U": {
+   "primary": {
+    "n": 12,
+    "countries": [
+     "BE",
+     "CH",
+     "DK",
+     "ES",
+     "FI",
+     "FR",
+     "HU",
+     "IT",
+     "LU",
+     "MT",
+     "PL",
+     "PT"
+    ],
+    "median": 7.01,
+    "median_raw": 7.013386831495271,
+    "q1": -5.79,
+    "q3": 42.0,
+    "ci95": [
+     -8.46,
+     45.73,
+     7.01
+    ],
+    "wilcoxon": {
+     "n_nonzero": 12,
+     "W_plus": 55.0,
+     "z": 1.255,
+     "p_two_sided": 0.209427
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.306481
+   },
+   "excluded_2014_flag": {
+    "n": 10,
+    "countries": [
+     "CH",
+     "DK",
+     "ES",
+     "FI",
+     "HU",
+     "IT",
+     "LU",
+     "MT",
+     "PL",
+     "PT"
+    ],
+    "median": 9.97,
+    "median_raw": 9.966836000266659,
+    "q1": -10.86,
+    "q3": 49.45,
+    "ci95": [
+     -13.78,
+     53.17,
+     9.97
+    ],
+    "wilcoxon": {
+     "n_nonzero": 10,
+     "W_plus": 40.0,
+     "z": 1.274,
+     "p_two_sided": 0.202622
+    },
+    "reportable": true,
+    "q_wilcoxon_bh": 0.311726
+   },
+   "delta_median_pp": 2.96,
+   "sign_change": false,
+   "q_lt_05_primary": false,
+   "q_lt_05_sensitivity": false
+  }
+ }
+}
