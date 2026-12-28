@@ -1,0 +1,23 @@
+{
+ "checks": 442,
+ "failed": 0,
+ "fails": [],
+ "checklist_rows": 34,
+ "reported": 33,
+ "partial": 0,
+ "pending": 0,
+ "na": 1,
+ "coverage_non_na_pct": 100.0,
+ "coverage_all_pct": 97.1,
+ "manuscript_lines": 518,
+ "manuscript_chars": 93013,
+ "abstract_words": 342,
+ "abstract_tokens_with_labels": 346,
+ "keywords": 6,
+ "tables": 6,
+ "figures": 5,
+ "references": 22,
+ "injepi_self_citations": 4,
+ "line_anchors_checked": 100,
+ "verdict": "PASS"
+}
