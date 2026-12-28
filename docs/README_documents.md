@@ -72,7 +72,9 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 | Gate A page-inspection record en v5 | `docs/gate_checks_gateA_en_v5.md` | Page-by-page visual inspection of the 42-page English v5 proof | Submission readiness |
 | Adversarial review en v5 | `docs/adversarial_review_en_v5.md` | Gate B final confirmation review of the English submission manuscript v5 (five vendors; no P0 remains) | Revision history |
 | Submission final check en v5 | `docs/submission_final_check_en_v5.md` | Pre-submission final checks of the English submission manuscript v5 (number reconciliation, STROBE, Additional file, gates, repository, locks) | Submission readiness |
-| Cover letter (Injury Epidemiology) | `docs/cover_letter_injury_epidemiology.md` | Cover letter for the English submission manuscript v5 to Injury Epidemiology | Submission readiness |
+| Cover letter (Injury Epidemiology) | `docs/cover_letter_injury_epidemiology.md` | Cover letter for the English submission manuscript v6 to Injury Epidemiology | Submission readiness |
+| Submission final check en v6 | `docs/submission_final_check_en_v6.md` | Pre-submission final checks of the English submission manuscript v6 (number reconciliation, STROBE, Additional file, gates, submission package, locks) | Submission readiness |
+| Submission package verify en v6 | `docs/submission_package_verify_en_v6.md` | Submission package v6 consistency verification (manifest hashes, DOCX content coverage, figure resolution) | Submission readiness |
 | English submission manuscript v6 (Injury Epidemiology) | `manuscript/Manuscript_en_v6_InjuryEpidemiology.md` | Current English submission manuscript v6 for Injury Epidemiology (pre-submission hygiene wording revision; numbers unchanged from v5) | All sections |
 | Additional file 1 v6 (Injury Epidemiology) | `supplementary/Additional_file_1_InjuryEpidemiology_v6.md` | Supplementary Tables S1 to S9 and the completed STROBE checklist for the English submission manuscript v6 | Supplementary material |
 | STROBE checklist en v6 | `docs/STROBE_checklist_en_v6.md` | STROBE checklist for the English submission manuscript v6 (34 sub-items with line anchors, Reported 33 of 34 = 97.1%) | Reporting guideline statement |
@@ -144,3 +146,5 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 - `docs/STROBE_checklist_en_v6.md` - STROBE checklist for the English submission manuscript v6.
 - `docs/revision_notes_en_v6.md` - revision notes for the English submission manuscript v6.
 - `docs/gate_checks_gateA_en_v6.md` - Gate A page-inspection record for the English v6 proof.
+- `docs/submission_final_check_en_v6.md` - pre-submission final check record for the English submission manuscript v6.
+- `docs/submission_package_verify_en_v6.md` - submission package v6 consistency record.
