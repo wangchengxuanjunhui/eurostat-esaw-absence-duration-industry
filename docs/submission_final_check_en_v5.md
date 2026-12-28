@@ -43,7 +43,7 @@
 
 ## 四、公开仓库同步（v5 门 B 记录、终检记录与投稿信）
 
-- 同步记录 `公开仓库同步_en_v6_2026-12-28.md`：新增 3 项（docs/adversarial_review_en_v5.md、docs/submission_final_check_en_v5.md、docs/cover_letter_injury_epidemiology.md），更新 3 项（README.md、docs/README_documents.md 与 docs/quality_gate_report.md），仓库由 181 增至 184 blob。verify_repo_env6 匿名回读 184/184 一致，VERDICT PASS。
+- 同步记录 `公开仓库同步_en_v6_2026-12-28.md`：新增 3 项（docs/adversarial_review_en_v5.md、docs/submission_final_check_en_v5.md、docs/cover_letter_injury_epidemiology.md），更新 3 项（README.md、docs/README_documents.md 与 docs/quality_gate_report.md），仓库由 181 增至 184 blob。verify_repo_env6 匿名 API 回读 184/184 一致；记录文字定稿后匿名 API 触发未认证限流，改用匿名 codeload zip 下载核验（verify_repo_env6_codeload.py，184/184 逐字节一致，VERDICT PASS）。
 
 ## 五、结论与下一步
 
