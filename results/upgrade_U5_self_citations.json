@@ -1,0 +1,134 @@
+{
+ "task": "R-01 upgrade U5 self-citations (Injury Epidemiology)",
+ "date": "2026-12-28",
+ "source_snapshot": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\round013_absence_industry\\injepi_selfcite_europepmc_20261228.json",
+ "citation_inventory": [
+  {
+   "tag": "IE-1",
+   "doi": "10.1186/s40621-023-00423-y",
+   "pmid": "36899403",
+   "pmcid": "PMC9999541",
+   "year": 2023,
+   "volume": 10,
+   "issue": 1,
+   "article": 13,
+   "vancouver": "Lundstrom EW, Hendricks SA, Marsh SM, Groth CP, Smith GS, Bhandari R. Temporal trends in occupational injuries treated in US emergency departments, 2012–2019. Inj Epidemiol. 2023;10(1):13. doi:10.1186/s40621-023-00423-y.",
+   "title": "Temporal trends in occupational injuries treated in US emergency departments, 2012-2019.",
+   "authors": "Lundstrom EW, Hendricks SA, Marsh SM, Groth CP, Smith GS, Bhandari R.",
+   "role": "美国急诊监测样本的职业伤害率与 2012 至 2019 年趋势",
+   "retraction_check": "clear",
+   "crossref_cite_verify": "ok"
+  },
+  {
+   "tag": "IE-2",
+   "doi": "10.1186/s40621-025-00581-1",
+   "pmid": "40420251",
+   "pmcid": "PMC12105387",
+   "year": 2025,
+   "volume": 12,
+   "issue": 1,
+   "article": 29,
+   "vancouver": "Thern E, Nevriana A, Davis L, Wegman DH, Wadensjö E, Kjellberg K, et al. Trends in reported occupational injuries due to accidents among native-born Swedes and immigrant workers in Sweden 2003–2020. Inj Epidemiol. 2025;12(1):29. doi:10.1186/s40621-025-00581-1.",
+   "title": "Trends in reported occupational injuries due to accidents among native-born Swedes and immigrant workers in Sweden 2003-2020.",
+   "authors": "Thern E, Nevriana A, Davis L, Wegman DH, Wadensjö E, Kjellberg K, Bodin T, Elling DL.",
+   "role": "瑞典 2003 至 2020 年登记数据中本土与移民工人报告事故的差异与趋势",
+   "retraction_check": "clear",
+   "crossref_cite_verify": "ok"
+  },
+  {
+   "tag": "IE-3",
+   "doi": "10.1186/s40621-025-00639-0",
+   "pmid": "41408586",
+   "pmcid": "PMC12709765",
+   "year": 2025,
+   "volume": 12,
+   "issue": 1,
+   "article": 85,
+   "vancouver": "Al-Hajj S, Thomas L, Garis L, El-Asmar K, El-Hajj F, Pike I. Occupational injury among firefighters in Canada: a trends analysis of fatality and time-loss injury claims (2007–2021). Inj Epidemiol. 2025;12(1):85. doi:10.1186/s40621-025-00639-0.",
+   "title": "Occupational injury among firefighters in Canada: a trends analysis of fatality and time-loss injury claims (2007-2021).",
+   "authors": "Al-Hajj S, Thomas L, Garis L, El-Asmar K, El-Hajj F, Pike I.",
+   "role": "加拿大消防员 2007 至 2021 年致死与工时损失索赔补偿数据",
+   "retraction_check": "clear",
+   "crossref_cite_verify": "ok"
+  },
+  {
+   "tag": "IE-4",
+   "doi": "10.1186/s40621-022-00387-5",
+   "pmid": "36028913",
+   "pmcid": "PMC9419400",
+   "year": 2022,
+   "volume": 9,
+   "issue": 1,
+   "article": 28,
+   "vancouver": "Purola L, Kavola H, Vuola J. Occupational burn injuries in Finland 2011–2015. Inj Epidemiol. 2022;9(1):28. doi:10.1186/s40621-022-00387-5.",
+   "title": "Occupational burn injuries in Finland 2011-2015.",
+   "authors": "Purola L, Kavola H, Vuola J.",
+   "role": "芬兰 2011 至 2015 年工作相关烧伤登记与重返工作结局",
+   "retraction_check": "clear",
+   "crossref_cite_verify": "ok"
+  }
+ ],
+ "background_additions": [
+  {
+   "doi": "10.1186/s40621-022-00387-5",
+   "tag": "IE-4",
+   "paragraph": "2.5 之前的 Background 第三段末（已发表缺勤时长证据之后）",
+   "text": "A register-based study of work-related burn injuries in Finland covered 11,623 cases from 2011 to 2015, found kitchen and bakery work as the most common occupation in the register, and reported that the majority of patients returned to work, while the most severe cases treated at the national burn centre were older patients in industry and transport [IE-4]."
+  },
+  {
+   "doi": "10.1186/s40621-023-00423-y",
+   "tag": "IE-1",
+   "paragraph": "2.5 之前的 Background 第四段（报告与编码质量段）",
+   "text": "Surveillance sources differ in the population they record. In the United States, a nationally representative sample of emergency-department-treated occupational injuries estimated an average rate of 176.2 injuries per 10,000 full-time equivalents from 2012 to 2019 and an 18.5% decline over the period [IE-1]."
+  },
+  {
+   "doi": "10.1186/s40621-025-00581-1",
+   "tag": "IE-2",
+   "paragraph": "2.5 之前的 Background 第四段（报告与编码质量段）",
+   "text": "In Sweden, nationwide registers for 2003 to 2020 showed a higher reported incidence of occupational injuries due to accidents among immigrant workers than among native-born workers, and trends after 2010 varied by region of birth and time since immigration [IE-2]."
+  },
+  {
+   "doi": "10.1186/s40621-025-00639-0",
+   "tag": "IE-3",
+   "paragraph": "2.5 之前的 Background 第五段（严重程度结构段，与中国事故统计段相邻）",
+   "text": "Compensation claim series add an outcome-based view: among Canadian firefighters, 29,499 accepted fatality and time-loss injury claims from 2007 to 2021 included 27,990 time-loss injuries, and mental health-related claims increased by 231.2% [IE-3]."
+  },
+  {
+   "tag": "SYNTH",
+   "paragraph": "2.5 之前的 Background 第四段末（综合句）",
+   "text": "These studies show that the recorded occupational injury population and its observed trend depend on the surveillance source, the composition of the workforce and the outcome series used [IE-1-3], which reinforces the need to state reporting completeness when comparing composition across countries."
+  }
+ ],
+ "discussion_additions": [
+  {
+   "tag": "IE-3, IE-4",
+   "paragraph": "Discussion 第二段（行业梯度段）",
+   "text": "Sectors with higher long-term absence shares are also settings in which severe injury types have been documented, for example among older workers in transport and industry in Finland [IE-4] and in time-loss claims among Canadian firefighters [IE-3]."
+  },
+  {
+   "tag": "IE-1-4",
+   "paragraph": "Discussion 第三段（文献延伸段）",
+   "text": "Studies published in Injury Epidemiology illustrate the range of occupational injury surveillance: emergency-department surveillance in the United States [IE-1], nationwide register comparisons in Sweden [IE-2], compensation claim series among firefighters in Canada [IE-3], and register-based burn cases with return to work in Finland [IE-4]. These studies address rates, trends, claim counts or return to work, whereas the present analysis addresses the composition of recorded days lost across sectors and countries."
+  },
+  {
+   "tag": "IE-1-3",
+   "paragraph": "Discussion 第六段（监测与报告含义段）",
+   "text": "Because the recorded population depends on the surveillance source and on workforce composition [IE-1, IE-2], and because claim series can shift across outcome categories [IE-3], days-lost composition should be read together with coverage, residual and break-flag indicators rather than as a stand-alone trend measure."
+  }
+ ],
+ "vancouver_references": [
+  "Lundstrom EW, Hendricks SA, Marsh SM, Groth CP, Smith GS, Bhandari R. Temporal trends in occupational injuries treated in US emergency departments, 2012–2019. Inj Epidemiol. 2023;10(1):13. doi:10.1186/s40621-023-00423-y.",
+  "Thern E, Nevriana A, Davis L, Wegman DH, Wadensjö E, Kjellberg K, et al. Trends in reported occupational injuries due to accidents among native-born Swedes and immigrant workers in Sweden 2003–2020. Inj Epidemiol. 2025;12(1):29. doi:10.1186/s40621-025-00581-1.",
+  "Al-Hajj S, Thomas L, Garis L, El-Asmar K, El-Hajj F, Pike I. Occupational injury among firefighters in Canada: a trends analysis of fatality and time-loss injury claims (2007–2021). Inj Epidemiol. 2025;12(1):85. doi:10.1186/s40621-025-00639-0.",
+  "Purola L, Kavola H, Vuola J. Occupational burn injuries in Finland 2011–2015. Inj Epidemiol. 2022;9(1):28. doi:10.1186/s40621-022-00387-5."
+ ],
+ "reference_count": {
+  "v0_4_refs": 21,
+  "self_citations_added": 4,
+  "v1_total": 25
+ },
+ "checks_total": 69,
+ "checks_passed": 69,
+ "checks_failed": [],
+ "result": "PASS"
+}
