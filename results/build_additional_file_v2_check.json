@@ -1,0 +1,32 @@
+{
+ "output": "Additional_file_1_InjuryEpidemiology_v2.md",
+ "characters": 53431,
+ "lines": 408,
+ "tables": 8,
+ "checks": 89,
+ "failed": 0,
+ "fails": [],
+ "notes": {
+  "S1_rows": 21,
+  "S2_rows": 15,
+  "S3_rows": 25,
+  "S4_panel_rows": [
+   3,
+   21,
+   21,
+   21
+  ],
+  "S5_panel_rows": [
+   21,
+   21
+  ],
+  "S6_rows": 41,
+  "S7_rows": 65,
+  "S7_codes_reportable": 65,
+  "S7_median_range": [
+   31.11,
+   56.05
+  ]
+ },
+ "verdict": "PASS"
+}
