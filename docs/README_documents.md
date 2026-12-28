@@ -70,6 +70,9 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 | Adversarial review en v4 | `docs/adversarial_review_en_v4.md` | Gate B final confirmation review of the English submission manuscript v4 (four vendors; P0 cleared, P1-A and P2-A to P2-E minor items) | Revision history |
 | Revision notes en v5 | `docs/revision_notes_en_v5.md` | Point-by-point response and verification record for the English submission manuscript v5 | Revision history |
 | Gate A page-inspection record en v5 | `docs/gate_checks_gateA_en_v5.md` | Page-by-page visual inspection of the 42-page English v5 proof | Submission readiness |
+| Adversarial review en v5 | `docs/adversarial_review_en_v5.md` | Gate B final confirmation review of the English submission manuscript v5 (five vendors; no P0 remains) | Revision history |
+| Submission final check en v5 | `docs/submission_final_check_en_v5.md` | Pre-submission final checks of the English submission manuscript v5 (number reconciliation, STROBE, Additional file, gates, repository, locks) | Submission readiness |
+| Cover letter (Injury Epidemiology) | `docs/cover_letter_injury_epidemiology.md` | Cover letter for the English submission manuscript v5 to Injury Epidemiology | Submission readiness |
 
 ## Related documents
 
@@ -128,3 +131,6 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 - `docs/adversarial_review_en_v4.md` - Gate B final confirmation review of the English submission manuscript v4.
 - `docs/revision_notes_en_v5.md` - revision notes for the English submission manuscript v5.
 - `docs/gate_checks_gateA_en_v5.md` - Gate A page-inspection record for the English v5 proof.
+- `docs/adversarial_review_en_v5.md` - Gate B final confirmation review of the English submission manuscript v5.
+- `docs/submission_final_check_en_v5.md` - pre-submission final check record for the English submission manuscript v5.
+- `docs/cover_letter_injury_epidemiology.md` - cover letter for the English submission manuscript v5.
