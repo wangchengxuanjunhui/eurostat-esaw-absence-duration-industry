@@ -1,4 +1,4 @@
-# 投稿前检查记录 · Injury Epidemiology（英文定稿 v6 · 退稿处理车道 R-01）
+# 投稿就绪检查记录 · Injury Epidemiology（英文定稿 v6 · 退稿处理车道 R-01）
 
 - 日期：2026-12-28
 - 稿件：欧洲 31 国（2014）与 30 国（2024）21 个 NACE 一级行业非致死职业事故长期缺勤构成与差异，描述性生态学分析（原投《安全与环境学报》稿号 AH262152，2026-12-28 10:11 退稿）
@@ -6,11 +6,11 @@
 - 当前主稿：`Manuscript_en_v6_InjuryEpidemiology.md`（518 行、98,725 字符、99,464 字节、SHA-256 8457dd67509b243329986f09a8d7bfdfe2a8f1aac1aff8ccbf845b9def46fa1e）
 - 配套文件：`STROBE_checklist_v6.md`、`Additional_file_1_InjuryEpidemiology_v6.md`、`Cover_Letter_InjuryEpidemiology_2026-12-28.md`
 - 依据：`质量标准.md` 第六、九、十三节，`_ops/policies/selection.md`，全局规则第 22、23 条，`目标刊推荐_SCI改投_2026-12-28.md`，作者 2026-12-28 10:58 条件确认
-- 说明：上午 v0.4 起步期的对照记录保留在 `投稿前检查记录_InjuryEpidemiology_2026-12-28.md`（历史）。本文件为 v6 定稿的现行投稿前检查记录。
+- 说明：上午 v0.4 起步期的对照记录保留在同目录旧版文件（2026-12-28 12:14，历史）。本文件为 v6 定稿的现行投稿就绪检查记录。
 
 ## 一、Aims & Scope 原文与稿件对应位置
 
-检索快照来源：`injepijournal.biomedcentral.com/about` 与 `link.springer.com/journal/40621/aims-and-scope`（2026-12-28 检索快照，官网直连当日返回 HTTP 503，正式投稿前在门户恢复后复核）。
+检索快照来源：`injepijournal.biomedcentral.com/about` 与 `link.springer.com/journal/40621/aims-and-scope`（2026-12-28 检索快照，官网直连当日返回 HTTP 503，正式提交前在门户恢复后复核）。
 
 原文引文一：“Injury Epidemiology is dedicated to advancing the scientific foundation for injury prevention and control through timely publication and dissemination of peer-reviewed research. Injury Epidemiology aims to be the premier venue for communicating epidemiologic studies of unintentional and intentional injuries, including, but not limited to, morbidity and mortality from motor vehicle crashes, drug overdose/poisoning, falls, drowning, fires/burns, iatrogenic injury, suicide, homicide, assaults, and abuse.”
 
@@ -69,6 +69,6 @@
 - 提交入口：旧 Editorial Manager `editorialmanager.com/inep/` 页面写明本刊已迁移并标注 Site under development. Do not use for live manuscript submission.，不能用于新投稿。实际入口为 https://submission.nature.com/new-submission/40621/3。2026-12-28 15:26 至 16:48 多次复测均 HTTP 503 Backend is unhealthy，属 Springer Nature 投稿后端外部服务故障。
 - 恢复后提交步骤：按 `投稿系统填报信息表_InjuryEpidemiology_v6_2026-12-28.md` 用已有学校邮箱注册并已验证的 Springer Nature 账号登录填报，上传投稿包 8 项，拿稿号后立即在 `_ops/submission-locks.json` 上锁，记 `投稿台账.md`，追加 `PROGRESS.md` 一行（以退稿处理车道开头），同步看板 T-0086，并在 `退稿处理任务池.md` 将 R-01 标 [x]。
 
-## 五、本轮未改项与状态
+## 五、本次未改项与状态
 
 未改 v1 至 v6 稿件正文与原始数据，未改 A 车道候选目录，未改公开仓库、投稿锁与投稿台账。当前状态：投稿包与全部门禁就绪，门户外部阻塞未恢复，未投稿，未上锁。
