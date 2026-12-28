@@ -1,6 +1,6 @@
 # Repository documents and manuscript cross-references
 
-This index maps the supporting documents in `docs/` and `supplementary/` to their files in this repository and to the sections of `manuscript/Manuscript_draft_v0.4.md`, the Chinese submission manuscript `manuscript/Manuscript_zh_v2.md` (earlier target journal) the Chinese submission manuscript v4 `manuscript/Manuscript_zh_v4_安全与环境学报.md` the final Chinese submission manuscript v5 `manuscript/Manuscript_zh_v5_安全与环境学报.md` and the English submission manuscript v4 `manuscript/Manuscript_en_v4_InjuryEpidemiology.md` that they support. The primary long-term absence measure is share21, the sum of the four long bands divided by the seven-band sum; sector contrasts use the rest-of-industry contrast as the primary comparison and the conventional national-share contrast alongside.
+This index maps the supporting documents in `docs/` and `supplementary/` to their files in this repository and to the sections of `manuscript/Manuscript_draft_v0.4.md`, the Chinese submission manuscript `manuscript/Manuscript_zh_v2.md` (earlier target journal) the Chinese submission manuscript v4 `manuscript/Manuscript_zh_v4_安全与环境学报.md` the final Chinese submission manuscript v5 `manuscript/Manuscript_zh_v5_安全与环境学报.md` and the English submission manuscript v5 `manuscript/Manuscript_en_v5_InjuryEpidemiology.md` that they support. The primary long-term absence measure is share21, the sum of the four long bands divided by the seven-band sum; sector contrasts use the rest-of-industry contrast as the primary comparison and the conventional national-share contrast alongside.
 
 | Document | File in this repository | Content | Manuscript section(s) |
 |---|---|---|---|
@@ -54,7 +54,7 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 | Revision notes zh v2 | `docs/revision_notes_zh_v2.md` | Point-by-point response and verification record for Chinese v2 | Revision history |
 | Adversarial review zh v3 | `docs/adversarial_review_zh_v3.md` | Gate B adversarial review of Chinese v3 (three vendors, P0 cleared) | Revision history |
 | Revision notes zh v4 | `docs/revision_notes_zh_v4.md` | Point-by-point response and verification record for Chinese v4 | Revision history |
-| English submission manuscript v4 (Injury Epidemiology) | `manuscript/Manuscript_en_v4_InjuryEpidemiology.md` | Current English submission manuscript v4 for Injury Epidemiology (21 NACE sections; 31 countries in 2014 and 30 in 2024) | All sections |
+| English submission manuscript v4 (Injury Epidemiology) | `manuscript/Manuscript_en_v4_InjuryEpidemiology.md` | English submission manuscript v4 for Injury Epidemiology (21 NACE sections; 31 countries in 2014 and 30 in 2024) | All sections |
 | Additional file 1 v4 (Injury Epidemiology) | `supplementary/Additional_file_1_InjuryEpidemiology_v4.md` | Supplementary Tables S1 to S9 and the completed STROBE checklist for the English submission manuscript v4 | Supplementary material |
 | STROBE checklist en v4 | `docs/STROBE_checklist_en_v4.md` | STROBE checklist for the English submission manuscript v4 (34 sub-items with line anchors, Reported 33 of 34 = 97.1%) | Reporting guideline statement |
 | Adversarial review en v2 | `docs/adversarial_review_en_v2.md` | Gate B re-review of the English submission manuscript v2 (DeepSeek and Alibaba Qwen; P0 cleared) | Revision history |
@@ -64,6 +64,12 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 | Gate A page-inspection record en v3 | `docs/gate_checks_gateA_en_v3.md` | Page-by-page visual inspection of the 42-page English v3 proof | Submission readiness |
 | Gate A page-inspection record en v4 | `docs/gate_checks_gateA_en_v4.md` | Page-by-page visual inspection of the 42-page English v4 proof | Submission readiness |
 | Upgrade U7 flag-exclusion sensitivity | `docs/upgrade_U7_flag_rest_sensitivity.md` | 2014 rest-of-industry contrast excluding the 2014 break-flagged countries (BE, FR and NL) | Results |
+| English submission manuscript v5 (Injury Epidemiology) | `manuscript/Manuscript_en_v5_InjuryEpidemiology.md` | Current English submission manuscript v5 for Injury Epidemiology (21 NACE sections; 31 countries in 2014 and 30 in 2024) | All sections |
+| Additional file 1 v5 (Injury Epidemiology) | `supplementary/Additional_file_1_InjuryEpidemiology_v5.md` | Supplementary Tables S1 to S9 and the completed STROBE checklist for the English submission manuscript v5 | Supplementary material |
+| STROBE checklist en v5 | `docs/STROBE_checklist_en_v5.md` | STROBE checklist for the English submission manuscript v5 (34 sub-items with line anchors, Reported 33 of 34 = 97.1%) | Reporting guideline statement |
+| Adversarial review en v4 | `docs/adversarial_review_en_v4.md` | Gate B final confirmation review of the English submission manuscript v4 (four vendors; P0 cleared, P1-A and P2-A to P2-E minor items) | Revision history |
+| Revision notes en v5 | `docs/revision_notes_en_v5.md` | Point-by-point response and verification record for the English submission manuscript v5 | Revision history |
+| Gate A page-inspection record en v5 | `docs/gate_checks_gateA_en_v5.md` | Page-by-page visual inspection of the 42-page English v5 proof | Submission readiness |
 
 ## Related documents
 
@@ -116,3 +122,9 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 - `docs/gate_checks_gateA_en_v3.md` - Gate A page-inspection record for the English v3 proof.
 - `docs/gate_checks_gateA_en_v4.md` - Gate A page-inspection record for the English v4 proof.
 - `docs/upgrade_U7_flag_rest_sensitivity.md` - U7 flag-exclusion sensitivity record.
+- `manuscript/Manuscript_en_v5_InjuryEpidemiology.md` - English submission manuscript v5 for Injury Epidemiology.
+- `supplementary/Additional_file_1_InjuryEpidemiology_v5.md` - Additional file 1 for the English submission manuscript v5.
+- `docs/STROBE_checklist_en_v5.md` - STROBE checklist for the English submission manuscript v5.
+- `docs/adversarial_review_en_v4.md` - Gate B final confirmation review of the English submission manuscript v4.
+- `docs/revision_notes_en_v5.md` - revision notes for the English submission manuscript v5.
+- `docs/gate_checks_gateA_en_v5.md` - Gate A page-inspection record for the English v5 proof.
