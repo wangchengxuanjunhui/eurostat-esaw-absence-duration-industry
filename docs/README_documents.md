@@ -40,7 +40,7 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 | Additional file 1 (Injury Epidemiology) | `supplementary/Additional_file_1_InjuryEpidemiology_v2.md` | Supplementary Tables S1 to S8 and the completed STROBE checklist for the English submission manuscript v2 | Supplementary material |
 | STROBE checklist en v2 | `docs/STROBE_checklist_en_v2.md` | STROBE checklist for the English submission manuscript v2 (34 sub-items with line anchors, 442 assertions, Reported 33 of 34 = 97.1%) | Reporting guideline statement |
 | Target journal recommendation (Injury Epidemiology) | `docs/target_journal_injury_epidemiology.md` | Journal selection, scope comparison and author-guideline gap analysis for the Injury Epidemiology resubmission | Submission planning |
-| Submission check record (Injury Epidemiology) | `docs/submission_check_record_injury_epidemiology.md` | Pre-submission gate summary and author-guideline check for the Injury Epidemiology upgrade | Submission readiness |
+| Submission check record (Injury Epidemiology) | `docs/submission_check_record_injury_epidemiology.md` | Pre-submission gate summary and author-guideline check for the English submission manuscript v6 to Injury Epidemiology | Submission readiness |
 | Adversarial review en v1 | `docs/adversarial_review_en_v1.md` | Gate B adversarial review of the English submission manuscript v1 (five vendors; P0 and P1 findings) | Revision history |
 | Revision notes en v2 | `docs/revision_notes_en_v2.md` | Point-by-point response and verification record for the English submission manuscript v2 | Revision history |
 | Gate A page-inspection record en v1 | `docs/gate_checks_gateA_en_v1.md` | Page-by-page visual inspection of the 40-page English v1 proof | Submission readiness |
@@ -112,7 +112,7 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 - `supplementary/Additional_file_1_InjuryEpidemiology_v2.md` - Additional file 1 for the English submission manuscript v2.
 - `docs/STROBE_checklist_en_v2.md` - STROBE checklist for the English submission manuscript v2.
 - `docs/target_journal_injury_epidemiology.md` - target journal recommendation for Injury Epidemiology.
-- `docs/submission_check_record_injury_epidemiology.md` - submission check record for the Injury Epidemiology upgrade.
+- `docs/submission_check_record_injury_epidemiology.md` - pre-submission check record for the English submission manuscript v6 to Injury Epidemiology (current version; replaces the earlier v2-era record).
 - `docs/adversarial_review_en_v1.md` - Gate B adversarial review of the English submission manuscript v1.
 - `docs/revision_notes_en_v2.md` - revision notes for the English submission manuscript v2.
 - `docs/gate_checks_gateA_en_v1.md` - Gate A page-inspection record for the English v1 proof.
