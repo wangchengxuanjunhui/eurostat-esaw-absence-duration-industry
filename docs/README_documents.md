@@ -1,6 +1,6 @@
 # Repository documents and manuscript cross-references
 
-This index maps the supporting documents in `docs/` and `supplementary/` to their files in this repository and to the sections of `manuscript/Manuscript_draft_v0.4.md`, the Chinese submission manuscript `manuscript/Manuscript_zh_v2.md` (earlier target journal) the Chinese submission manuscript v4 `manuscript/Manuscript_zh_v4_安全与环境学报.md` and the final Chinese submission manuscript v5 `manuscript/Manuscript_zh_v5_安全与环境学报.md` that they support. The primary long-term absence measure is share21, the sum of the four long bands divided by the seven-band sum; sector contrasts use the rest-of-industry contrast as the primary comparison and the conventional national-share contrast alongside.
+This index maps the supporting documents in `docs/` and `supplementary/` to their files in this repository and to the sections of `manuscript/Manuscript_draft_v0.4.md`, the Chinese submission manuscript `manuscript/Manuscript_zh_v2.md` (earlier target journal) the Chinese submission manuscript v4 `manuscript/Manuscript_zh_v4_安全与环境学报.md` the final Chinese submission manuscript v5 `manuscript/Manuscript_zh_v5_安全与环境学报.md` and the English submission manuscript v2 `manuscript/Manuscript_en_v2_InjuryEpidemiology.md` that they support. The primary long-term absence measure is share21, the sum of the four long bands divided by the seven-band sum; sector contrasts use the rest-of-industry contrast as the primary comparison and the conventional national-share contrast alongside.
 
 | Document | File in this repository | Content | Manuscript section(s) |
 |---|---|---|---|
@@ -36,6 +36,20 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 | Chinese submission manuscript v4 (《安全与环境学报》) | `manuscript/Manuscript_zh_v4_安全与环境学报.md` | Condensed single-column Chinese submission manuscript v4 for 《安全与环境学报》 | All sections |
 | Chinese submission manuscript v5 (《安全与环境学报》) | `manuscript/Manuscript_zh_v5_安全与环境学报.md` | Final Chinese submission manuscript v5 submitted to 《安全与环境学报》 (author block, co-author contribution and wording compressions; numbers unchanged from v4) | All sections |
 | Pre-submission check record (AH262152) | `docs/submission_check_record_AH262152.md` | Pre-submission gate summary, authorship verification and submission receipt for v5 | Submission readiness |
+| English submission manuscript v2 (Injury Epidemiology) | `manuscript/Manuscript_en_v2_InjuryEpidemiology.md` | Current English submission manuscript v2 for Injury Epidemiology (21 NACE sections; 31 countries in 2014 and 30 in 2024) | All sections |
+| Additional file 1 (Injury Epidemiology) | `supplementary/Additional_file_1_InjuryEpidemiology_v2.md` | Supplementary Tables S1 to S8 and the completed STROBE checklist for the English submission manuscript v2 | Supplementary material |
+| STROBE checklist en v2 | `docs/STROBE_checklist_en_v2.md` | STROBE checklist for the English submission manuscript v2 (34 sub-items with line anchors, 442 assertions, Reported 33 of 34 = 97.1%) | Reporting guideline statement |
+| Target journal recommendation (Injury Epidemiology) | `docs/target_journal_injury_epidemiology.md` | Journal selection, scope comparison and author-guideline gap analysis for the Injury Epidemiology resubmission | Submission planning |
+| Submission check record (Injury Epidemiology) | `docs/submission_check_record_injury_epidemiology.md` | Pre-submission gate summary and author-guideline check for the Injury Epidemiology upgrade | Submission readiness |
+| Adversarial review en v1 | `docs/adversarial_review_en_v1.md` | Gate B adversarial review of the English submission manuscript v1 (five vendors; P0 and P1 findings) | Revision history |
+| Revision notes en v2 | `docs/revision_notes_en_v2.md` | Point-by-point response and verification record for the English submission manuscript v2 | Revision history |
+| Gate A page-inspection record en v1 | `docs/gate_checks_gateA_en_v1.md` | Page-by-page visual inspection of the 40-page English v1 proof | Submission readiness |
+| Numbers reconciliation en v1 | `docs/numbers_reconciliation_en_v1.md` | Number reconciliation record for the English submission manuscript v1 (351 checks, 0 failures) | Results |
+| Upgrade U1 partial identification bounds | `docs/upgrade_U1_partial_bounds.md` | Partial identification bounds for the unspecified-duration residual (U1) | Results |
+| Upgrade U2 burden conversion | `docs/upgrade_U2_burden_conversion.md` | Conversion of duration-band counts into estimated days lost per 100 recorded accidents (U2) | Results |
+| Upgrade U3 external benchmark | `docs/upgrade_U3_external_benchmark.md` | EU27_2020 aggregate and NSO Malta external benchmarks (U3) | Results |
+| Upgrade U4 robustness | `docs/upgrade_U4_robustness.md` | Nine sensitivity and robustness analyses (U4) | Results |
+| Upgrade U5 self-citations | `docs/upgrade_U5_self_citations.md` | Verification and integration of four Injury Epidemiology self-citations (U5) | References |
 | Adversarial review zh v1 | `docs/adversarial_review_zh_v1.md` | Gate B adversarial review of Chinese v1 (three vendors) | Revision history |
 | Revision notes zh v2 | `docs/revision_notes_zh_v2.md` | Point-by-point response and verification record for Chinese v2 | Revision history |
 | Adversarial review zh v3 | `docs/adversarial_review_zh_v3.md` | Gate B adversarial review of Chinese v3 (three vendors, P0 cleared) | Revision history |
@@ -68,3 +82,17 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 - `manuscript/Manuscript_zh_v5_安全与环境学报.md` - final Chinese submission manuscript v5 for 《安全与环境学报》.
 - `docs/submission_check_record_AH262152.md` - pre-submission check record and submission receipt for v5.
 - `docs/Numbers_traceability.md` - mapping of manuscript numbers to results files.
+- `manuscript/Manuscript_en_v2_InjuryEpidemiology.md` - English submission manuscript v2 for Injury Epidemiology.
+- `supplementary/Additional_file_1_InjuryEpidemiology_v2.md` - Additional file 1 for the English submission manuscript v2.
+- `docs/STROBE_checklist_en_v2.md` - STROBE checklist for the English submission manuscript v2.
+- `docs/target_journal_injury_epidemiology.md` - target journal recommendation for Injury Epidemiology.
+- `docs/submission_check_record_injury_epidemiology.md` - submission check record for the Injury Epidemiology upgrade.
+- `docs/adversarial_review_en_v1.md` - Gate B adversarial review of the English submission manuscript v1.
+- `docs/revision_notes_en_v2.md` - revision notes for the English submission manuscript v2.
+- `docs/gate_checks_gateA_en_v1.md` - Gate A page-inspection record for the English v1 proof.
+- `docs/numbers_reconciliation_en_v1.md` - number reconciliation record for the English v1 manuscript.
+- `docs/upgrade_U1_partial_bounds.md` - U1 partial identification bounds record.
+- `docs/upgrade_U2_burden_conversion.md` - U2 days-lost burden conversion record.
+- `docs/upgrade_U3_external_benchmark.md` - U3 external benchmark record.
+- `docs/upgrade_U4_robustness.md` - U4 robustness and sensitivity record.
+- `docs/upgrade_U5_self_citations.md` - U5 journal self-citation verification record.
