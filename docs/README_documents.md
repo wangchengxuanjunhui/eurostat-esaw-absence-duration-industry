@@ -1,6 +1,6 @@
 # Repository documents and manuscript cross-references
 
-This index maps the supporting documents in `docs/` and `supplementary/` to their files in this repository and to the sections of `manuscript/Manuscript_draft_v0.4.md`, the Chinese submission manuscript `manuscript/Manuscript_zh_v2.md` (earlier target journal) the Chinese submission manuscript v4 `manuscript/Manuscript_zh_v4_安全与环境学报.md` the final Chinese submission manuscript v5 `manuscript/Manuscript_zh_v5_安全与环境学报.md` and the English submission manuscript v5 `manuscript/Manuscript_en_v5_InjuryEpidemiology.md` that they support. The primary long-term absence measure is share21, the sum of the four long bands divided by the seven-band sum; sector contrasts use the rest-of-industry contrast as the primary comparison and the conventional national-share contrast alongside.
+This index maps the supporting documents in `docs/` and `supplementary/` to their files in this repository and to the sections of `manuscript/Manuscript_draft_v0.4.md`, the Chinese submission manuscript `manuscript/Manuscript_zh_v2.md` (earlier target journal) the Chinese submission manuscript v4 `manuscript/Manuscript_zh_v4_安全与环境学报.md` the final Chinese submission manuscript v5 `manuscript/Manuscript_zh_v5_安全与环境学报.md` and the English submission manuscript v6 `manuscript/Manuscript_en_v6_InjuryEpidemiology.md` (with the v2, v4 and v5 manuscripts retained) that they support. The primary long-term absence measure is share21, the sum of the four long bands divided by the seven-band sum; sector contrasts use the rest-of-industry contrast as the primary comparison and the conventional national-share contrast alongside.
 
 | Document | File in this repository | Content | Manuscript section(s) |
 |---|---|---|---|
@@ -73,6 +73,11 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 | Adversarial review en v5 | `docs/adversarial_review_en_v5.md` | Gate B final confirmation review of the English submission manuscript v5 (five vendors; no P0 remains) | Revision history |
 | Submission final check en v5 | `docs/submission_final_check_en_v5.md` | Pre-submission final checks of the English submission manuscript v5 (number reconciliation, STROBE, Additional file, gates, repository, locks) | Submission readiness |
 | Cover letter (Injury Epidemiology) | `docs/cover_letter_injury_epidemiology.md` | Cover letter for the English submission manuscript v5 to Injury Epidemiology | Submission readiness |
+| English submission manuscript v6 (Injury Epidemiology) | `manuscript/Manuscript_en_v6_InjuryEpidemiology.md` | Current English submission manuscript v6 for Injury Epidemiology (pre-submission hygiene wording revision; numbers unchanged from v5) | All sections |
+| Additional file 1 v6 (Injury Epidemiology) | `supplementary/Additional_file_1_InjuryEpidemiology_v6.md` | Supplementary Tables S1 to S9 and the completed STROBE checklist for the English submission manuscript v6 | Supplementary material |
+| STROBE checklist en v6 | `docs/STROBE_checklist_en_v6.md` | STROBE checklist for the English submission manuscript v6 (34 sub-items with line anchors, Reported 33 of 34 = 97.1%) | Reporting guideline statement |
+| Revision notes en v6 | `docs/revision_notes_en_v6.md` | Pre-submission hygiene wording revision record for the English submission manuscript v6 | Revision history |
+| Gate A page-inspection record en v6 | `docs/gate_checks_gateA_en_v6.md` | Page-by-page visual inspection of the 42-page English v6 proof | Submission readiness |
 
 ## Related documents
 
@@ -134,3 +139,8 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 - `docs/adversarial_review_en_v5.md` - Gate B final confirmation review of the English submission manuscript v5.
 - `docs/submission_final_check_en_v5.md` - pre-submission final check record for the English submission manuscript v5.
 - `docs/cover_letter_injury_epidemiology.md` - cover letter for the English submission manuscript v5.
+- `manuscript/Manuscript_en_v6_InjuryEpidemiology.md` - English submission manuscript v6 for Injury Epidemiology.
+- `supplementary/Additional_file_1_InjuryEpidemiology_v6.md` - Additional file 1 for the English submission manuscript v6.
+- `docs/STROBE_checklist_en_v6.md` - STROBE checklist for the English submission manuscript v6.
+- `docs/revision_notes_en_v6.md` - revision notes for the English submission manuscript v6.
+- `docs/gate_checks_gateA_en_v6.md` - Gate A page-inspection record for the English v6 proof.
