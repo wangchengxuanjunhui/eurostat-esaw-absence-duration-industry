@@ -1,0 +1,2943 @@
+{
+ "meta": {
+  "topic": "R-01 U2 burden conversion (days lost)",
+  "date": "2026-12-28",
+  "source": "Eurostat ESAW hsw_n2_04 (DOI 10.2908/HSW_N2_04), cached JSON-stat 2014 & 2024",
+  "panel": "阶段2-Eurostat缺勤时长行业/absence_industry_panel.csv",
+  "bands": [
+   "D4-6",
+   "D7-13",
+   "D14-20",
+   "D21-M1",
+   "M1-3",
+   "M3-6",
+   "D_GE183_PI"
+  ],
+  "long_bands": [
+   "D21-M1",
+   "M1-3",
+   "M3-6",
+   "D_GE183_PI"
+  ],
+  "lower_days": {
+   "D4-6": 4,
+   "D7-13": 7,
+   "D14-20": 14,
+   "D21-M1": 21,
+   "M1-3": 32,
+   "M3-6": 92,
+   "D_GE183_PI": 183
+  },
+  "midpoint_days": {
+   "D4-6": 5,
+   "D7-13": 10,
+   "D14-20": 17,
+   "D21-M1": 26,
+   "M1-3": 61,
+   "M3-6": 137,
+   "D_GE183_PI": 183
+  },
+  "assumptions": [
+   "Days lost are ESAW calendar days of incapacity; no working-day conversion applied.",
+   "Lower-bound scheme assigns each band its lower limit: 4,7,14,21,32,92,183 days.",
+   "Midpoint scheme assigns 5,10,17,26,61,137 days to the six closed bands and 183 days (lower bound) to the open-ended D_GE183_PI band; 1 month assumed 30 days; preset integer midpoints 26, 61, 137 retained.",
+   "Primary denominator for days per 100 recorded accidents is sum7 (seven duration bands); D_GE4 denominator reported as sensitivity.",
+   "Descriptive burden conversion only; no causal inference; does not alter stage-2 point estimates."
+  ],
+  "eligibility": "Main sample: country TOTAL coverage >= 0.90; industry rows require country and section coverage >= 0.90; reportable sections require >= 10 eligible countries in that year.",
+  "open_band_note": "D_GE183_PI is open-ended (>=183 days or permanent incapacity); assigning 183 days makes both schemes conservative lower bounds for that band."
+ },
+ "assertions": {
+  "total": 16,
+  "failed": 0,
+  "fails": [],
+  "max_abs_diff_raw_vs_panel_sum7": 0.0,
+  "max_abs_diff_raw_vs_panel_long4": 0.0,
+  "checks": [
+   {
+    "name": "panel_rows_1342",
+    "pass": true,
+    "value": 1342
+   },
+   {
+    "name": "no_missing_panel_sum7_long4",
+    "pass": true,
+    "value": 0
+   },
+   {
+    "name": "raw_sum7_equals_panel_sum7_all_rows",
+    "pass": true,
+    "value": 0.0
+   },
+   {
+    "name": "raw_long4_equals_panel_long4_all_rows",
+    "pass": true,
+    "value": 0.0
+   },
+   {
+    "name": "midpoint_total_ge_lower_total_all_rows",
+    "pass": true,
+    "value": null
+   },
+   {
+    "name": "total_days_between_4x_and_183x_sum7_all_rows",
+    "pass": true,
+    "value": {
+     "failures": 0,
+     "examples": []
+    }
+   },
+   {
+    "name": "day_weighted_long_share_ge_count_share_all_rows",
+    "pass": true,
+    "value": {
+     "failures": 0,
+     "examples": []
+    }
+   },
+   {
+    "name": "days_per_100_within_400_18300_all_rows",
+    "pass": true,
+    "value": {
+     "failures": 0,
+     "examples": []
+    }
+   },
+   {
+    "name": "main_national_2014_n18",
+    "pass": true,
+    "value": null
+   },
+   {
+    "name": "main_national_2024_n18",
+    "pass": true,
+    "value": null
+   },
+   {
+    "name": "median_share21_matches_stage2_2014",
+    "pass": true,
+    "value": 0.4036
+   },
+   {
+    "name": "median_share21_matches_stage2_2024",
+    "pass": true,
+    "value": 0.4761
+   },
+   {
+    "name": "reportable_sections_2014",
+    "pass": true,
+    "value": 20
+   },
+   {
+    "name": "reportable_rows_2014",
+    "pass": true,
+    "value": 336
+   },
+   {
+    "name": "reportable_sections_2024",
+    "pass": true,
+    "value": 21
+   },
+   {
+    "name": "reportable_rows_2024",
+    "pass": true,
+    "value": 352
+   }
+  ]
+ },
+ "national": {
+  "2014": {
+   "n": 18,
+   "summary": {
+    "lower": {
+     "long_share_days": [
+      0.8289,
+      0.7598,
+      0.8612
+     ],
+     "days_per_100_sum7": [
+      2733.26,
+      2104.71,
+      3054.98
+     ],
+     "days_per_100_dge4": [
+      2634.06,
+      2007.14,
+      3054.98
+     ]
+    },
+    "midpoint": {
+     "long_share_days": [
+      0.8419,
+      0.7806,
+      0.8651
+     ],
+     "days_per_100_sum7": [
+      3839.4,
+      3004.14,
+      4411.35
+     ],
+     "days_per_100_dge4": [
+      3697.96,
+      2899.35,
+      4411.89
+     ]
+    },
+    "n": 18
+   },
+   "pooled": {
+    "lower": {
+     "total_days": 63350898.0,
+     "long_days": 52913807.0,
+     "long_share_days": 0.8352495176942875,
+     "days_per_100_sum7": 2801.479744062915,
+     "days_per_100_dge4": 2787.1590123170004
+    },
+    "midpoint": {
+     "total_days": 87110034.0,
+     "long_days": 73500138.0,
+     "long_share_days": 0.8437620171288189,
+     "days_per_100_sum7": 3852.1473800676326,
+     "days_per_100_dge4": 3832.455797648525
+    },
+    "sum7": 2261337.0,
+    "dge4": 2272956.0,
+    "n": 18
+   },
+   "share21_median": 0.4036,
+   "countries": [
+    {
+     "geo": "BG",
+     "sum7": 2246.0,
+     "dge4": 2246.0,
+     "share21": 0.7872,
+     "lower_total_days": 146766.0,
+     "midpoint_total_days": 194136.0,
+     "lower_long_share_days": 0.9657,
+     "midpoint_long_share_days": 0.9672,
+     "lower_days_per_100_sum7": 6534.55,
+     "midpoint_days_per_100_sum7": 8643.63,
+     "lower_days_per_100_dge4": 6534.55,
+     "midpoint_days_per_100_dge4": 8643.63,
+     "mid_over_lower_days_per_100": 1.323
+    },
+    {
+     "geo": "NL",
+     "sum7": 86864.0,
+     "dge4": 87964.0,
+     "share21": 0.4839,
+     "lower_total_days": 3067596.0,
+     "midpoint_total_days": 4126551.0,
+     "lower_long_share_days": 0.8885,
+     "midpoint_long_share_days": 0.8933,
+     "lower_days_per_100_sum7": 3531.49,
+     "midpoint_days_per_100_sum7": 4750.59,
+     "lower_days_per_100_dge4": 3487.33,
+     "midpoint_days_per_100_dge4": 4691.18,
+     "mid_over_lower_days_per_100": 1.345
+    },
+    {
+     "geo": "PL",
+     "sum7": 76274.0,
+     "dge4": 76274.0,
+     "share21": 0.6172,
+     "lower_total_days": 2277165.0,
+     "midpoint_total_days": 3551768.0,
+     "lower_long_share_days": 0.8751,
+     "midpoint_long_share_days": 0.8971,
+     "lower_days_per_100_sum7": 2985.51,
+     "midpoint_days_per_100_sum7": 4656.59,
+     "lower_days_per_100_dge4": 2985.51,
+     "midpoint_days_per_100_dge4": 4656.59,
+     "mid_over_lower_days_per_100": 1.56
+    },
+    {
+     "geo": "BE",
+     "sum7": 65587.0,
+     "dge4": 65587.0,
+     "share21": 0.3721,
+     "lower_total_days": 2580506.0,
+     "midpoint_total_days": 2977649.0,
+     "lower_long_share_days": 0.882,
+     "midpoint_long_share_days": 0.8652,
+     "lower_days_per_100_sum7": 3934.48,
+     "midpoint_days_per_100_sum7": 4540.0,
+     "lower_days_per_100_dge4": 3934.48,
+     "midpoint_days_per_100_dge4": 4540.0,
+     "mid_over_lower_days_per_100": 1.154
+    },
+    {
+     "geo": "EE",
+     "sum7": 6289.0,
+     "dge4": 6288.0,
+     "share21": 0.5646,
+     "lower_total_days": 184076.0,
+     "midpoint_total_days": 280955.0,
+     "lower_long_share_days": 0.8551,
+     "midpoint_long_share_days": 0.8778,
+     "lower_days_per_100_sum7": 2926.95,
+     "midpoint_days_per_100_sum7": 4467.4,
+     "lower_days_per_100_dge4": 2927.42,
+     "midpoint_days_per_100_dge4": 4468.11,
+     "mid_over_lower_days_per_100": 1.526
+    },
+    {
+     "geo": "IT",
+     "sum7": 313312.0,
+     "dge4": 313312.0,
+     "share21": 0.4669,
+     "lower_total_days": 10119345.0,
+     "midpoint_total_days": 13294459.0,
+     "lower_long_share_days": 0.8632,
+     "midpoint_long_share_days": 0.8646,
+     "lower_days_per_100_sum7": 3229.8,
+     "midpoint_days_per_100_sum7": 4243.2,
+     "lower_days_per_100_dge4": 3229.8,
+     "midpoint_days_per_100_dge4": 4243.2,
+     "mid_over_lower_days_per_100": 1.314
+    },
+    {
+     "geo": "FR",
+     "sum7": 724661.0,
+     "dge4": 724662.0,
+     "share21": 0.4433,
+     "lower_total_days": 22306064.0,
+     "midpoint_total_days": 30179528.0,
+     "lower_long_share_days": 0.8533,
+     "midpoint_long_share_days": 0.8583,
+     "lower_days_per_100_sum7": 3078.14,
+     "midpoint_days_per_100_sum7": 4164.64,
+     "lower_days_per_100_dge4": 3078.13,
+     "midpoint_days_per_100_dge4": 4164.64,
+     "mid_over_lower_days_per_100": 1.353
+    },
+    {
+     "geo": "PT",
+     "sum7": 130153.0,
+     "dge4": 130153.0,
+     "share21": 0.469,
+     "lower_total_days": 3741327.0,
+     "midpoint_total_days": 5287108.0,
+     "lower_long_share_days": 0.8383,
+     "midpoint_long_share_days": 0.8508,
+     "lower_days_per_100_sum7": 2874.56,
+     "midpoint_days_per_100_sum7": 4062.23,
+     "lower_days_per_100_dge4": 2874.56,
+     "midpoint_days_per_100_dge4": 4062.23,
+     "mid_over_lower_days_per_100": 1.413
+    },
+    {
+     "geo": "LU",
+     "sum7": 7183.0,
+     "dge4": 7183.0,
+     "share21": 0.3997,
+     "lower_total_days": 200030.0,
+     "midpoint_total_days": 276922.0,
+     "lower_long_share_days": 0.84,
+     "midpoint_long_share_days": 0.8486,
+     "lower_days_per_100_sum7": 2784.77,
+     "midpoint_days_per_100_sum7": 3855.24,
+     "lower_days_per_100_dge4": 2784.77,
+     "midpoint_days_per_100_dge4": 3855.24,
+     "mid_over_lower_days_per_100": 1.384
+    },
+    {
+     "geo": "HU",
+     "sum7": 18049.0,
+     "dge4": 19491.0,
+     "share21": 0.4506,
+     "lower_total_days": 484030.0,
+     "midpoint_total_days": 690115.0,
+     "lower_long_share_days": 0.8195,
+     "midpoint_long_share_days": 0.8353,
+     "lower_days_per_100_sum7": 2681.76,
+     "midpoint_days_per_100_sum7": 3823.56,
+     "lower_days_per_100_dge4": 2483.35,
+     "midpoint_days_per_100_dge4": 3540.69,
+     "mid_over_lower_days_per_100": 1.426
+    },
+    {
+     "geo": "ES",
+     "sum7": 382340.0,
+     "dge4": 387439.0,
+     "share21": 0.4075,
+     "lower_total_days": 8835043.0,
+     "midpoint_total_days": 12836536.0,
+     "lower_long_share_days": 0.7949,
+     "midpoint_long_share_days": 0.8149,
+     "lower_days_per_100_sum7": 2310.78,
+     "midpoint_days_per_100_sum7": 3357.36,
+     "lower_days_per_100_dge4": 2280.37,
+     "midpoint_days_per_100_dge4": 3313.18,
+     "mid_over_lower_days_per_100": 1.453
+    },
+    {
+     "geo": "CH",
+     "sum7": 86346.0,
+     "dge4": 86346.0,
+     "share21": 0.388,
+     "lower_total_days": 1916291.0,
+     "midpoint_total_days": 2827746.0,
+     "lower_long_share_days": 0.7747,
+     "midpoint_long_share_days": 0.7996,
+     "lower_days_per_100_sum7": 2219.32,
+     "midpoint_days_per_100_sum7": 3274.9,
+     "lower_days_per_100_dge4": 2219.32,
+     "midpoint_days_per_100_dge4": 3274.9,
+     "mid_over_lower_days_per_100": 1.476
+    },
+    {
+     "geo": "DK",
+     "sum7": 50794.0,
+     "dge4": 54157.0,
+     "share21": 0.3373,
+     "lower_total_days": 1064105.0,
+     "midpoint_total_days": 1554694.0,
+     "lower_long_share_days": 0.7673,
+     "midpoint_long_share_days": 0.793,
+     "lower_days_per_100_sum7": 2094.94,
+     "midpoint_days_per_100_sum7": 3060.78,
+     "lower_days_per_100_dge4": 1964.85,
+     "midpoint_days_per_100_dge4": 2870.72,
+     "mid_over_lower_days_per_100": 1.461
+    },
+    {
+     "geo": "UK",
+     "sum7": 244948.0,
+     "dge4": 244948.0,
+     "share21": 0.3291,
+     "lower_total_days": 5227246.0,
+     "midpoint_total_days": 7312335.0,
+     "lower_long_share_days": 0.7573,
+     "midpoint_long_share_days": 0.7765,
+     "lower_days_per_100_sum7": 2134.02,
+     "midpoint_days_per_100_sum7": 2985.26,
+     "lower_days_per_100_dge4": 2134.02,
+     "midpoint_days_per_100_dge4": 2985.26,
+     "mid_over_lower_days_per_100": 1.399
+    },
+    {
+     "geo": "MT",
+     "sum7": 2632.0,
+     "dge4": 2632.0,
+     "share21": 0.2998,
+     "lower_total_days": 48127.0,
+     "midpoint_total_days": 70836.0,
+     "lower_long_share_days": 0.7046,
+     "midpoint_long_share_days": 0.7336,
+     "lower_days_per_100_sum7": 1828.53,
+     "midpoint_days_per_100_sum7": 2691.34,
+     "lower_days_per_100_dge4": 1828.53,
+     "midpoint_days_per_100_dge4": 2691.34,
+     "mid_over_lower_days_per_100": 1.472
+    },
+    {
+     "geo": "FI",
+     "sum7": 44434.0,
+     "dge4": 44434.0,
+     "share21": 0.2831,
+     "lower_total_days": 844739.0,
+     "midpoint_total_days": 1185561.0,
+     "lower_long_share_days": 0.7352,
+     "midpoint_long_share_days": 0.7516,
+     "lower_days_per_100_sum7": 1901.11,
+     "midpoint_days_per_100_sum7": 2668.14,
+     "lower_days_per_100_dge4": 1901.11,
+     "midpoint_days_per_100_dge4": 2668.14,
+     "mid_over_lower_days_per_100": 1.403
+    },
+    {
+     "geo": "IE",
+     "sum7": 17661.0,
+     "dge4": 18115.0,
+     "share21": 0.3093,
+     "lower_total_days": 297033.0,
+     "midpoint_total_days": 446856.0,
+     "lower_long_share_days": 0.7073,
+     "midpoint_long_share_days": 0.7448,
+     "lower_days_per_100_sum7": 1681.86,
+     "midpoint_days_per_100_sum7": 2530.19,
+     "lower_days_per_100_dge4": 1639.71,
+     "midpoint_days_per_100_dge4": 2466.77,
+     "mid_over_lower_days_per_100": 1.504
+    },
+    {
+     "geo": "LV",
+     "sum7": 1564.0,
+     "dge4": 1725.0,
+     "share21": 0.0077,
+     "lower_total_days": 11409.0,
+     "midpoint_total_days": 16279.0,
+     "lower_long_share_days": 0.0676,
+     "midpoint_long_share_days": 0.0712,
+     "lower_days_per_100_sum7": 729.48,
+     "midpoint_days_per_100_sum7": 1040.86,
+     "lower_days_per_100_dge4": 661.39,
+     "midpoint_days_per_100_dge4": 943.71,
+     "mid_over_lower_days_per_100": 1.427
+    }
+   ]
+  },
+  "2024": {
+   "n": 18,
+   "summary": {
+    "lower": {
+     "long_share_days": [
+      0.8505,
+      0.7994,
+      0.9051
+     ],
+     "days_per_100_sum7": [
+      2919.52,
+      2316.39,
+      3780.9
+     ],
+     "days_per_100_dge4": [
+      2919.24,
+      2195.44,
+      3780.89
+     ]
+    },
+    "midpoint": {
+     "long_share_days": [
+      0.8665,
+      0.8198,
+      0.8971
+     ],
+     "days_per_100_sum7": [
+      4292.78,
+      3360.37,
+      5268.07
+     ],
+     "days_per_100_dge4": [
+      4292.35,
+      3185.83,
+      5268.07
+     ]
+    },
+    "n": 18
+   },
+   "pooled": {
+    "lower": {
+     "total_days": 76246993.0,
+     "long_days": 64538554.0,
+     "long_share_days": 0.846440645862585,
+     "days_per_100_sum7": 2908.160410156421,
+     "days_per_100_dge4": 2849.832853047479
+    },
+    "midpoint": {
+     "total_days": 104009370.0,
+     "long_days": 88719041.0,
+     "long_share_days": 0.8529908507281604,
+     "days_per_100_sum7": 3967.0539154155363,
+     "days_per_100_dge4": 3887.488646939439
+    },
+    "sum7": 2621829.0,
+    "dge4": 2675490.0,
+    "n": 18
+   },
+   "share21_median": 0.4761,
+   "countries": [
+    {
+     "geo": "BG",
+     "sum7": 2255.0,
+     "dge4": 2263.0,
+     "share21": 0.7601,
+     "lower_total_days": 140431.0,
+     "midpoint_total_days": 186542.0,
+     "lower_long_share_days": 0.961,
+     "midpoint_long_share_days": 0.9626,
+     "lower_days_per_100_sum7": 6227.54,
+     "midpoint_days_per_100_sum7": 8272.37,
+     "lower_days_per_100_dge4": 6205.52,
+     "midpoint_days_per_100_dge4": 8243.13,
+     "mid_over_lower_days_per_100": 1.328
+    },
+    {
+     "geo": "HR",
+     "sum7": 7909.0,
+     "dge4": 7909.0,
+     "share21": 0.5917,
+     "lower_total_days": 384449.0,
+     "midpoint_total_days": 495834.0,
+     "lower_long_share_days": 0.9281,
+     "midpoint_long_share_days": 0.9282,
+     "lower_days_per_100_sum7": 4860.91,
+     "midpoint_days_per_100_sum7": 6269.24,
+     "lower_days_per_100_dge4": 4860.91,
+     "midpoint_days_per_100_dge4": 6269.24,
+     "mid_over_lower_days_per_100": 1.29
+    },
+    {
+     "geo": "NL",
+     "sum7": 84392.0,
+     "dge4": 85177.0,
+     "share21": 0.5172,
+     "lower_total_days": 3556913.0,
+     "midpoint_total_days": 4659177.0,
+     "lower_long_share_days": 0.9097,
+     "midpoint_long_share_days": 0.9118,
+     "lower_days_per_100_sum7": 4214.75,
+     "midpoint_days_per_100_sum7": 5520.88,
+     "lower_days_per_100_dge4": 4175.91,
+     "midpoint_days_per_100_dge4": 5469.99,
+     "mid_over_lower_days_per_100": 1.31
+    },
+    {
+     "geo": "BE",
+     "sum7": 59671.0,
+     "dge4": 59671.0,
+     "share21": 0.4467,
+     "lower_total_days": 2739496.0,
+     "midpoint_total_days": 3215405.0,
+     "lower_long_share_days": 0.9098,
+     "midpoint_long_share_days": 0.8989,
+     "lower_days_per_100_sum7": 4591.0,
+     "midpoint_days_per_100_sum7": 5388.56,
+     "lower_days_per_100_dge4": 4591.0,
+     "midpoint_days_per_100_dge4": 5388.56,
+     "mid_over_lower_days_per_100": 1.174
+    },
+    {
+     "geo": "RO",
+     "sum7": 3762.0,
+     "dge4": 3762.0,
+     "share21": 0.6302,
+     "lower_total_days": 141031.0,
+     "midpoint_total_days": 201962.0,
+     "lower_long_share_days": 0.9162,
+     "midpoint_long_share_days": 0.9255,
+     "lower_days_per_100_sum7": 3748.83,
+     "midpoint_days_per_100_sum7": 5368.47,
+     "lower_days_per_100_dge4": 3748.83,
+     "midpoint_days_per_100_dge4": 5368.47,
+     "mid_over_lower_days_per_100": 1.432
+    },
+    {
+     "geo": "FR",
+     "sum7": 602844.0,
+     "dge4": 602845.0,
+     "share21": 0.497,
+     "lower_total_days": 22857368.0,
+     "midpoint_total_days": 29942374.0,
+     "lower_long_share_days": 0.8912,
+     "midpoint_long_share_days": 0.8917,
+     "lower_days_per_100_sum7": 3791.59,
+     "midpoint_days_per_100_sum7": 4966.85,
+     "lower_days_per_100_dge4": 3791.58,
+     "midpoint_days_per_100_dge4": 4966.84,
+     "mid_over_lower_days_per_100": 1.31
+    },
+    {
+     "geo": "IT",
+     "sum7": 262818.0,
+     "dge4": 262818.0,
+     "share21": 0.4826,
+     "lower_total_days": 9434390.0,
+     "midpoint_total_days": 12199941.0,
+     "lower_long_share_days": 0.8807,
+     "midpoint_long_share_days": 0.8801,
+     "lower_days_per_100_sum7": 3589.7,
+     "midpoint_days_per_100_sum7": 4641.97,
+     "lower_days_per_100_dge4": 3589.7,
+     "midpoint_days_per_100_dge4": 4641.97,
+     "mid_over_lower_days_per_100": 1.293
+    },
+    {
+     "geo": "PL",
+     "sum7": 65517.0,
+     "dge4": 65517.0,
+     "share21": 0.5427,
+     "lower_total_days": 1898150.0,
+     "midpoint_total_days": 2920275.0,
+     "lower_long_share_days": 0.8557,
+     "midpoint_long_share_days": 0.8788,
+     "lower_days_per_100_sum7": 2897.19,
+     "midpoint_days_per_100_sum7": 4457.28,
+     "lower_days_per_100_dge4": 2897.19,
+     "midpoint_days_per_100_dge4": 4457.28,
+     "mid_over_lower_days_per_100": 1.538
+    },
+    {
+     "geo": "EE",
+     "sum7": 5117.0,
+     "dge4": 5118.0,
+     "share21": 0.5357,
+     "lower_total_days": 150535.0,
+     "midpoint_total_days": 223939.0,
+     "lower_long_share_days": 0.8515,
+     "midpoint_long_share_days": 0.871,
+     "lower_days_per_100_sum7": 2941.86,
+     "midpoint_days_per_100_sum7": 4376.37,
+     "lower_days_per_100_dge4": 2941.29,
+     "midpoint_days_per_100_dge4": 4375.52,
+     "mid_over_lower_days_per_100": 1.488
+    },
+    {
+     "geo": "PT",
+     "sum7": 127254.0,
+     "dge4": 127254.0,
+     "share21": 0.4824,
+     "lower_total_days": 3766928.0,
+     "midpoint_total_days": 5356362.0,
+     "lower_long_share_days": 0.8495,
+     "midpoint_long_share_days": 0.8619,
+     "lower_days_per_100_sum7": 2960.16,
+     "midpoint_days_per_100_sum7": 4209.19,
+     "lower_days_per_100_dge4": 2960.16,
+     "midpoint_days_per_100_dge4": 4209.19,
+     "mid_over_lower_days_per_100": 1.422
+    },
+    {
+     "geo": "ES",
+     "sum7": 473332.0,
+     "dge4": 476082.0,
+     "share21": 0.4699,
+     "lower_total_days": 13476210.0,
+     "midpoint_total_days": 19256771.0,
+     "lower_long_share_days": 0.8462,
+     "midpoint_long_share_days": 0.859,
+     "lower_days_per_100_sum7": 2847.09,
+     "midpoint_days_per_100_sum7": 4068.34,
+     "lower_days_per_100_dge4": 2830.65,
+     "midpoint_days_per_100_dge4": 4044.84,
+     "mid_over_lower_days_per_100": 1.429
+    },
+    {
+     "geo": "CH",
+     "sum7": 98200.0,
+     "dge4": 98200.0,
+     "share21": 0.4039,
+     "lower_total_days": 2332249.0,
+     "midpoint_total_days": 3439782.0,
+     "lower_long_share_days": 0.8017,
+     "midpoint_long_share_days": 0.8236,
+     "lower_days_per_100_sum7": 2375.0,
+     "midpoint_days_per_100_sum7": 3502.83,
+     "lower_days_per_100_dge4": 2375.0,
+     "midpoint_days_per_100_dge4": 3502.83,
+     "mid_over_lower_days_per_100": 1.475
+    },
+    {
+     "geo": "LU",
+     "sum7": 5846.0,
+     "dge4": 5846.0,
+     "share21": 0.3975,
+     "lower_total_days": 142447.0,
+     "midpoint_total_days": 204505.0,
+     "lower_long_share_days": 0.8152,
+     "midpoint_long_share_days": 0.8315,
+     "lower_days_per_100_sum7": 2436.66,
+     "midpoint_days_per_100_sum7": 3498.2,
+     "lower_days_per_100_dge4": 2436.66,
+     "midpoint_days_per_100_dge4": 3498.2,
+     "mid_over_lower_days_per_100": 1.436
+    },
+    {
+     "geo": "DK",
+     "sum7": 52333.0,
+     "dge4": 56285.0,
+     "share21": 0.3602,
+     "lower_total_days": 1202015.0,
+     "midpoint_total_days": 1734535.0,
+     "lower_long_share_days": 0.7986,
+     "midpoint_long_share_days": 0.8185,
+     "lower_days_per_100_sum7": 2296.86,
+     "midpoint_days_per_100_sum7": 3314.42,
+     "lower_days_per_100_dge4": 2135.59,
+     "midpoint_days_per_100_dge4": 3081.7,
+     "mid_over_lower_days_per_100": 1.443
+    },
+    {
+     "geo": "FI",
+     "sum7": 31906.0,
+     "dge4": 31906.0,
+     "share21": 0.2952,
+     "lower_total_days": 599125.0,
+     "midpoint_total_days": 854195.0,
+     "lower_long_share_days": 0.7375,
+     "midpoint_long_share_days": 0.7579,
+     "lower_days_per_100_sum7": 1877.78,
+     "midpoint_days_per_100_sum7": 2677.22,
+     "lower_days_per_100_dge4": 1877.78,
+     "midpoint_days_per_100_dge4": 2677.22,
+     "mid_over_lower_days_per_100": 1.426
+    },
+    {
+     "geo": "DE",
+     "sum7": 715313.0,
+     "dge4": 761309.0,
+     "share21": 0.2712,
+     "lower_total_days": 13075121.0,
+     "midpoint_total_days": 18603178.0,
+     "lower_long_share_days": 0.7299,
+     "midpoint_long_share_days": 0.7515,
+     "lower_days_per_100_sum7": 1827.89,
+     "midpoint_days_per_100_sum7": 2600.7,
+     "lower_days_per_100_dge4": 1717.45,
+     "midpoint_days_per_100_dge4": 2443.58,
+     "mid_over_lower_days_per_100": 1.423
+    },
+    {
+     "geo": "MT",
+     "sum7": 1499.0,
+     "dge4": 1499.0,
+     "share21": 0.2755,
+     "lower_total_days": 23409.0,
+     "midpoint_total_days": 35977.0,
+     "lower_long_share_days": 0.6274,
+     "midpoint_long_share_days": 0.6799,
+     "lower_days_per_100_sum7": 1561.64,
+     "midpoint_days_per_100_sum7": 2400.07,
+     "lower_days_per_100_dge4": 1561.64,
+     "midpoint_days_per_100_dge4": 2400.07,
+     "mid_over_lower_days_per_100": 1.537
+    },
+    {
+     "geo": "IE",
+     "sum7": 21861.0,
+     "dge4": 22029.0,
+     "share21": 0.238,
+     "lower_total_days": 326726.0,
+     "midpoint_total_days": 478616.0,
+     "lower_long_share_days": 0.635,
+     "midpoint_long_share_days": 0.6725,
+     "lower_days_per_100_sum7": 1494.56,
+     "midpoint_days_per_100_sum7": 2189.36,
+     "lower_days_per_100_dge4": 1483.16,
+     "midpoint_days_per_100_dge4": 2172.66,
+     "mid_over_lower_days_per_100": 1.465
+    }
+   ]
+  }
+ },
+ "national_change_common_countries": {
+  "n_common": 15,
+  "geos": [
+   "BE",
+   "BG",
+   "CH",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "IE",
+   "IT",
+   "LU",
+   "MT",
+   "NL",
+   "PL",
+   "PT"
+  ],
+  "change_2014_to_2024": {
+   "lower": {
+    "days_per_100_sum7": [
+     85.6,
+     -137.81,
+     448.11
+    ],
+    "long_share_days_pp": [
+     1.12,
+     -1.21,
+     2.74
+    ]
+   },
+   "midpoint": {
+    "days_per_100_sum7": [
+     146.96,
+     -245.29,
+     554.88
+    ],
+    "long_share_days_pp": [
+     1.1,
+     -1.2,
+     2.47
+    ]
+   }
+  }
+ },
+ "industry": {
+  "2014": {
+   "n_sections_reportable": 20,
+   "n_rows": 336,
+   "summary_rows": {
+    "lower": {
+     "long_share_days": [
+      0.8241,
+      0.7548,
+      0.8817
+     ],
+     "days_per_100_sum7": [
+      2638.32,
+      2051.88,
+      3233.92
+     ],
+     "days_per_100_dge4": [
+      2598.88,
+      2035.81,
+      3227.59
+     ]
+    },
+    "midpoint": {
+     "long_share_days": [
+      0.8389,
+      0.7773,
+      0.8851
+     ],
+     "days_per_100_sum7": [
+      3785.1,
+      2957.61,
+      4513.65
+     ],
+     "days_per_100_dge4": [
+      3746.08,
+      2944.14,
+      4513.65
+     ]
+    },
+    "n": 336
+   },
+   "pooled": {
+    "lower": {
+     "total_days": 60707868.0,
+     "long_days": 50724020.0,
+     "long_share_days": 0.835542766878257,
+     "days_per_100_sum7": 2806.708412006532,
+     "days_per_100_dge4": 2801.625747618696
+    },
+    "midpoint": {
+     "total_days": 83488135.0,
+     "long_days": 70473721.0,
+     "long_share_days": 0.844116604113866,
+     "days_per_100_sum7": 3859.9090781319637,
+     "days_per_100_dge4": 3852.9191741120876
+    },
+    "sum7": 2162956.0,
+    "dge4": 2166880.0,
+    "n": 336
+   },
+   "sections": [
+    {
+     "nace": "A",
+     "n": 17,
+     "nace_label": "Agriculture, forestry and fishing",
+     "share21_median": 0.5173,
+     "lower": {
+      "long_share_days_median": 0.8656,
+      "days_per_100_sum7_median": 3037.68,
+      "days_per_100_sum7_q1": 2651.93,
+      "days_per_100_sum7_q3": 4174.45
+     },
+     "midpoint": {
+      "long_share_days_median": 0.884,
+      "days_per_100_sum7_median": 4379.34,
+      "days_per_100_sum7_q1": 3755.68,
+      "days_per_100_sum7_q3": 5327.94
+     },
+     "mid_over_lower_days_per_100": 1.442
+    },
+    {
+     "nace": "B",
+     "n": 15,
+     "nace_label": "Mining and quarrying",
+     "share21_median": 0.518,
+     "lower": {
+      "long_share_days_median": 0.8681,
+      "days_per_100_sum7_median": 3291.69,
+      "days_per_100_sum7_q1": 2887.87,
+      "days_per_100_sum7_q3": 4814.68
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8721,
+      "days_per_100_sum7_median": 4592.38,
+      "days_per_100_sum7_q1": 4053.15,
+      "days_per_100_sum7_q3": 6313.79
+     },
+     "mid_over_lower_days_per_100": 1.395
+    },
+    {
+     "nace": "C",
+     "n": 17,
+     "nace_label": "Manufacturing",
+     "share21_median": 0.4158,
+     "lower": {
+      "long_share_days_median": 0.8123,
+      "days_per_100_sum7_median": 2601.67,
+      "days_per_100_sum7_q1": 1989.24,
+      "days_per_100_sum7_q3": 2918.78
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8279,
+      "days_per_100_sum7_median": 3705.04,
+      "days_per_100_sum7_q1": 2944.12,
+      "days_per_100_sum7_q3": 4200.77
+     },
+     "mid_over_lower_days_per_100": 1.424
+    },
+    {
+     "nace": "D",
+     "n": 17,
+     "nace_label": "Electricity, gas, steam and air conditioning supply",
+     "share21_median": 0.3553,
+     "lower": {
+      "long_share_days_median": 0.833,
+      "days_per_100_sum7_median": 2777.26,
+      "days_per_100_sum7_q1": 1661.9,
+      "days_per_100_sum7_q3": 3042.65
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8122,
+      "days_per_100_sum7_median": 3576.42,
+      "days_per_100_sum7_q1": 2606.4,
+      "days_per_100_sum7_q3": 4302.38
+     },
+     "mid_over_lower_days_per_100": 1.288
+    },
+    {
+     "nace": "E",
+     "n": 18,
+     "nace_label": "Water supply; sewerage, waste management and remediation activities",
+     "share21_median": 0.4,
+     "lower": {
+      "long_share_days_median": 0.8041,
+      "days_per_100_sum7_median": 2623.31,
+      "days_per_100_sum7_q1": 2044.35,
+      "days_per_100_sum7_q3": 3096.16
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8164,
+      "days_per_100_sum7_median": 3705.68,
+      "days_per_100_sum7_q1": 2858.14,
+      "days_per_100_sum7_q3": 4250.31
+     },
+     "mid_over_lower_days_per_100": 1.413
+    },
+    {
+     "nace": "F",
+     "n": 16,
+     "nace_label": "Construction",
+     "share21_median": 0.4402,
+     "lower": {
+      "long_share_days_median": 0.8551,
+      "days_per_100_sum7_median": 3097.34,
+      "days_per_100_sum7_q1": 2337.47,
+      "days_per_100_sum7_q3": 3708.28
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8606,
+      "days_per_100_sum7_median": 4203.65,
+      "days_per_100_sum7_q1": 3474.89,
+      "days_per_100_sum7_q3": 5215.64
+     },
+     "mid_over_lower_days_per_100": 1.357
+    },
+    {
+     "nace": "G",
+     "n": 18,
+     "nace_label": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+     "share21_median": 0.3735,
+     "lower": {
+      "long_share_days_median": 0.7888,
+      "days_per_100_sum7_median": 2306.08,
+      "days_per_100_sum7_q1": 1989.64,
+      "days_per_100_sum7_q3": 2808.24
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8112,
+      "days_per_100_sum7_median": 3298.26,
+      "days_per_100_sum7_q1": 2894.59,
+      "days_per_100_sum7_q3": 4012.24
+     },
+     "mid_over_lower_days_per_100": 1.43
+    },
+    {
+     "nace": "H",
+     "n": 17,
+     "nace_label": "Transportation and storage",
+     "share21_median": 0.4802,
+     "lower": {
+      "long_share_days_median": 0.8605,
+      "days_per_100_sum7_median": 3143.17,
+      "days_per_100_sum7_q1": 2103.96,
+      "days_per_100_sum7_q3": 3282.75
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8703,
+      "days_per_100_sum7_median": 4379.29,
+      "days_per_100_sum7_q1": 2945.83,
+      "days_per_100_sum7_q3": 4525.31
+     },
+     "mid_over_lower_days_per_100": 1.393
+    },
+    {
+     "nace": "I",
+     "n": 18,
+     "nace_label": "Accommodation and food service activities",
+     "share21_median": 0.3386,
+     "lower": {
+      "long_share_days_median": 0.7636,
+      "days_per_100_sum7_median": 2156.12,
+      "days_per_100_sum7_q1": 1675.72,
+      "days_per_100_sum7_q3": 2521.23
+     },
+     "midpoint": {
+      "long_share_days_median": 0.7786,
+      "days_per_100_sum7_median": 3071.92,
+      "days_per_100_sum7_q1": 2391.58,
+      "days_per_100_sum7_q3": 3598.15
+     },
+     "mid_over_lower_days_per_100": 1.425
+    },
+    {
+     "nace": "J",
+     "n": 18,
+     "nace_label": "Information and communication",
+     "share21_median": 0.4295,
+     "lower": {
+      "long_share_days_median": 0.8201,
+      "days_per_100_sum7_median": 2603.35,
+      "days_per_100_sum7_q1": 2043.73,
+      "days_per_100_sum7_q3": 2934.32
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8393,
+      "days_per_100_sum7_median": 3780.63,
+      "days_per_100_sum7_q1": 3049.69,
+      "days_per_100_sum7_q3": 4456.16
+     },
+     "mid_over_lower_days_per_100": 1.452
+    },
+    {
+     "nace": "K",
+     "n": 18,
+     "nace_label": "Financial and insurance activities",
+     "share21_median": 0.4081,
+     "lower": {
+      "long_share_days_median": 0.8046,
+      "days_per_100_sum7_median": 2403.02,
+      "days_per_100_sum7_q1": 2048.43,
+      "days_per_100_sum7_q3": 2923.27
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8353,
+      "days_per_100_sum7_median": 3694.62,
+      "days_per_100_sum7_q1": 2968.08,
+      "days_per_100_sum7_q3": 4328.07
+     },
+     "mid_over_lower_days_per_100": 1.537
+    },
+    {
+     "nace": "L",
+     "n": 17,
+     "nace_label": "Real estate activities",
+     "share21_median": 0.4449,
+     "lower": {
+      "long_share_days_median": 0.8534,
+      "days_per_100_sum7_median": 2667.65,
+      "days_per_100_sum7_q1": 2287.5,
+      "days_per_100_sum7_q3": 3415.03
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8598,
+      "days_per_100_sum7_median": 4036.36,
+      "days_per_100_sum7_q1": 3137.5,
+      "days_per_100_sum7_q3": 5032.5
+     },
+     "mid_over_lower_days_per_100": 1.513
+    },
+    {
+     "nace": "M",
+     "n": 18,
+     "nace_label": "Professional, scientific and technical activities",
+     "share21_median": 0.4105,
+     "lower": {
+      "long_share_days_median": 0.8109,
+      "days_per_100_sum7_median": 2430.59,
+      "days_per_100_sum7_q1": 2011.87,
+      "days_per_100_sum7_q3": 2888.12
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8315,
+      "days_per_100_sum7_median": 3527.0,
+      "days_per_100_sum7_q1": 2936.06,
+      "days_per_100_sum7_q3": 4285.65
+     },
+     "mid_over_lower_days_per_100": 1.451
+    },
+    {
+     "nace": "N",
+     "n": 17,
+     "nace_label": "Administrative and support service activities",
+     "share21_median": 0.4198,
+     "lower": {
+      "long_share_days_median": 0.8156,
+      "days_per_100_sum7_median": 2547.76,
+      "days_per_100_sum7_q1": 2110.65,
+      "days_per_100_sum7_q3": 2796.47
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8331,
+      "days_per_100_sum7_median": 3820.48,
+      "days_per_100_sum7_q1": 2933.38,
+      "days_per_100_sum7_q3": 3958.93
+     },
+     "mid_over_lower_days_per_100": 1.5
+    },
+    {
+     "nace": "O",
+     "n": 14,
+     "nace_label": "Public administration and defence; compulsory social security",
+     "share21_median": 0.4117,
+     "lower": {
+      "long_share_days_median": 0.8202,
+      "days_per_100_sum7_median": 2474.23,
+      "days_per_100_sum7_q1": 1888.2,
+      "days_per_100_sum7_q3": 3004.97
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8291,
+      "days_per_100_sum7_median": 3596.2,
+      "days_per_100_sum7_q1": 2673.69,
+      "days_per_100_sum7_q3": 4381.6
+     },
+     "mid_over_lower_days_per_100": 1.453
+    },
+    {
+     "nace": "P",
+     "n": 17,
+     "nace_label": "Education",
+     "share21_median": 0.4175,
+     "lower": {
+      "long_share_days_median": 0.8026,
+      "days_per_100_sum7_median": 2427.32,
+      "days_per_100_sum7_q1": 2150.06,
+      "days_per_100_sum7_q3": 3119.11
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8243,
+      "days_per_100_sum7_median": 3446.67,
+      "days_per_100_sum7_q1": 2997.79,
+      "days_per_100_sum7_q3": 4376.62
+     },
+     "mid_over_lower_days_per_100": 1.42
+    },
+    {
+     "nace": "Q",
+     "n": 18,
+     "nace_label": "Human health and social work activities",
+     "share21_median": 0.3904,
+     "lower": {
+      "long_share_days_median": 0.8069,
+      "days_per_100_sum7_median": 2420.11,
+      "days_per_100_sum7_q1": 1787.86,
+      "days_per_100_sum7_q3": 2929.96
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8244,
+      "days_per_100_sum7_median": 3461.03,
+      "days_per_100_sum7_q1": 2646.39,
+      "days_per_100_sum7_q3": 4188.96
+     },
+     "mid_over_lower_days_per_100": 1.43
+    },
+    {
+     "nace": "R",
+     "n": 17,
+     "nace_label": "Arts, entertainment and recreation",
+     "share21_median": 0.459,
+     "lower": {
+      "long_share_days_median": 0.8318,
+      "days_per_100_sum7_median": 2694.59,
+      "days_per_100_sum7_q1": 2239.53,
+      "days_per_100_sum7_q3": 3448.0
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8505,
+      "days_per_100_sum7_median": 3980.1,
+      "days_per_100_sum7_q1": 3254.55,
+      "days_per_100_sum7_q3": 4778.43
+     },
+     "mid_over_lower_days_per_100": 1.477
+    },
+    {
+     "nace": "S",
+     "n": 17,
+     "nace_label": "Other service activities",
+     "share21_median": 0.4122,
+     "lower": {
+      "long_share_days_median": 0.8253,
+      "days_per_100_sum7_median": 2783.59,
+      "days_per_100_sum7_q1": 2062.72,
+      "days_per_100_sum7_q3": 3149.91
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8363,
+      "days_per_100_sum7_median": 3961.54,
+      "days_per_100_sum7_q1": 2918.87,
+      "days_per_100_sum7_q3": 4352.37
+     },
+     "mid_over_lower_days_per_100": 1.423
+    },
+    {
+     "nace": "U",
+     "n": 12,
+     "nace_label": "Activities of extraterritorial organisations and bodies",
+     "share21_median": 0.4881,
+     "lower": {
+      "long_share_days_median": 0.9103,
+      "days_per_100_sum7_median": 3481.4,
+      "days_per_100_sum7_q1": 1509.22,
+      "days_per_100_sum7_q3": 9200.0
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8999,
+      "days_per_100_sum7_median": 4654.32,
+      "days_per_100_sum7_q1": 2142.62,
+      "days_per_100_sum7_q3": 13700.0
+     },
+     "mid_over_lower_days_per_100": 1.337
+    }
+   ],
+   "top5_midpoint_days_per_100": [
+    [
+     "U",
+     4654.32,
+     12
+    ],
+    [
+     "B",
+     4592.38,
+     15
+    ],
+    [
+     "A",
+     4379.34,
+     17
+    ],
+    [
+     "H",
+     4379.29,
+     17
+    ],
+    [
+     "F",
+     4203.65,
+     16
+    ]
+   ],
+   "bottom5_midpoint_days_per_100": [
+    [
+     "I",
+     3071.92,
+     18
+    ],
+    [
+     "G",
+     3298.26,
+     18
+    ],
+    [
+     "P",
+     3446.67,
+     17
+    ],
+    [
+     "Q",
+     3461.03,
+     18
+    ],
+    [
+     "M",
+     3527.0,
+     18
+    ]
+   ],
+   "top5_midpoint_long_share_days": [
+    [
+     "U",
+     0.8999,
+     12
+    ],
+    [
+     "A",
+     0.884,
+     17
+    ],
+    [
+     "B",
+     0.8721,
+     15
+    ],
+    [
+     "H",
+     0.8703,
+     17
+    ],
+    [
+     "F",
+     0.8606,
+     16
+    ]
+   ],
+   "bottom5_midpoint_long_share_days": [
+    [
+     "I",
+     0.7786,
+     18
+    ],
+    [
+     "G",
+     0.8112,
+     18
+    ],
+    [
+     "D",
+     0.8122,
+     17
+    ],
+    [
+     "E",
+     0.8164,
+     18
+    ],
+    [
+     "P",
+     0.8243,
+     17
+    ]
+   ]
+  },
+  "2024": {
+   "n_sections_reportable": 21,
+   "n_rows": 352,
+   "summary_rows": {
+    "lower": {
+     "long_share_days": [
+      0.8604,
+      0.7794,
+      0.9179
+     ],
+     "days_per_100_sum7": [
+      2994.43,
+      2159.9,
+      4222.57
+     ],
+     "days_per_100_dge4": [
+      2990.61,
+      2141.57,
+      4215.77
+     ]
+    },
+    "midpoint": {
+     "long_share_days": [
+      0.873,
+      0.7992,
+      0.9154
+     ],
+     "days_per_100_sum7": [
+      4316.66,
+      3137.2,
+      5586.92
+     ],
+     "days_per_100_dge4": [
+      4284.99,
+      3111.24,
+      5586.92
+     ]
+    },
+    "n": 352
+   },
+   "pooled": {
+    "lower": {
+     "total_days": 73412958.0,
+     "long_days": 62280127.0,
+     "long_share_days": 0.8483533247631841,
+     "days_per_100_sum7": 2935.523764548571,
+     "days_per_100_dge4": 2914.712770818949
+    },
+    "midpoint": {
+     "total_days": 100006669.0,
+     "long_days": 85468830.0,
+     "long_share_days": 0.8546313046382936,
+     "days_per_100_sum7": 3998.911928638577,
+     "days_per_100_dge4": 3970.5621901431014
+    },
+    "sum7": 2500847.0,
+    "dge4": 2518703.0,
+    "n": 352
+   },
+   "sections": [
+    {
+     "nace": "A",
+     "n": 18,
+     "nace_label": "Agriculture, forestry and fishing",
+     "share21_median": 0.5473,
+     "lower": {
+      "long_share_days_median": 0.8847,
+      "days_per_100_sum7_median": 3233.39,
+      "days_per_100_sum7_q1": 2483.77,
+      "days_per_100_sum7_q3": 4881.36
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8974,
+      "days_per_100_sum7_median": 4755.08,
+      "days_per_100_sum7_q1": 3536.83,
+      "days_per_100_sum7_q3": 6079.23
+     },
+     "mid_over_lower_days_per_100": 1.471
+    },
+    {
+     "nace": "B",
+     "n": 17,
+     "nace_label": "Mining and quarrying",
+     "share21_median": 0.593,
+     "lower": {
+      "long_share_days_median": 0.9176,
+      "days_per_100_sum7_median": 3777.78,
+      "days_per_100_sum7_q1": 2828.19,
+      "days_per_100_sum7_q3": 5087.5
+     },
+     "midpoint": {
+      "long_share_days_median": 0.9315,
+      "days_per_100_sum7_median": 5225.96,
+      "days_per_100_sum7_q1": 4083.51,
+      "days_per_100_sum7_q3": 6991.53
+     },
+     "mid_over_lower_days_per_100": 1.383
+    },
+    {
+     "nace": "C",
+     "n": 18,
+     "nace_label": "Manufacturing",
+     "share21_median": 0.4465,
+     "lower": {
+      "long_share_days_median": 0.8414,
+      "days_per_100_sum7_median": 2824.91,
+      "days_per_100_sum7_q1": 1933.94,
+      "days_per_100_sum7_q3": 3670.49
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8563,
+      "days_per_100_sum7_median": 4092.7,
+      "days_per_100_sum7_q1": 2843.17,
+      "days_per_100_sum7_q3": 5217.03
+     },
+     "mid_over_lower_days_per_100": 1.449
+    },
+    {
+     "nace": "D",
+     "n": 17,
+     "nace_label": "Electricity, gas, steam and air conditioning supply",
+     "share21_median": 0.47,
+     "lower": {
+      "long_share_days_median": 0.8689,
+      "days_per_100_sum7_median": 3281.82,
+      "days_per_100_sum7_q1": 1858.33,
+      "days_per_100_sum7_q3": 3877.88
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8842,
+      "days_per_100_sum7_median": 4858.76,
+      "days_per_100_sum7_q1": 2786.21,
+      "days_per_100_sum7_q3": 5586.3
+     },
+     "mid_over_lower_days_per_100": 1.481
+    },
+    {
+     "nace": "E",
+     "n": 18,
+     "nace_label": "Water supply; sewerage, waste management and remediation activities",
+     "share21_median": 0.5016,
+     "lower": {
+      "long_share_days_median": 0.855,
+      "days_per_100_sum7_median": 2721.91,
+      "days_per_100_sum7_q1": 1950.36,
+      "days_per_100_sum7_q3": 3407.32
+     },
+     "midpoint": {
+      "long_share_days_median": 0.873,
+      "days_per_100_sum7_median": 4151.0,
+      "days_per_100_sum7_q1": 2883.84,
+      "days_per_100_sum7_q3": 4757.9
+     },
+     "mid_over_lower_days_per_100": 1.525
+    },
+    {
+     "nace": "F",
+     "n": 18,
+     "nace_label": "Construction",
+     "share21_median": 0.5051,
+     "lower": {
+      "long_share_days_median": 0.8807,
+      "days_per_100_sum7_median": 3496.01,
+      "days_per_100_sum7_q1": 2510.58,
+      "days_per_100_sum7_q3": 4756.26
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8867,
+      "days_per_100_sum7_median": 4781.19,
+      "days_per_100_sum7_q1": 3500.56,
+      "days_per_100_sum7_q3": 6348.46
+     },
+     "mid_over_lower_days_per_100": 1.368
+    },
+    {
+     "nace": "G",
+     "n": 18,
+     "nace_label": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+     "share21_median": 0.4366,
+     "lower": {
+      "long_share_days_median": 0.8329,
+      "days_per_100_sum7_median": 2713.33,
+      "days_per_100_sum7_q1": 2155.48,
+      "days_per_100_sum7_q3": 3242.95
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8503,
+      "days_per_100_sum7_median": 3957.18,
+      "days_per_100_sum7_q1": 3157.21,
+      "days_per_100_sum7_q3": 4519.59
+     },
+     "mid_over_lower_days_per_100": 1.458
+    },
+    {
+     "nace": "H",
+     "n": 17,
+     "nace_label": "Transportation and storage",
+     "share21_median": 0.4823,
+     "lower": {
+      "long_share_days_median": 0.87,
+      "days_per_100_sum7_median": 3057.36,
+      "days_per_100_sum7_q1": 2687.73,
+      "days_per_100_sum7_q3": 4257.56
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8797,
+      "days_per_100_sum7_median": 4490.93,
+      "days_per_100_sum7_q1": 3956.91,
+      "days_per_100_sum7_q3": 5566.69
+     },
+     "mid_over_lower_days_per_100": 1.469
+    },
+    {
+     "nace": "I",
+     "n": 18,
+     "nace_label": "Accommodation and food service activities",
+     "share21_median": 0.3853,
+     "lower": {
+      "long_share_days_median": 0.7934,
+      "days_per_100_sum7_median": 2402.15,
+      "days_per_100_sum7_q1": 2003.27,
+      "days_per_100_sum7_q3": 3187.46
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8144,
+      "days_per_100_sum7_median": 3472.12,
+      "days_per_100_sum7_q1": 2974.75,
+      "days_per_100_sum7_q3": 4277.73
+     },
+     "mid_over_lower_days_per_100": 1.445
+    },
+    {
+     "nace": "J",
+     "n": 17,
+     "nace_label": "Information and communication",
+     "share21_median": 0.5,
+     "lower": {
+      "long_share_days_median": 0.8871,
+      "days_per_100_sum7_median": 2933.59,
+      "days_per_100_sum7_q1": 2305.07,
+      "days_per_100_sum7_q3": 4035.59
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8974,
+      "days_per_100_sum7_median": 4340.0,
+      "days_per_100_sum7_q1": 3512.68,
+      "days_per_100_sum7_q3": 5336.0
+     },
+     "mid_over_lower_days_per_100": 1.479
+    },
+    {
+     "nace": "K",
+     "n": 17,
+     "nace_label": "Financial and insurance activities",
+     "share21_median": 0.4737,
+     "lower": {
+      "long_share_days_median": 0.8692,
+      "days_per_100_sum7_median": 3474.8,
+      "days_per_100_sum7_q1": 1870.59,
+      "days_per_100_sum7_q3": 5116.05
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8803,
+      "days_per_100_sum7_median": 4518.8,
+      "days_per_100_sum7_q1": 3045.4,
+      "days_per_100_sum7_q3": 6373.52
+     },
+     "mid_over_lower_days_per_100": 1.3
+    },
+    {
+     "nace": "L",
+     "n": 16,
+     "nace_label": "Real estate activities",
+     "share21_median": 0.5416,
+     "lower": {
+      "long_share_days_median": 0.8809,
+      "days_per_100_sum7_median": 3326.75,
+      "days_per_100_sum7_q1": 2544.61,
+      "days_per_100_sum7_q3": 4799.83
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8861,
+      "days_per_100_sum7_median": 4756.14,
+      "days_per_100_sum7_q1": 3836.17,
+      "days_per_100_sum7_q3": 5781.71
+     },
+     "mid_over_lower_days_per_100": 1.43
+    },
+    {
+     "nace": "M",
+     "n": 17,
+     "nace_label": "Professional, scientific and technical activities",
+     "share21_median": 0.4695,
+     "lower": {
+      "long_share_days_median": 0.8455,
+      "days_per_100_sum7_median": 2899.27,
+      "days_per_100_sum7_q1": 2270.57,
+      "days_per_100_sum7_q3": 3978.13
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8593,
+      "days_per_100_sum7_median": 4136.07,
+      "days_per_100_sum7_q1": 3406.31,
+      "days_per_100_sum7_q3": 5180.96
+     },
+     "mid_over_lower_days_per_100": 1.427
+    },
+    {
+     "nace": "N",
+     "n": 17,
+     "nace_label": "Administrative and support service activities",
+     "share21_median": 0.4552,
+     "lower": {
+      "long_share_days_median": 0.8456,
+      "days_per_100_sum7_median": 2890.35,
+      "days_per_100_sum7_q1": 2378.69,
+      "days_per_100_sum7_q3": 3969.77
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8633,
+      "days_per_100_sum7_median": 4273.08,
+      "days_per_100_sum7_q1": 3332.65,
+      "days_per_100_sum7_q3": 4777.83
+     },
+     "mid_over_lower_days_per_100": 1.478
+    },
+    {
+     "nace": "O",
+     "n": 16,
+     "nace_label": "Public administration and defence; compulsory social security",
+     "share21_median": 0.4766,
+     "lower": {
+      "long_share_days_median": 0.8528,
+      "days_per_100_sum7_median": 2803.56,
+      "days_per_100_sum7_q1": 2033.38,
+      "days_per_100_sum7_q3": 4107.72
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8696,
+      "days_per_100_sum7_median": 4308.83,
+      "days_per_100_sum7_q1": 3062.93,
+      "days_per_100_sum7_q3": 5288.52
+     },
+     "mid_over_lower_days_per_100": 1.537
+    },
+    {
+     "nace": "P",
+     "n": 18,
+     "nace_label": "Education",
+     "share21_median": 0.4908,
+     "lower": {
+      "long_share_days_median": 0.8597,
+      "days_per_100_sum7_median": 2979.77,
+      "days_per_100_sum7_q1": 1992.4,
+      "days_per_100_sum7_q3": 4804.15
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8736,
+      "days_per_100_sum7_median": 4379.53,
+      "days_per_100_sum7_q1": 2981.05,
+      "days_per_100_sum7_q3": 5879.46
+     },
+     "mid_over_lower_days_per_100": 1.47
+    },
+    {
+     "nace": "Q",
+     "n": 18,
+     "nace_label": "Human health and social work activities",
+     "share21_median": 0.4243,
+     "lower": {
+      "long_share_days_median": 0.8365,
+      "days_per_100_sum7_median": 2789.6,
+      "days_per_100_sum7_q1": 1922.55,
+      "days_per_100_sum7_q3": 3645.57
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8539,
+      "days_per_100_sum7_median": 3982.76,
+      "days_per_100_sum7_q1": 2833.36,
+      "days_per_100_sum7_q3": 4845.9
+     },
+     "mid_over_lower_days_per_100": 1.428
+    },
+    {
+     "nace": "R",
+     "n": 17,
+     "nace_label": "Arts, entertainment and recreation",
+     "share21_median": 0.5291,
+     "lower": {
+      "long_share_days_median": 0.8837,
+      "days_per_100_sum7_median": 3321.19,
+      "days_per_100_sum7_q1": 2584.98,
+      "days_per_100_sum7_q3": 4361.07
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8933,
+      "days_per_100_sum7_median": 4780.61,
+      "days_per_100_sum7_q1": 3875.3,
+      "days_per_100_sum7_q3": 5769.69
+     },
+     "mid_over_lower_days_per_100": 1.439
+    },
+    {
+     "nace": "S",
+     "n": 17,
+     "nace_label": "Other service activities",
+     "share21_median": 0.4977,
+     "lower": {
+      "long_share_days_median": 0.8597,
+      "days_per_100_sum7_median": 3047.52,
+      "days_per_100_sum7_q1": 2230.16,
+      "days_per_100_sum7_q3": 4110.55
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8729,
+      "days_per_100_sum7_median": 4369.59,
+      "days_per_100_sum7_q1": 3308.18,
+      "days_per_100_sum7_q3": 5557.14
+     },
+     "mid_over_lower_days_per_100": 1.434
+    },
+    {
+     "nace": "T",
+     "n": 12,
+     "nace_label": "Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use",
+     "share21_median": 0.4811,
+     "lower": {
+      "long_share_days_median": 0.8981,
+      "days_per_100_sum7_median": 3544.78,
+      "days_per_100_sum7_q1": 2799.59,
+      "days_per_100_sum7_q3": 4869.23
+     },
+     "midpoint": {
+      "long_share_days_median": 0.9058,
+      "days_per_100_sum7_median": 5117.94,
+      "days_per_100_sum7_q1": 3891.03,
+      "days_per_100_sum7_q3": 6157.38
+     },
+     "mid_over_lower_days_per_100": 1.444
+    },
+    {
+     "nace": "U",
+     "n": 11,
+     "nace_label": "Activities of extraterritorial organisations and bodies",
+     "share21_median": 0.425,
+     "lower": {
+      "long_share_days_median": 0.8793,
+      "days_per_100_sum7_median": 2354.17,
+      "days_per_100_sum7_q1": 700.0,
+      "days_per_100_sum7_q3": 3954.86
+     },
+     "midpoint": {
+      "long_share_days_median": 0.8835,
+      "days_per_100_sum7_median": 3825.0,
+      "days_per_100_sum7_q1": 1000.0,
+      "days_per_100_sum7_q3": 5572.5
+     },
+     "mid_over_lower_days_per_100": 1.625
+    }
+   ],
+   "top5_midpoint_days_per_100": [
+    [
+     "B",
+     5225.96,
+     17
+    ],
+    [
+     "T",
+     5117.94,
+     12
+    ],
+    [
+     "D",
+     4858.76,
+     17
+    ],
+    [
+     "F",
+     4781.19,
+     18
+    ],
+    [
+     "R",
+     4780.61,
+     17
+    ]
+   ],
+   "bottom5_midpoint_days_per_100": [
+    [
+     "I",
+     3472.12,
+     18
+    ],
+    [
+     "U",
+     3825.0,
+     11
+    ],
+    [
+     "G",
+     3957.18,
+     18
+    ],
+    [
+     "Q",
+     3982.76,
+     18
+    ],
+    [
+     "C",
+     4092.7,
+     18
+    ]
+   ],
+   "top5_midpoint_long_share_days": [
+    [
+     "B",
+     0.9315,
+     17
+    ],
+    [
+     "T",
+     0.9058,
+     12
+    ],
+    [
+     "A",
+     0.8974,
+     18
+    ],
+    [
+     "J",
+     0.8974,
+     17
+    ],
+    [
+     "R",
+     0.8933,
+     17
+    ]
+   ],
+   "bottom5_midpoint_long_share_days": [
+    [
+     "I",
+     0.8144,
+     18
+    ],
+    [
+     "G",
+     0.8503,
+     18
+    ],
+    [
+     "Q",
+     0.8539,
+     18
+    ],
+    [
+     "C",
+     0.8563,
+     18
+    ],
+    [
+     "M",
+     0.8593,
+     17
+    ]
+   ]
+  }
+ },
+ "scheme_sensitivity": {
+  "national": {
+   "2014": {
+    "n": 18,
+    "mid_over_lower_days_per_100": {
+     "median": 1.419,
+     "min": 1.154,
+     "max": 1.56
+    },
+    "mid_minus_lower_long_share_days_pp": [
+     1.61,
+     0.48,
+     2.26
+    ],
+    "spearman_days_per_100": 0.969,
+    "spearman_long_share_days": 0.9835
+   },
+   "2024": {
+    "n": 18,
+    "mid_over_lower_days_per_100": {
+     "median": 1.427,
+     "min": 1.174,
+     "max": 1.538
+    },
+    "mid_minus_lower_long_share_days_pp": [
+     1.46,
+     0.18,
+     2.12
+    ],
+    "spearman_days_per_100": 0.9856,
+    "spearman_long_share_days": 0.9959
+   }
+  },
+  "industry": {
+   "2014": {
+    "n": 336,
+    "mid_over_lower_days_per_100": {
+     "median": 1.418,
+     "min": 1.073,
+     "max": 1.855
+    },
+    "mid_minus_lower_long_share_days_pp": [
+     1.46,
+     0.39,
+     2.34
+    ],
+    "spearman_days_per_100": 0.9791,
+    "spearman_long_share_days": 0.9913,
+    "spearman_section_medians_days_per_100": 0.9008
+   },
+   "2024": {
+    "n": 352,
+    "mid_over_lower_days_per_100": {
+     "median": 1.426,
+     "min": 1.053,
+     "max": 1.906
+    },
+    "mid_minus_lower_long_share_days_pp": [
+     1.23,
+     0.1,
+     2.4
+    ],
+    "spearman_days_per_100": 0.9869,
+    "spearman_long_share_days": 0.9936,
+    "spearman_section_medians_days_per_100": 0.9532
+   }
+  }
+ },
+ "alternative_arithmetic_midpoint": {
+  "2014": {
+   "national": {
+    "n": 18,
+    "alt_over_preset_days_ratio": {
+     "median": 0.9932,
+     "min": 0.9905,
+     "max": 0.9992
+    },
+    "alt_minus_preset_long_share_pp": [
+     -0.108,
+     -0.145,
+     -0.078
+    ]
+   },
+   "industry": {
+    "n": 336,
+    "alt_over_preset_days_ratio": {
+     "median": 0.9932,
+     "min": 0.988,
+     "max": 1.0
+    },
+    "alt_minus_preset_long_share_pp": [
+     -0.107,
+     -0.144,
+     -0.071
+    ]
+   }
+  },
+  "2024": {
+   "national": {
+    "n": 18,
+    "alt_over_preset_days_ratio": {
+     "median": 0.9933,
+     "min": 0.9905,
+     "max": 0.9967
+    },
+    "alt_minus_preset_long_share_pp": [
+     -0.107,
+     -0.13,
+     -0.056
+    ]
+   },
+   "industry": {
+    "n": 352,
+    "alt_over_preset_days_ratio": {
+     "median": 0.9931,
+     "min": 0.989,
+     "max": 1.0
+    },
+    "alt_minus_preset_long_share_pp": [
+     -0.091,
+     -0.143,
+     -0.041
+    ]
+   }
+  }
+ },
+ "count_vs_day_share": {
+  "2014": {
+   "median_share21_count": 0.4036,
+   "median_lower_long_share_days": 0.8289,
+   "median_midpoint_long_share_days": 0.8419,
+   "median_difference_midpoint_minus_count_pp": 43.84
+  },
+  "2024": {
+   "median_share21_count": 0.4761,
+   "median_lower_long_share_days": 0.8505,
+   "median_midpoint_long_share_days": 0.8665,
+   "median_difference_midpoint_minus_count_pp": 39.03
+  }
+ },
+ "section_table_rows": [
+  {
+   "year": 2014,
+   "nace": "A",
+   "n": 17,
+   "nace_label": "Agriculture, forestry and fishing",
+   "share21_median": 0.5173,
+   "lower": {
+    "long_share_days_median": 0.8656,
+    "days_per_100_sum7_median": 3037.68,
+    "days_per_100_sum7_q1": 2651.93,
+    "days_per_100_sum7_q3": 4174.45
+   },
+   "midpoint": {
+    "long_share_days_median": 0.884,
+    "days_per_100_sum7_median": 4379.34,
+    "days_per_100_sum7_q1": 3755.68,
+    "days_per_100_sum7_q3": 5327.94
+   },
+   "mid_over_lower_days_per_100": 1.442
+  },
+  {
+   "year": 2014,
+   "nace": "B",
+   "n": 15,
+   "nace_label": "Mining and quarrying",
+   "share21_median": 0.518,
+   "lower": {
+    "long_share_days_median": 0.8681,
+    "days_per_100_sum7_median": 3291.69,
+    "days_per_100_sum7_q1": 2887.87,
+    "days_per_100_sum7_q3": 4814.68
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8721,
+    "days_per_100_sum7_median": 4592.38,
+    "days_per_100_sum7_q1": 4053.15,
+    "days_per_100_sum7_q3": 6313.79
+   },
+   "mid_over_lower_days_per_100": 1.395
+  },
+  {
+   "year": 2014,
+   "nace": "C",
+   "n": 17,
+   "nace_label": "Manufacturing",
+   "share21_median": 0.4158,
+   "lower": {
+    "long_share_days_median": 0.8123,
+    "days_per_100_sum7_median": 2601.67,
+    "days_per_100_sum7_q1": 1989.24,
+    "days_per_100_sum7_q3": 2918.78
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8279,
+    "days_per_100_sum7_median": 3705.04,
+    "days_per_100_sum7_q1": 2944.12,
+    "days_per_100_sum7_q3": 4200.77
+   },
+   "mid_over_lower_days_per_100": 1.424
+  },
+  {
+   "year": 2014,
+   "nace": "D",
+   "n": 17,
+   "nace_label": "Electricity, gas, steam and air conditioning supply",
+   "share21_median": 0.3553,
+   "lower": {
+    "long_share_days_median": 0.833,
+    "days_per_100_sum7_median": 2777.26,
+    "days_per_100_sum7_q1": 1661.9,
+    "days_per_100_sum7_q3": 3042.65
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8122,
+    "days_per_100_sum7_median": 3576.42,
+    "days_per_100_sum7_q1": 2606.4,
+    "days_per_100_sum7_q3": 4302.38
+   },
+   "mid_over_lower_days_per_100": 1.288
+  },
+  {
+   "year": 2014,
+   "nace": "E",
+   "n": 18,
+   "nace_label": "Water supply; sewerage, waste management and remediation activities",
+   "share21_median": 0.4,
+   "lower": {
+    "long_share_days_median": 0.8041,
+    "days_per_100_sum7_median": 2623.31,
+    "days_per_100_sum7_q1": 2044.35,
+    "days_per_100_sum7_q3": 3096.16
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8164,
+    "days_per_100_sum7_median": 3705.68,
+    "days_per_100_sum7_q1": 2858.14,
+    "days_per_100_sum7_q3": 4250.31
+   },
+   "mid_over_lower_days_per_100": 1.413
+  },
+  {
+   "year": 2014,
+   "nace": "F",
+   "n": 16,
+   "nace_label": "Construction",
+   "share21_median": 0.4402,
+   "lower": {
+    "long_share_days_median": 0.8551,
+    "days_per_100_sum7_median": 3097.34,
+    "days_per_100_sum7_q1": 2337.47,
+    "days_per_100_sum7_q3": 3708.28
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8606,
+    "days_per_100_sum7_median": 4203.65,
+    "days_per_100_sum7_q1": 3474.89,
+    "days_per_100_sum7_q3": 5215.64
+   },
+   "mid_over_lower_days_per_100": 1.357
+  },
+  {
+   "year": 2014,
+   "nace": "G",
+   "n": 18,
+   "nace_label": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+   "share21_median": 0.3735,
+   "lower": {
+    "long_share_days_median": 0.7888,
+    "days_per_100_sum7_median": 2306.08,
+    "days_per_100_sum7_q1": 1989.64,
+    "days_per_100_sum7_q3": 2808.24
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8112,
+    "days_per_100_sum7_median": 3298.26,
+    "days_per_100_sum7_q1": 2894.59,
+    "days_per_100_sum7_q3": 4012.24
+   },
+   "mid_over_lower_days_per_100": 1.43
+  },
+  {
+   "year": 2014,
+   "nace": "H",
+   "n": 17,
+   "nace_label": "Transportation and storage",
+   "share21_median": 0.4802,
+   "lower": {
+    "long_share_days_median": 0.8605,
+    "days_per_100_sum7_median": 3143.17,
+    "days_per_100_sum7_q1": 2103.96,
+    "days_per_100_sum7_q3": 3282.75
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8703,
+    "days_per_100_sum7_median": 4379.29,
+    "days_per_100_sum7_q1": 2945.83,
+    "days_per_100_sum7_q3": 4525.31
+   },
+   "mid_over_lower_days_per_100": 1.393
+  },
+  {
+   "year": 2014,
+   "nace": "I",
+   "n": 18,
+   "nace_label": "Accommodation and food service activities",
+   "share21_median": 0.3386,
+   "lower": {
+    "long_share_days_median": 0.7636,
+    "days_per_100_sum7_median": 2156.12,
+    "days_per_100_sum7_q1": 1675.72,
+    "days_per_100_sum7_q3": 2521.23
+   },
+   "midpoint": {
+    "long_share_days_median": 0.7786,
+    "days_per_100_sum7_median": 3071.92,
+    "days_per_100_sum7_q1": 2391.58,
+    "days_per_100_sum7_q3": 3598.15
+   },
+   "mid_over_lower_days_per_100": 1.425
+  },
+  {
+   "year": 2014,
+   "nace": "J",
+   "n": 18,
+   "nace_label": "Information and communication",
+   "share21_median": 0.4295,
+   "lower": {
+    "long_share_days_median": 0.8201,
+    "days_per_100_sum7_median": 2603.35,
+    "days_per_100_sum7_q1": 2043.73,
+    "days_per_100_sum7_q3": 2934.32
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8393,
+    "days_per_100_sum7_median": 3780.63,
+    "days_per_100_sum7_q1": 3049.69,
+    "days_per_100_sum7_q3": 4456.16
+   },
+   "mid_over_lower_days_per_100": 1.452
+  },
+  {
+   "year": 2014,
+   "nace": "K",
+   "n": 18,
+   "nace_label": "Financial and insurance activities",
+   "share21_median": 0.4081,
+   "lower": {
+    "long_share_days_median": 0.8046,
+    "days_per_100_sum7_median": 2403.02,
+    "days_per_100_sum7_q1": 2048.43,
+    "days_per_100_sum7_q3": 2923.27
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8353,
+    "days_per_100_sum7_median": 3694.62,
+    "days_per_100_sum7_q1": 2968.08,
+    "days_per_100_sum7_q3": 4328.07
+   },
+   "mid_over_lower_days_per_100": 1.537
+  },
+  {
+   "year": 2014,
+   "nace": "L",
+   "n": 17,
+   "nace_label": "Real estate activities",
+   "share21_median": 0.4449,
+   "lower": {
+    "long_share_days_median": 0.8534,
+    "days_per_100_sum7_median": 2667.65,
+    "days_per_100_sum7_q1": 2287.5,
+    "days_per_100_sum7_q3": 3415.03
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8598,
+    "days_per_100_sum7_median": 4036.36,
+    "days_per_100_sum7_q1": 3137.5,
+    "days_per_100_sum7_q3": 5032.5
+   },
+   "mid_over_lower_days_per_100": 1.513
+  },
+  {
+   "year": 2014,
+   "nace": "M",
+   "n": 18,
+   "nace_label": "Professional, scientific and technical activities",
+   "share21_median": 0.4105,
+   "lower": {
+    "long_share_days_median": 0.8109,
+    "days_per_100_sum7_median": 2430.59,
+    "days_per_100_sum7_q1": 2011.87,
+    "days_per_100_sum7_q3": 2888.12
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8315,
+    "days_per_100_sum7_median": 3527.0,
+    "days_per_100_sum7_q1": 2936.06,
+    "days_per_100_sum7_q3": 4285.65
+   },
+   "mid_over_lower_days_per_100": 1.451
+  },
+  {
+   "year": 2014,
+   "nace": "N",
+   "n": 17,
+   "nace_label": "Administrative and support service activities",
+   "share21_median": 0.4198,
+   "lower": {
+    "long_share_days_median": 0.8156,
+    "days_per_100_sum7_median": 2547.76,
+    "days_per_100_sum7_q1": 2110.65,
+    "days_per_100_sum7_q3": 2796.47
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8331,
+    "days_per_100_sum7_median": 3820.48,
+    "days_per_100_sum7_q1": 2933.38,
+    "days_per_100_sum7_q3": 3958.93
+   },
+   "mid_over_lower_days_per_100": 1.5
+  },
+  {
+   "year": 2014,
+   "nace": "O",
+   "n": 14,
+   "nace_label": "Public administration and defence; compulsory social security",
+   "share21_median": 0.4117,
+   "lower": {
+    "long_share_days_median": 0.8202,
+    "days_per_100_sum7_median": 2474.23,
+    "days_per_100_sum7_q1": 1888.2,
+    "days_per_100_sum7_q3": 3004.97
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8291,
+    "days_per_100_sum7_median": 3596.2,
+    "days_per_100_sum7_q1": 2673.69,
+    "days_per_100_sum7_q3": 4381.6
+   },
+   "mid_over_lower_days_per_100": 1.453
+  },
+  {
+   "year": 2014,
+   "nace": "P",
+   "n": 17,
+   "nace_label": "Education",
+   "share21_median": 0.4175,
+   "lower": {
+    "long_share_days_median": 0.8026,
+    "days_per_100_sum7_median": 2427.32,
+    "days_per_100_sum7_q1": 2150.06,
+    "days_per_100_sum7_q3": 3119.11
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8243,
+    "days_per_100_sum7_median": 3446.67,
+    "days_per_100_sum7_q1": 2997.79,
+    "days_per_100_sum7_q3": 4376.62
+   },
+   "mid_over_lower_days_per_100": 1.42
+  },
+  {
+   "year": 2014,
+   "nace": "Q",
+   "n": 18,
+   "nace_label": "Human health and social work activities",
+   "share21_median": 0.3904,
+   "lower": {
+    "long_share_days_median": 0.8069,
+    "days_per_100_sum7_median": 2420.11,
+    "days_per_100_sum7_q1": 1787.86,
+    "days_per_100_sum7_q3": 2929.96
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8244,
+    "days_per_100_sum7_median": 3461.03,
+    "days_per_100_sum7_q1": 2646.39,
+    "days_per_100_sum7_q3": 4188.96
+   },
+   "mid_over_lower_days_per_100": 1.43
+  },
+  {
+   "year": 2014,
+   "nace": "R",
+   "n": 17,
+   "nace_label": "Arts, entertainment and recreation",
+   "share21_median": 0.459,
+   "lower": {
+    "long_share_days_median": 0.8318,
+    "days_per_100_sum7_median": 2694.59,
+    "days_per_100_sum7_q1": 2239.53,
+    "days_per_100_sum7_q3": 3448.0
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8505,
+    "days_per_100_sum7_median": 3980.1,
+    "days_per_100_sum7_q1": 3254.55,
+    "days_per_100_sum7_q3": 4778.43
+   },
+   "mid_over_lower_days_per_100": 1.477
+  },
+  {
+   "year": 2014,
+   "nace": "S",
+   "n": 17,
+   "nace_label": "Other service activities",
+   "share21_median": 0.4122,
+   "lower": {
+    "long_share_days_median": 0.8253,
+    "days_per_100_sum7_median": 2783.59,
+    "days_per_100_sum7_q1": 2062.72,
+    "days_per_100_sum7_q3": 3149.91
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8363,
+    "days_per_100_sum7_median": 3961.54,
+    "days_per_100_sum7_q1": 2918.87,
+    "days_per_100_sum7_q3": 4352.37
+   },
+   "mid_over_lower_days_per_100": 1.423
+  },
+  {
+   "year": 2014,
+   "nace": "U",
+   "n": 12,
+   "nace_label": "Activities of extraterritorial organisations and bodies",
+   "share21_median": 0.4881,
+   "lower": {
+    "long_share_days_median": 0.9103,
+    "days_per_100_sum7_median": 3481.4,
+    "days_per_100_sum7_q1": 1509.22,
+    "days_per_100_sum7_q3": 9200.0
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8999,
+    "days_per_100_sum7_median": 4654.32,
+    "days_per_100_sum7_q1": 2142.62,
+    "days_per_100_sum7_q3": 13700.0
+   },
+   "mid_over_lower_days_per_100": 1.337
+  },
+  {
+   "year": 2024,
+   "nace": "A",
+   "n": 18,
+   "nace_label": "Agriculture, forestry and fishing",
+   "share21_median": 0.5473,
+   "lower": {
+    "long_share_days_median": 0.8847,
+    "days_per_100_sum7_median": 3233.39,
+    "days_per_100_sum7_q1": 2483.77,
+    "days_per_100_sum7_q3": 4881.36
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8974,
+    "days_per_100_sum7_median": 4755.08,
+    "days_per_100_sum7_q1": 3536.83,
+    "days_per_100_sum7_q3": 6079.23
+   },
+   "mid_over_lower_days_per_100": 1.471
+  },
+  {
+   "year": 2024,
+   "nace": "B",
+   "n": 17,
+   "nace_label": "Mining and quarrying",
+   "share21_median": 0.593,
+   "lower": {
+    "long_share_days_median": 0.9176,
+    "days_per_100_sum7_median": 3777.78,
+    "days_per_100_sum7_q1": 2828.19,
+    "days_per_100_sum7_q3": 5087.5
+   },
+   "midpoint": {
+    "long_share_days_median": 0.9315,
+    "days_per_100_sum7_median": 5225.96,
+    "days_per_100_sum7_q1": 4083.51,
+    "days_per_100_sum7_q3": 6991.53
+   },
+   "mid_over_lower_days_per_100": 1.383
+  },
+  {
+   "year": 2024,
+   "nace": "C",
+   "n": 18,
+   "nace_label": "Manufacturing",
+   "share21_median": 0.4465,
+   "lower": {
+    "long_share_days_median": 0.8414,
+    "days_per_100_sum7_median": 2824.91,
+    "days_per_100_sum7_q1": 1933.94,
+    "days_per_100_sum7_q3": 3670.49
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8563,
+    "days_per_100_sum7_median": 4092.7,
+    "days_per_100_sum7_q1": 2843.17,
+    "days_per_100_sum7_q3": 5217.03
+   },
+   "mid_over_lower_days_per_100": 1.449
+  },
+  {
+   "year": 2024,
+   "nace": "D",
+   "n": 17,
+   "nace_label": "Electricity, gas, steam and air conditioning supply",
+   "share21_median": 0.47,
+   "lower": {
+    "long_share_days_median": 0.8689,
+    "days_per_100_sum7_median": 3281.82,
+    "days_per_100_sum7_q1": 1858.33,
+    "days_per_100_sum7_q3": 3877.88
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8842,
+    "days_per_100_sum7_median": 4858.76,
+    "days_per_100_sum7_q1": 2786.21,
+    "days_per_100_sum7_q3": 5586.3
+   },
+   "mid_over_lower_days_per_100": 1.481
+  },
+  {
+   "year": 2024,
+   "nace": "E",
+   "n": 18,
+   "nace_label": "Water supply; sewerage, waste management and remediation activities",
+   "share21_median": 0.5016,
+   "lower": {
+    "long_share_days_median": 0.855,
+    "days_per_100_sum7_median": 2721.91,
+    "days_per_100_sum7_q1": 1950.36,
+    "days_per_100_sum7_q3": 3407.32
+   },
+   "midpoint": {
+    "long_share_days_median": 0.873,
+    "days_per_100_sum7_median": 4151.0,
+    "days_per_100_sum7_q1": 2883.84,
+    "days_per_100_sum7_q3": 4757.9
+   },
+   "mid_over_lower_days_per_100": 1.525
+  },
+  {
+   "year": 2024,
+   "nace": "F",
+   "n": 18,
+   "nace_label": "Construction",
+   "share21_median": 0.5051,
+   "lower": {
+    "long_share_days_median": 0.8807,
+    "days_per_100_sum7_median": 3496.01,
+    "days_per_100_sum7_q1": 2510.58,
+    "days_per_100_sum7_q3": 4756.26
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8867,
+    "days_per_100_sum7_median": 4781.19,
+    "days_per_100_sum7_q1": 3500.56,
+    "days_per_100_sum7_q3": 6348.46
+   },
+   "mid_over_lower_days_per_100": 1.368
+  },
+  {
+   "year": 2024,
+   "nace": "G",
+   "n": 18,
+   "nace_label": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
+   "share21_median": 0.4366,
+   "lower": {
+    "long_share_days_median": 0.8329,
+    "days_per_100_sum7_median": 2713.33,
+    "days_per_100_sum7_q1": 2155.48,
+    "days_per_100_sum7_q3": 3242.95
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8503,
+    "days_per_100_sum7_median": 3957.18,
+    "days_per_100_sum7_q1": 3157.21,
+    "days_per_100_sum7_q3": 4519.59
+   },
+   "mid_over_lower_days_per_100": 1.458
+  },
+  {
+   "year": 2024,
+   "nace": "H",
+   "n": 17,
+   "nace_label": "Transportation and storage",
+   "share21_median": 0.4823,
+   "lower": {
+    "long_share_days_median": 0.87,
+    "days_per_100_sum7_median": 3057.36,
+    "days_per_100_sum7_q1": 2687.73,
+    "days_per_100_sum7_q3": 4257.56
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8797,
+    "days_per_100_sum7_median": 4490.93,
+    "days_per_100_sum7_q1": 3956.91,
+    "days_per_100_sum7_q3": 5566.69
+   },
+   "mid_over_lower_days_per_100": 1.469
+  },
+  {
+   "year": 2024,
+   "nace": "I",
+   "n": 18,
+   "nace_label": "Accommodation and food service activities",
+   "share21_median": 0.3853,
+   "lower": {
+    "long_share_days_median": 0.7934,
+    "days_per_100_sum7_median": 2402.15,
+    "days_per_100_sum7_q1": 2003.27,
+    "days_per_100_sum7_q3": 3187.46
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8144,
+    "days_per_100_sum7_median": 3472.12,
+    "days_per_100_sum7_q1": 2974.75,
+    "days_per_100_sum7_q3": 4277.73
+   },
+   "mid_over_lower_days_per_100": 1.445
+  },
+  {
+   "year": 2024,
+   "nace": "J",
+   "n": 17,
+   "nace_label": "Information and communication",
+   "share21_median": 0.5,
+   "lower": {
+    "long_share_days_median": 0.8871,
+    "days_per_100_sum7_median": 2933.59,
+    "days_per_100_sum7_q1": 2305.07,
+    "days_per_100_sum7_q3": 4035.59
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8974,
+    "days_per_100_sum7_median": 4340.0,
+    "days_per_100_sum7_q1": 3512.68,
+    "days_per_100_sum7_q3": 5336.0
+   },
+   "mid_over_lower_days_per_100": 1.479
+  },
+  {
+   "year": 2024,
+   "nace": "K",
+   "n": 17,
+   "nace_label": "Financial and insurance activities",
+   "share21_median": 0.4737,
+   "lower": {
+    "long_share_days_median": 0.8692,
+    "days_per_100_sum7_median": 3474.8,
+    "days_per_100_sum7_q1": 1870.59,
+    "days_per_100_sum7_q3": 5116.05
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8803,
+    "days_per_100_sum7_median": 4518.8,
+    "days_per_100_sum7_q1": 3045.4,
+    "days_per_100_sum7_q3": 6373.52
+   },
+   "mid_over_lower_days_per_100": 1.3
+  },
+  {
+   "year": 2024,
+   "nace": "L",
+   "n": 16,
+   "nace_label": "Real estate activities",
+   "share21_median": 0.5416,
+   "lower": {
+    "long_share_days_median": 0.8809,
+    "days_per_100_sum7_median": 3326.75,
+    "days_per_100_sum7_q1": 2544.61,
+    "days_per_100_sum7_q3": 4799.83
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8861,
+    "days_per_100_sum7_median": 4756.14,
+    "days_per_100_sum7_q1": 3836.17,
+    "days_per_100_sum7_q3": 5781.71
+   },
+   "mid_over_lower_days_per_100": 1.43
+  },
+  {
+   "year": 2024,
+   "nace": "M",
+   "n": 17,
+   "nace_label": "Professional, scientific and technical activities",
+   "share21_median": 0.4695,
+   "lower": {
+    "long_share_days_median": 0.8455,
+    "days_per_100_sum7_median": 2899.27,
+    "days_per_100_sum7_q1": 2270.57,
+    "days_per_100_sum7_q3": 3978.13
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8593,
+    "days_per_100_sum7_median": 4136.07,
+    "days_per_100_sum7_q1": 3406.31,
+    "days_per_100_sum7_q3": 5180.96
+   },
+   "mid_over_lower_days_per_100": 1.427
+  },
+  {
+   "year": 2024,
+   "nace": "N",
+   "n": 17,
+   "nace_label": "Administrative and support service activities",
+   "share21_median": 0.4552,
+   "lower": {
+    "long_share_days_median": 0.8456,
+    "days_per_100_sum7_median": 2890.35,
+    "days_per_100_sum7_q1": 2378.69,
+    "days_per_100_sum7_q3": 3969.77
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8633,
+    "days_per_100_sum7_median": 4273.08,
+    "days_per_100_sum7_q1": 3332.65,
+    "days_per_100_sum7_q3": 4777.83
+   },
+   "mid_over_lower_days_per_100": 1.478
+  },
+  {
+   "year": 2024,
+   "nace": "O",
+   "n": 16,
+   "nace_label": "Public administration and defence; compulsory social security",
+   "share21_median": 0.4766,
+   "lower": {
+    "long_share_days_median": 0.8528,
+    "days_per_100_sum7_median": 2803.56,
+    "days_per_100_sum7_q1": 2033.38,
+    "days_per_100_sum7_q3": 4107.72
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8696,
+    "days_per_100_sum7_median": 4308.83,
+    "days_per_100_sum7_q1": 3062.93,
+    "days_per_100_sum7_q3": 5288.52
+   },
+   "mid_over_lower_days_per_100": 1.537
+  },
+  {
+   "year": 2024,
+   "nace": "P",
+   "n": 18,
+   "nace_label": "Education",
+   "share21_median": 0.4908,
+   "lower": {
+    "long_share_days_median": 0.8597,
+    "days_per_100_sum7_median": 2979.77,
+    "days_per_100_sum7_q1": 1992.4,
+    "days_per_100_sum7_q3": 4804.15
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8736,
+    "days_per_100_sum7_median": 4379.53,
+    "days_per_100_sum7_q1": 2981.05,
+    "days_per_100_sum7_q3": 5879.46
+   },
+   "mid_over_lower_days_per_100": 1.47
+  },
+  {
+   "year": 2024,
+   "nace": "Q",
+   "n": 18,
+   "nace_label": "Human health and social work activities",
+   "share21_median": 0.4243,
+   "lower": {
+    "long_share_days_median": 0.8365,
+    "days_per_100_sum7_median": 2789.6,
+    "days_per_100_sum7_q1": 1922.55,
+    "days_per_100_sum7_q3": 3645.57
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8539,
+    "days_per_100_sum7_median": 3982.76,
+    "days_per_100_sum7_q1": 2833.36,
+    "days_per_100_sum7_q3": 4845.9
+   },
+   "mid_over_lower_days_per_100": 1.428
+  },
+  {
+   "year": 2024,
+   "nace": "R",
+   "n": 17,
+   "nace_label": "Arts, entertainment and recreation",
+   "share21_median": 0.5291,
+   "lower": {
+    "long_share_days_median": 0.8837,
+    "days_per_100_sum7_median": 3321.19,
+    "days_per_100_sum7_q1": 2584.98,
+    "days_per_100_sum7_q3": 4361.07
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8933,
+    "days_per_100_sum7_median": 4780.61,
+    "days_per_100_sum7_q1": 3875.3,
+    "days_per_100_sum7_q3": 5769.69
+   },
+   "mid_over_lower_days_per_100": 1.439
+  },
+  {
+   "year": 2024,
+   "nace": "S",
+   "n": 17,
+   "nace_label": "Other service activities",
+   "share21_median": 0.4977,
+   "lower": {
+    "long_share_days_median": 0.8597,
+    "days_per_100_sum7_median": 3047.52,
+    "days_per_100_sum7_q1": 2230.16,
+    "days_per_100_sum7_q3": 4110.55
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8729,
+    "days_per_100_sum7_median": 4369.59,
+    "days_per_100_sum7_q1": 3308.18,
+    "days_per_100_sum7_q3": 5557.14
+   },
+   "mid_over_lower_days_per_100": 1.434
+  },
+  {
+   "year": 2024,
+   "nace": "T",
+   "n": 12,
+   "nace_label": "Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use",
+   "share21_median": 0.4811,
+   "lower": {
+    "long_share_days_median": 0.8981,
+    "days_per_100_sum7_median": 3544.78,
+    "days_per_100_sum7_q1": 2799.59,
+    "days_per_100_sum7_q3": 4869.23
+   },
+   "midpoint": {
+    "long_share_days_median": 0.9058,
+    "days_per_100_sum7_median": 5117.94,
+    "days_per_100_sum7_q1": 3891.03,
+    "days_per_100_sum7_q3": 6157.38
+   },
+   "mid_over_lower_days_per_100": 1.444
+  },
+  {
+   "year": 2024,
+   "nace": "U",
+   "n": 11,
+   "nace_label": "Activities of extraterritorial organisations and bodies",
+   "share21_median": 0.425,
+   "lower": {
+    "long_share_days_median": 0.8793,
+    "days_per_100_sum7_median": 2354.17,
+    "days_per_100_sum7_q1": 700.0,
+    "days_per_100_sum7_q3": 3954.86
+   },
+   "midpoint": {
+    "long_share_days_median": 0.8835,
+    "days_per_100_sum7_median": 3825.0,
+    "days_per_100_sum7_q1": 1000.0,
+    "days_per_100_sum7_q3": 5572.5
+   },
+   "mid_over_lower_days_per_100": 1.625
+  }
+ ]
+}
