@@ -68,7 +68,7 @@
 - 门 C：`gate_text.py` v7 主稿、STROBE v7、Cover Letter v7 三件均 FAIL 0 / WARN 0，Additional file 1 沿用 v6 结果 FAIL 0 / WARN 0。
 - 写作检查：`writing_check.py` v7 主稿、STROBE v7、Cover Letter v7 与两件新版手册文件均通过。`writing-gate.py` 主稿 62.1、STROBE 61.9 为 PASS_WITH_WARN（AI 率 low，防御性命中 2 为局限陈述，无阻断），Cover Letter v7 PASS。
 - 新版手册文件：`论证链自检.md` 与 `AI使用记录.md` 已建在阶段 3 目录，两件 writing_check 通过、gate_text FAIL 0 / WARN 0。
-- 公开仓库：待同步 v7 作者更正材料并匿名回读，同步记录见 公开仓库同步_作者署名更正_v7_2026-12-31.md。
+- 公开仓库：v7 作者更正材料已于 2026-12-31 00:46 同步并匿名回读通过（提交 5d9a7361a277 与 af597275b0ef，新增 14 项与更新 5 项，匿名无令牌 codeload 回读 213 个文件逐字节一致，VERDICT PASS），同步记录见 公开仓库同步_作者署名更正_v7_2026-12-31.md。
 
 ## 五、退稿返修意见库第四节 10 项自查
 
