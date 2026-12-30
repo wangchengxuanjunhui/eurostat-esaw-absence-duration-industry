@@ -1,6 +1,6 @@
 # Cover letter
 
-28 December 2026
+31 December 2026
 
 The Editors
 Injury Epidemiology
@@ -10,7 +10,7 @@ BMC / Springer Nature
 
 Dear Editors,
 
-On behalf of my co-author, I am submitting the above manuscript for consideration as a Research article in Injury Epidemiology.
+I am submitting the above manuscript for consideration as a Research article in Injury Epidemiology.
 
 Injury Epidemiology is dedicated to "advancing the scientific foundation for injury prevention and control through timely publication and dissemination of peer-reviewed research" and welcomes "investigations designed to understand the magnitude, distribution, determinants, causes, prevention, diagnosis, treatment, prognosis, and outcomes of injuries in specific population groups, geographic regions, and environmental settings (e.g., home, workplace...)". The manuscript fits that scope. It examines the long-term absence component of the burden of recorded non-fatal occupational injuries, that is, the share of recorded accidents with 21 days or more of absence, across 21 economic sectors in 31 European countries in 2014 and 30 countries in 2024, using the public Eurostat ESAW table hsw_n2_04. The outcome is a severity and burden measure of workplace injuries, and the study reports its magnitude, its distribution across sectors and countries, its uncertainty and its measurement limits.
 
@@ -24,17 +24,17 @@ The manuscript cites four articles published in Injury Epidemiology: Lundstrom e
 
 An earlier Chinese-language version of this work was declined by Journal of Safety and Environment (manuscript number AH262152). The present English manuscript was rewritten for the scope of Injury Epidemiology and adds substantial new analyses, including the partial identification bounds, the days-lost conversion, the external benchmarks and nine sensitivity analyses. It has not been published elsewhere and is not under consideration by any other journal.
 
-This study used published aggregate statistics only and no individual-level data, so ethics approval and informed consent were not required. Consent for publication is not applicable. The research received no specific funding and the authors declare no competing interests. Chengxuan Wang carried out conceptualization, data curation, formal analysis, investigation, methodology, software, validation, visualization and writing. Weihua Yang supervised and reviewed the manuscript. Both authors read and approved the final manuscript. An AI-based assistant was used for language editing and for drafting parts of the analysis code, and all estimates were checked and verified by the authors, who take responsibility for the content.
+This study used published aggregate statistics only and no individual-level data, so ethics approval and informed consent were not required. Consent for publication is not applicable. The research received no specific funding and the author declares no competing interests. Chengxuan Wang carried out conceptualization, data curation, formal analysis, investigation, methodology, software, validation, visualization and writing. The author read and approved the final manuscript. An AI-based assistant was used for language editing and for drafting parts of the analysis code, and all estimates were checked and verified by the author, who takes responsibility for the content.
 
 Eurostat ESAW table hsw_n2_04 (DOI 10.2908/HSW_N2_04) and the NSO Malta release "Accidents at Work: January-June 2024" are publicly available. Derived data, analysis scripts, result files, supplementary tables and the dated analysis plan are available in the public repository https://github.com/wangchengxuanjunhui/eurostat-esaw-absence-duration-industry (accessed 28 December 2026). The completed STROBE checklist and the supplementary tables are provided as Additional file 1.
 
-The main text is 9,852 words from Background to Conclusions (excluding tables, figure legends and references). The abstract is 345 words under the four headings Background, Methods, Results and Conclusions. The manuscript has 6 keywords, 6 tables, 5 figures and 22 references. The authors understand that an article processing charge applies if the manuscript is accepted.
+The main text is 9,852 words from Background to Conclusions (excluding tables, figure legends and references). The abstract is 345 words under the four headings Background, Methods, Results and Conclusions. The manuscript has 6 keywords, 6 tables, 5 figures and 22 references. The author understands that an article processing charge applies if the manuscript is accepted.
 
 Thank you for considering the manuscript.
 
 Yours sincerely,
 
-Weihua Yang (corresponding author)
+Chengxuan Wang (corresponding author)
 School of Safety Engineering, China University of Mining and Technology, Xuzhou 221116, Jiangsu, China
 E-mail: 16263597@cumt.edu.cn
-On behalf of Chengxuan Wang (first author, ORCID 0009-0002-9609-2968)
+ORCID: 0009-0002-9609-2968
