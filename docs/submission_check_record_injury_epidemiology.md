@@ -26,7 +26,7 @@
 
 ## 二、期刊指南硬项对照（v7 定稿）
 
-指南硬项取自当日检索快照，官网 503 恢复后须逐条直读复核。
+指南硬项取自当日检索快照，官网恢复后须逐条直读复核（2026-12-31 07:34 复测：link.springer.com/journal/40621 已恢复 HTTP 200 且仍显示 Open for submissions，injepijournal.biomedcentral.com 302 重定向过多，投稿入口仍未恢复）。
 
 | 项目 | 要求 | v7 定稿状态 | 结论 |
 |---|---|---|---|
@@ -92,7 +92,7 @@
 
 - 投稿包：`投稿包_InjuryEpidemiology_v7`，8 项（Cover Letter v7、Manuscript v7、Additional file 1 v7、Figure 1 至 Figure 5 TIFF 600 dpi），`UPLOAD_MANIFEST.json` 8/8 项 SHA-256 复算一致，`verify_submission_package_v7.py` 72 项检查 0 失败。
 - 在投锁与投稿台账：`_ops/submission-locks.json` Injury Epidemiology 0 命中，本稿原中文锁 AH262152 已 released，`投稿台账.md` 无本刊记录。
-- 提交入口：旧 Editorial Manager `editorialmanager.com/inep/` 页面写明本刊已迁移并标注 Site under development. Do not use for live manuscript submission.，不能用于新投稿。实际入口为 https://submission.nature.com/new-submission/40621/3。2026-12-28 15:26 至 2026-12-30 多次复测均 HTTP 503 Backend is unhealthy，属 Springer Nature 投稿后端外部服务故障。
+- 提交入口：旧 Editorial Manager `editorialmanager.com/inep/` 页面写明本刊已迁移并标注 Site under development. Do not use for live manuscript submission.，不能用于新投稿。实际入口为 https://submission.nature.com/new-submission/40621/3。2026-12-28 15:26 至 2026-12-30 多次复测均 HTTP 503 Backend is unhealthy，属 Springer Nature 投稿后端外部服务故障。2026-12-31 多次单次复测（最近 07:34）submission.nature.com/new-submission/40621/3 与 submission.springernature.com/new-submission/40621/3 均为 HTTP 404 Application Unavailable，link.springer.com/journal/40621 已恢复 HTTP 200 且仍显示 Open for submissions，投稿应用未恢复，看板 T-0163 保持阻塞，按不无限重试原则不再逐轮空转复测。
 - 恢复后提交步骤：用已有学校邮箱注册并已验证的 Springer Nature 账号登录，按 `投稿系统填报信息表_InjuryEpidemiology_v7_2026-12-31.md` 填报，上传投稿包 8 项，拿稿号后立即在 `_ops/submission-locks.json` 上锁，记 `投稿台账.md`，追加 `PROGRESS.md` 一行（以退稿处理车道开头），同步看板 T-0086，并在 `退稿处理任务池.md` 将 R-01 标 [x]。
 
 ## 八、本次未改项与状态
