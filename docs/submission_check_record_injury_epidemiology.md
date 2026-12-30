@@ -10,7 +10,7 @@
 
 ## 一、Aims & Scope 原文与稿件对应位置
 
-检索来源：`injepijournal.biomedcentral.com/about` 与 `link.springer.com/journal/40621/aims-and-scope`。2026-12-28 初步检索快照（官网直连当日返回 HTTP 503），2026-12-31 07:44 直连 SpringerLink 的 `link.springer.com/journal/40621/aims-and-scope` 恢复 HTTP 200（页面 HTML 139,773 字节，SHA-256 B24F594F76E552C46F57DAB0158488DF6E3385CF17292C74DB97D5257DBF2052，存 `_src/round013_absence_industry/aims_scope_40621_20261231.html`），已完成三段 scope 原文全文直读复核，下列引文一至三与页面正文逐字一致。投稿指南页 `submission-guidelines` 同日直连仍 HTTP 500，投稿入口仍 HTTP 404（见第七节）。
+检索来源：`injepijournal.biomedcentral.com/about` 与 `link.springer.com/journal/40621/aims-and-scope`。2026-12-28 初步检索快照（官网直连当日返回 HTTP 503），2026-12-31 07:44 直连 SpringerLink 的 `link.springer.com/journal/40621/aims-and-scope` 恢复 HTTP 200（页面 HTML 139,773 字节，SHA-256 B24F594F76E552C46F57DAB0158488DF6E3385CF17292C74DB97D5257DBF2052，存 `_src/round013_absence_industry/aims_scope_40621_20261231.html`），已完成三段 scope 原文全文直读复核，下列引文一至三与页面正文逐字一致。2026-12-31 07:45 补充直读：期刊主页 `link.springer.com/journal/40621` HTTP 200（2025 JIF 2.3，5 年 JIF 2.6，Submit your manuscript 链接指向 `submission.springernature.com/new-submission/40621/3`），`link.springer.com/journal/40621/how-to-publish-with-us` HTTP 200（页面 HTML 149,394 字节，SHA-256 86E98079E75A2EA56BD4BF90FC57C50A75E10CE5DBC6FE65F097ACBA5D5752F6，存 `_src/round013_absence_industry/how_to_publish_40621_20261231.html`），直读确认 APC £1,790 / USD 2,390 / EUR 2,090 与 CC BY 4.0 与 CC0 数据政策。投稿指南页 `link.springer.com/journal/40621/submission-guidelines` 经 cookie 跳转（303 经 idp.springer.com 往返）后仍 HTTP 500 Service Unavailable（页面 13,301 字节，标题 Service Unavailable，SHA-256 E3B3B5BA5A1D6997ECE9E2CCBC191AE7166F9F45562F6C3ED11EE2B8958D49CE，存 `_src/round013_absence_industry/submission_guidelines_40621_20261231_500.html`），指南页逐条直读复核仍待页面恢复。投稿入口两个域名均 HTTP 404（见第七节）。
 
 原文引文一：“Injury Epidemiology is dedicated to advancing the scientific foundation for injury prevention and control through timely publication and dissemination of peer-reviewed research. Injury Epidemiology aims to be the premier venue for communicating epidemiologic studies of unintentional and intentional injuries, including, but not limited to, morbidity and mortality from motor vehicle crashes, drug overdose/poisoning, falls, drowning, fires/burns, iatrogenic injury, suicide, homicide, assaults, and abuse.”
 
@@ -30,7 +30,7 @@
 
 ## 二、期刊指南硬项对照（v7 定稿）
 
-指南硬项取自当日检索快照，官网恢复后须逐条直读复核（2026-12-31 07:34 复测：link.springer.com/journal/40621 已恢复 HTTP 200 且仍显示 Open for submissions，injepijournal.biomedcentral.com 302 重定向过多，投稿入口仍未恢复）。
+指南硬项取自当日检索快照，官网恢复后须逐条直读复核（2026-12-31 07:34 复测：link.springer.com/journal/40621 已恢复 HTTP 200 且仍显示 Open for submissions，injepijournal.biomedcentral.com 302 重定向过多，投稿入口仍未恢复）。2026-12-31 07:45 复测：期刊主页与 how-to-publish-with-us 页 HTTP 200（后者直读确认 APC 与 CC BY 4.0 与 CC0 数据政策），submission-guidelines 页仍 HTTP 500 Service Unavailable（见第一节），指南硬项逐条直读复核继续挂起，页面恢复后按本文第二节 15 项逐条复核并更新结论。
 
 | 项目 | 要求 | v7 定稿状态 | 结论 |
 |---|---|---|---|
@@ -90,15 +90,15 @@
 ## 六、三问选刊与费用
 
 - 三问比较表与首选、备选、保底三档见 `目标刊推荐_SCI改投_2026-12-28.md`（录用率、审稿速度、门槛、APC 栏齐全，首选 Injury Epidemiology，备选 BMC Public Health，保底 Frontiers in Public Health）。
-- 作者 2026-12-28 10:58 条件确认 Injury Epidemiology（APC USD 2,390 约 15,963 元，录用后凭发票付款），按 2026-12-28 用户令不再重发 APC 确认单。
+- 作者 2026-12-28 10:58 条件确认 Injury Epidemiology（APC USD 2,390 约 15,963 元，录用后凭发票付款），按 2026-12-28 用户令不再重发 APC 确认单。2026-12-31 07:45 官网 how-to-publish-with-us 页直读确认当前 APC 为 £1,790.00 GBP / $2,390.00 USD / €2,090.00 EUR，与 2026-12-28 检索快照一致，CC BY 4.0 与 CC0 数据政策。
 
 ## 七、投稿包与提交路径
 
 - 投稿包：`投稿包_InjuryEpidemiology_v7`，8 项（Cover Letter v7、Manuscript v7、Additional file 1 v7、Figure 1 至 Figure 5 TIFF 600 dpi），`UPLOAD_MANIFEST.json` 8/8 项 SHA-256 复算一致，`verify_submission_package_v7.py` 72 项检查 0 失败。
 - 在投锁与投稿台账：`_ops/submission-locks.json` Injury Epidemiology 0 命中，本稿原中文锁 AH262152 已 released，`投稿台账.md` 无本刊记录。
-- 提交入口：旧 Editorial Manager `editorialmanager.com/inep/` 页面写明本刊已迁移并标注 Site under development. Do not use for live manuscript submission.，不能用于新投稿。实际入口为 https://submission.nature.com/new-submission/40621/3。2026-12-28 15:26 至 2026-12-30 多次复测均 HTTP 503 Backend is unhealthy，属 Springer Nature 投稿后端外部服务故障。2026-12-31 多次单次复测（最近 07:34）submission.nature.com/new-submission/40621/3 与 submission.springernature.com/new-submission/40621/3 均为 HTTP 404 Application Unavailable，link.springer.com/journal/40621 已恢复 HTTP 200 且仍显示 Open for submissions，投稿应用未恢复，看板 T-0163 保持阻塞，按不无限重试原则不再逐轮空转复测。2026-12-31 07:44 复核，link.springer.com/journal/40621/aims-and-scope 已可直读（HTTP 200，三段 scope 原文复核一致，见第一节），submission-guidelines 页仍 HTTP 500，投稿应用仍未恢复。
+- 提交入口：旧 Editorial Manager `editorialmanager.com/inep/` 页面写明本刊已迁移并标注 Site under development. Do not use for live manuscript submission.，不能用于新投稿。实际入口以期刊主页 Submit your manuscript 链接为准，2026-12-31 07:45 直读为 https://submission.springernature.com/new-submission/40621/3，旧记录中的 submission.nature.com 同路径为该应用的另一域名。2026-12-28 15:26 至 2026-12-30 多次复测均 HTTP 503 Backend is unhealthy，属 Springer Nature 投稿后端外部服务故障。2026-12-31 多次单次复测（最近 07:45）submission.nature.com/new-submission/40621/3 与 submission.springernature.com/new-submission/40621/3 均为 HTTP 404 Not Found（07:34 复测页面标题为 Application Unavailable），link.springer.com/journal/40621 已恢复 HTTP 200，投稿应用未恢复，看板 T-0163 保持阻塞，按不无限重试原则不再逐轮空转复测。2026-12-31 07:44 与 07:45 复核，link.springer.com/journal/40621/aims-and-scope 与 how-to-publish-with-us 可直读（HTTP 200，scope 原文与 APC 确认见第一节与第六节），submission-guidelines 页仍 HTTP 500 Service Unavailable，投稿应用仍未恢复。
 - 恢复后提交步骤：用已有学校邮箱注册并已验证的 Springer Nature 账号登录，按 `投稿系统填报信息表_InjuryEpidemiology_v7_2026-12-31.md` 填报，上传投稿包 8 项，拿稿号后立即在 `_ops/submission-locks.json` 上锁，记 `投稿台账.md`，追加 `PROGRESS.md` 一行（以退稿处理车道开头），同步看板 T-0086，并在 `退稿处理任务池.md` 将 R-01 标 [x]。
 
 ## 八、本次未改项与状态
 
-未改 v1 至 v6 稿件与 v6 投稿包（保留为历史版本），未改原始数据与阶段 2 结果，未改 A 车道候选目录，未改投稿锁与投稿台账。当前状态：v7 作者署名更正完成、投稿包与全部门禁就绪，2026-12-31 07:44 已完成 Aims & Scope 官网直读复核（三段原文一致，投稿指南页仍 HTTP 500），门户外部阻塞未恢复，未投稿，未上锁。
+未改 v1 至 v6 稿件与 v6 投稿包（保留为历史版本），未改原始数据与阶段 2 结果，未改 A 车道候选目录，未改投稿锁与投稿台账。当前状态：v7 作者署名更正完成、投稿包与全部门禁就绪，2026-12-31 07:44 已完成 Aims & Scope 官网直读复核（三段原文一致），07:45 已确认 how-to-publish-with-us 页 APC 与 CC BY 4.0 与 CC0 数据政策，submission-guidelines 页仍 HTTP 500 Service Unavailable，门户两个域名均 HTTP 404，外部阻塞未恢复，未投稿，未上锁。
