@@ -1,0 +1,28 @@
+{
+ "outputs": {
+  "manuscript_v7": "Manuscript_en_v7_InjuryEpidemiology.md",
+  "strobe_v7": "STROBE_checklist_v7.md",
+  "verify_strobe_v7": "verify_strobe_v7.py",
+  "check_numbers_en_v7": "check_numbers_en_v7.py"
+ },
+ "manuscript_v7": {
+  "lines": 518,
+  "characters_lf": 98655,
+  "bytes_lf": 99391,
+  "sha256": "86c6819bfcad3e45d82bda48d0e6070985aa091b1d533818bda541270242af5b",
+  "abstract_words": 345,
+  "abstract_tokens": 349,
+  "changed_lines": [
+   5,
+   9,
+   114,
+   232,
+   240,
+   256
+  ]
+ },
+ "checks": 42,
+ "failed": 0,
+ "fails": [],
+ "verdict": "PASS"
+}
