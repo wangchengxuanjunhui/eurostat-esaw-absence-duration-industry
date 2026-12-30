@@ -40,7 +40,7 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 | Additional file 1 (Injury Epidemiology) | `supplementary/Additional_file_1_InjuryEpidemiology_v2.md` | Supplementary Tables S1 to S8 and the completed STROBE checklist for the English submission manuscript v2 | Supplementary material |
 | STROBE checklist en v2 | `docs/STROBE_checklist_en_v2.md` | STROBE checklist for the English submission manuscript v2 (34 sub-items with line anchors, 442 assertions, Reported 33 of 34 = 97.1%) | Reporting guideline statement |
 | Target journal recommendation (Injury Epidemiology) | `docs/target_journal_injury_epidemiology.md` | Journal selection, scope comparison and author-guideline gap analysis for the Injury Epidemiology resubmission | Submission planning |
-| Submission check record (Injury Epidemiology) | `docs/submission_check_record_injury_epidemiology.md` | Pre-submission gate summary and author-guideline check for the English submission manuscript v6 to Injury Epidemiology | Submission readiness |
+| Submission check record (Injury Epidemiology) | `docs/submission_check_record_injury_epidemiology.md` | Pre-submission gate summary and author-guideline check for the English submission manuscript v7 to Injury Epidemiology | Submission readiness |
 | Adversarial review en v1 | `docs/adversarial_review_en_v1.md` | Gate B adversarial review of the English submission manuscript v1 (five vendors; P0 and P1 findings) | Revision history |
 | Revision notes en v2 | `docs/revision_notes_en_v2.md` | Point-by-point response and verification record for the English submission manuscript v2 | Revision history |
 | Gate A page-inspection record en v1 | `docs/gate_checks_gateA_en_v1.md` | Page-by-page visual inspection of the 40-page English v1 proof | Submission readiness |
@@ -72,7 +72,7 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 | Gate A page-inspection record en v5 | `docs/gate_checks_gateA_en_v5.md` | Page-by-page visual inspection of the 42-page English v5 proof | Submission readiness |
 | Adversarial review en v5 | `docs/adversarial_review_en_v5.md` | Gate B final confirmation review of the English submission manuscript v5 (five vendors; no P0 remains) | Revision history |
 | Submission final check en v5 | `docs/submission_final_check_en_v5.md` | Pre-submission final checks of the English submission manuscript v5 (number reconciliation, STROBE, Additional file, gates, repository, locks) | Submission readiness |
-| Cover letter (Injury Epidemiology) | `docs/cover_letter_injury_epidemiology.md` | Cover letter for the English submission manuscript v6 to Injury Epidemiology | Submission readiness |
+| Cover letter (Injury Epidemiology) | `docs/cover_letter_injury_epidemiology.md` | Cover letter for the English submission manuscript v7 to Injury Epidemiology (sole author Chengxuan Wang) | Submission readiness |
 | Submission final check en v6 | `docs/submission_final_check_en_v6.md` | Pre-submission final checks of the English submission manuscript v6 (number reconciliation, STROBE, Additional file, gates, submission package, locks) | Submission readiness |
 | Submission package verify en v6 | `docs/submission_package_verify_en_v6.md` | Submission package v6 consistency verification (manifest hashes, DOCX content coverage, figure resolution) | Submission readiness |
 | English submission manuscript v6 (Injury Epidemiology) | `manuscript/Manuscript_en_v6_InjuryEpidemiology.md` | Current English submission manuscript v6 for Injury Epidemiology (pre-submission hygiene wording revision; numbers unchanged from v5) | All sections |
@@ -80,6 +80,14 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 | STROBE checklist en v6 | `docs/STROBE_checklist_en_v6.md` | STROBE checklist for the English submission manuscript v6 (34 sub-items with line anchors, Reported 33 of 34 = 97.1%) | Reporting guideline statement |
 | Revision notes en v6 | `docs/revision_notes_en_v6.md` | Pre-submission hygiene wording revision record for the English submission manuscript v6 | Revision history |
 | Gate A page-inspection record en v6 | `docs/gate_checks_gateA_en_v6.md` | Page-by-page visual inspection of the 42-page English v6 proof | Submission readiness |
+| English submission manuscript v7 (Injury Epidemiology) | `manuscript/Manuscript_en_v7_InjuryEpidemiology.md` | Current English submission manuscript v7 (sole author Chengxuan Wang; author-related wording only, scientific content identical to v6) | All sections |
+| Additional file 1 v7 (Injury Epidemiology) | `supplementary/Additional_file_1_InjuryEpidemiology_v7.md` | Supplementary Tables S1 to S9 and the completed STROBE checklist for v7 (content identical to v6) | Supplementary material |
+| STROBE checklist en v7 | `docs/STROBE_checklist_en_v7.md` | STROBE checklist for the English submission manuscript v7 (34 sub-items with line anchors, Reported 33 of 34 = 97.1%) | Reporting guideline statement |
+| Revision notes en v7 authorship | `docs/revision_notes_en_v7_authorship.md` | Sole-author revision record for the English submission manuscript v7 (2026-12-30 user order) | Revision history |
+| Gate A page-inspection record en v7 | `docs/gate_checks_gateA_en_v7.md` | Page-by-page visual inspection of the 42-page English v7 proof | Submission readiness |
+| Argument chain self-check | `docs/argument_chain_selfcheck.md` | Claim-evidence-boundary self-check and prespecified-analysis audit for the English submission manuscript v7 | Submission readiness |
+| AI use record | `docs/ai_use_record.md` | AI use record and disclosure statement for the English submission manuscript v7 | Submission readiness |
+| Submission package verify en v7 | `docs/submission_package_verify_en_v7.md` | Submission package v7 consistency verification (manifest hashes, DOCX content coverage, figure resolution) | Submission readiness |
 
 ## Related documents
 
@@ -112,7 +120,7 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 - `supplementary/Additional_file_1_InjuryEpidemiology_v2.md` - Additional file 1 for the English submission manuscript v2.
 - `docs/STROBE_checklist_en_v2.md` - STROBE checklist for the English submission manuscript v2.
 - `docs/target_journal_injury_epidemiology.md` - target journal recommendation for Injury Epidemiology.
-- `docs/submission_check_record_injury_epidemiology.md` - pre-submission check record for the English submission manuscript v6 to Injury Epidemiology (current version; replaces the earlier v2-era record).
+- `docs/submission_check_record_injury_epidemiology.md` - pre-submission check record for the English submission manuscript v7 to Injury Epidemiology (current version; replaces the earlier v2-era and v6-era records).
 - `docs/adversarial_review_en_v1.md` - Gate B adversarial review of the English submission manuscript v1.
 - `docs/revision_notes_en_v2.md` - revision notes for the English submission manuscript v2.
 - `docs/gate_checks_gateA_en_v1.md` - Gate A page-inspection record for the English v1 proof.
@@ -140,7 +148,7 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 - `docs/gate_checks_gateA_en_v5.md` - Gate A page-inspection record for the English v5 proof.
 - `docs/adversarial_review_en_v5.md` - Gate B final confirmation review of the English submission manuscript v5.
 - `docs/submission_final_check_en_v5.md` - pre-submission final check record for the English submission manuscript v5.
-- `docs/cover_letter_injury_epidemiology.md` - cover letter for the English submission manuscript v5.
+- `docs/cover_letter_injury_epidemiology.md` - cover letter for the English submission manuscript v7.
 - `manuscript/Manuscript_en_v6_InjuryEpidemiology.md` - English submission manuscript v6 for Injury Epidemiology.
 - `supplementary/Additional_file_1_InjuryEpidemiology_v6.md` - Additional file 1 for the English submission manuscript v6.
 - `docs/STROBE_checklist_en_v6.md` - STROBE checklist for the English submission manuscript v6.
@@ -148,3 +156,11 @@ This index maps the supporting documents in `docs/` and `supplementary/` to thei
 - `docs/gate_checks_gateA_en_v6.md` - Gate A page-inspection record for the English v6 proof.
 - `docs/submission_final_check_en_v6.md` - pre-submission final check record for the English submission manuscript v6.
 - `docs/submission_package_verify_en_v6.md` - submission package v6 consistency record.
+- `manuscript/Manuscript_en_v7_InjuryEpidemiology.md` - English submission manuscript v7 for Injury Epidemiology (sole author Chengxuan Wang).
+- `supplementary/Additional_file_1_InjuryEpidemiology_v7.md` - Additional file 1 for the English submission manuscript v7.
+- `docs/STROBE_checklist_en_v7.md` - STROBE checklist for the English submission manuscript v7.
+- `docs/revision_notes_en_v7_authorship.md` - sole-author revision notes for v7.
+- `docs/gate_checks_gateA_en_v7.md` - Gate A page-inspection record for the English v7 proof.
+- `docs/argument_chain_selfcheck.md` - argument chain self-check for v7.
+- `docs/ai_use_record.md` - AI use record for v7.
+- `docs/submission_package_verify_en_v7.md` - submission package v7 consistency record.
