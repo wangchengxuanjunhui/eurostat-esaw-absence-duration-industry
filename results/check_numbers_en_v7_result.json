@@ -1,0 +1,10 @@
+{
+ "checks": 468,
+ "failures": 0,
+ "fails": [],
+ "abstract_words": 345,
+ "abstract_tokens": 349,
+ "references": 22,
+ "tables": 6,
+ "figures": 5
+}
