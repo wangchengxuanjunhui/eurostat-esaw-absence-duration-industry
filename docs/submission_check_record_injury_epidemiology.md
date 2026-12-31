@@ -30,7 +30,7 @@
 
 ## 二、期刊指南硬项对照（v7 定稿）
 
-指南硬项取自当日检索快照，官网恢复后须逐条直读复核（2026-12-31 07:34 复测：link.springer.com/journal/40621 已恢复 HTTP 200 且仍显示 Open for submissions，injepijournal.biomedcentral.com 302 重定向过多，投稿入口仍未恢复）。2026-12-31 07:45 复测：期刊主页与 how-to-publish-with-us 页 HTTP 200（后者直读确认 APC 与 CC BY 4.0 与 CC0 数据政策），submission-guidelines 页仍 HTTP 500 Service Unavailable（见第一节），指南硬项逐条直读复核继续挂起，页面恢复后按本文第二节 15 项逐条复核并更新结论。2026-12-31 09:15 复测 submission-guidelines 页仍 HTTP 500（link.springer.com 与 injepijournal.biomedcentral.com 两个路径），research-article 路径重定向至期刊主页（HTTP 200）无指南正文，复核仍挂起。
+指南硬项取自当日检索快照，官网恢复后须逐条直读复核（2026-12-31 07:34 复测：link.springer.com/journal/40621 已恢复 HTTP 200 且仍显示 Open for submissions，injepijournal.biomedcentral.com 302 重定向过多，投稿入口仍未恢复）。2026-12-31 07:45 复测：期刊主页与 how-to-publish-with-us 页 HTTP 200（后者直读确认 APC 与 CC BY 4.0 与 CC0 数据政策），submission-guidelines 页仍 HTTP 500 Service Unavailable（见第一节），指南硬项逐条直读复核继续挂起，页面恢复后按本文第二节 15 项逐条复核并更新结论。2026-12-31 09:15 复测 submission-guidelines 页仍 HTTP 500（link.springer.com 与 injepijournal.biomedcentral.com 两个路径），research-article 路径重定向至期刊主页（HTTP 200）无指南正文，复核仍挂起。2026-12-31 09:52 补一条现行格式旁证：单次直读期刊主页 HTTP 200（171,876 字节，存 `_src/round013_absence_industry/journal_home_40621_20261231_0950.html`）并单次直读 2026 年 Research article 实样一篇（DOI 10.1186/s40621-026-00730-0，HTTP 200，347,425 字节，存 `_src/round013_absence_industry/sample_article_40621_2026_00730.html`），实样为 Research 类型、四标签摘要（Background、Methods、Results、Conclusions）、关键词 5 个、后置声明含 Data availability、Funding、Author information、Ethics declarations（Competing interests）与 Additional information，AI 使用在 Methods 披露并由作者人工复核。该实样只作现行发表格式的旁证，不替代指南页直读复核。Wayback 存档查询两次均超时，按不无限重试原则停止。
 
 | 项目 | 要求 | v7 定稿状态 | 结论 |
 |---|---|---|---|
@@ -101,4 +101,4 @@
 
 ## 八、本次未改项与状态
 
-未改 v1 至 v6 稿件与 v6 投稿包（保留为历史版本），未改原始数据与阶段 2 结果，未改 A 车道候选目录，未改投稿锁与投稿台账。当前状态：v7 作者署名更正完成、投稿包与全部门禁就绪，2026-12-31 07:44 已完成 Aims & Scope 官网直读复核（三段原文一致），07:45 已确认 how-to-publish-with-us 页 APC 与 CC BY 4.0 与 CC0 数据政策，submission-guidelines 页仍 HTTP 500 Service Unavailable，门户两个域名均 HTTP 404，外部阻塞未恢复，未投稿，未上锁。2026-12-31 09:15 复测指南页仍 HTTP 500（research-article 路径重定向至期刊主页 HTTP 200），09:17 单次复测 submission.springernature.com/new-submission/40621/3 仍 HTTP 404 Application Unavailable（8,511 字节），外部阻塞未恢复，未投稿，未上锁。
+未改 v1 至 v6 稿件与 v6 投稿包（保留为历史版本），未改原始数据与阶段 2 结果，未改 A 车道候选目录，未改投稿锁与投稿台账。当前状态：v7 作者署名更正完成、投稿包与全部门禁就绪，2026-12-31 07:44 已完成 Aims & Scope 官网直读复核（三段原文一致），07:45 已确认 how-to-publish-with-us 页 APC 与 CC BY 4.0 与 CC0 数据政策，submission-guidelines 页仍 HTTP 500 Service Unavailable，门户两个域名均 HTTP 404，外部阻塞未恢复，未投稿，未上锁。2026-12-31 09:15 复测指南页仍 HTTP 500（research-article 路径重定向至期刊主页 HTTP 200），09:17 单次复测 submission.springernature.com/new-submission/40621/3 仍 HTTP 404 Application Unavailable（8,511 字节）。2026-12-31 09:50 至 09:52 单次直读期刊主页与 2026 年实样文章均 HTTP 200，用作现行发表格式旁证（见第一节与第二节），submission-guidelines 页按 09:15 的 HTTP 500 挂起，投稿入口按 09:17 的 HTTP 404 挂起，本轮未再复测门户，Wayback 存档查询 2 次超时后停止，指南硬项 15 项直读复核继续挂起。外部阻塞未恢复，未投稿，未上锁。
